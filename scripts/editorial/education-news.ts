@@ -15,6 +15,7 @@ type Notice = (typeof notices)[number];
 // Explicitly reviewed first-party feeds only. Require the same strict
 // canonical, headline, publication instant, paragraph hashes and RSS match.
 const educationFeeds = new Set([
+  "press-ucf-edu", "press-rochester-edu", "press-elon-edu",
   "press-hawaii-edu", "press-attheu-utah-edu",
   "press-news-colby-edu",
   "press-khanacademy-blog", "press-americanfolkloresociety-org", "press-hechingerreport-org",
@@ -146,9 +147,36 @@ function primaryTitle(n: Notice, raw: string, main: string) {
   return tags?.length === 1 && plain(attribute(tags[0], "content") ?? "") === title + suffix ? title : "";
 }
 
+// Elon publishes local wall time without an offset. Compare it to the
+// independently supplied RSS instant in North Carolina, never the server zone.
+function elonPublication(n: Notice, raw: string, instant: number) {
+  if (!Number.isFinite(instant) || instant % 1000 !== 0) return false;
+  const zone = "America/New_York";
+  const local = (time: number) => new Intl.DateTimeFormat("sv-SE", {
+    timeZone: zone, dateStyle: "short", timeStyle: "medium", hourCycle: "h23",
+  }).format(time);
+  const stamp = local(instant);
+  // Neither occurrence of the repeated hour uniquely identifies an instant.
+  if ([-1, 1].some(h => local(instant + h * 3600000) === stamp)) return false;
+  const tags = raw.match(/<meta\b[^>]+>/gi) ?? [];
+  const value = (property: string) => {
+    const matches = tags.filter(t => attribute(t, "property") === property);
+    return matches.length === 1 ? attribute(matches[0], "content") : undefined;
+  };
+  const bylines = [...raw.matchAll(/<p\b([^>]*)>([^]*?)<\/p>/gi)]
+    .filter(m => attribute(m[1], "class") === "header-byline--published-date");
+  const date = new Intl.DateTimeFormat("en-US", { timeZone: zone, dateStyle: "long" }).format(instant);
+  const prefix = "https://www.elon.edu/u/news/" + stamp.slice(0, 10).replaceAll("-", "/") + "/";
+  return n.url.startsWith(prefix) && urlIdentity(value("og:url")) === urlIdentity(n.url) &&
+    plain(value("og:title") ?? "") === n.sourceTitle &&
+    value("og:article:published_time") === stamp &&
+    bylines.length === 1 && plain(bylines[0][2]) === date;
+}
+
 function publisherInstant(n: Notice, raw: string, main: string) {
   if (n.source === "press-blogs-loc-gov") return libraryPublicationDay(raw, n.announcedAt);
   const instant = Date.parse(n.announcedAt);
+  if (n.source === "press-elon-edu") return elonPublication(n, raw, instant);
   if (n.source === "press-attheu-utah-edu") {
     const times = main.match(/<time\b[^>]*>/gi);
     if (times?.length !== 1 || attribute(times[0], "class") !== "timeago") return false;
@@ -204,10 +232,9 @@ export function noticeVersion(
   )
     return hold("canonical mismatch");
   if (
-    published
-      ? Date.parse(attribute(published, "content") ?? "") !==
-        Date.parse(n.announcedAt)
-      : !publisherInstant(n, raw, main)
+    (published && Date.parse(attribute(published, "content") ?? "") !==
+        Date.parse(n.announcedAt)) ||
+    ((!published || n.source === "press-elon-edu") && !publisherInstant(n, raw, main))
   )
     return hold("published timestamp mismatch");
   if (

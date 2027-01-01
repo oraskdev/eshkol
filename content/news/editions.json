@@ -7028,5 +7028,465 @@
         }
       ]
     }
+  },
+  "ucf-digital-panel": {
+    "digest": "ee23b766708fd299b59ad8d7858e91ccf5a4ccafa4d321ab995398b92f7cd8a9",
+    "revised": "2027-01-01",
+    "en": {
+      "title": "An AI panelist is on the program for CES",
+      "intro": "The University of Central Florida announced on December 30 that a digital twin will join human speakers in a panel discussion at CES. The exhibition runs January 6–9.",
+      "sections": [
+        {
+          "heading": "A role in the conversation",
+          "text": "UCF says Digital Marnan is designed to interpret speech and cues from its surroundings in real time and take part in the exchange. The announcement describes a planned demonstration. How the system will handle an unexpected question remains to be seen."
+        },
+        {
+          "heading": "A listening test for the class",
+          "text": "Imagine a speaker giving a figure and then correcting it. Ask the panelist what changed and who made the correction. Giving both values in order and identifying the speaker would show that the system tracked that particular correction."
+        }
+      ]
+    },
+    "ar": {
+      "title": "متحدّث رقمي يشارك في نقاش بمعرض CES",
+      "intro": "أعلنت جامعة وسط فلوريدا في 30 ديسمبر أن توأماً رقمياً سيشارك إلى جانب متحدثين من البشر في جلسة نقاش بمعرض CES الذي يقام من 6 إلى 9 يناير.",
+      "sections": [
+        {
+          "heading": "دور في الحوار",
+          "text": "تقول الجامعة إن «ديجيتال مارنان» صُمّم لتفسير الكلام والإشارات المحيطة به لحظة بلحظة والمشاركة في الحوار. يصف الإعلان عرضاً مرتقباً، ويبقى أن نرى كيف سيتعامل النظام مع سؤال مفاجئ."
+        },
+        {
+          "heading": "اختبار للاستماع في الصف",
+          "text": "تخيلوا أن متحدثة ذكرت رقماً ثم صححته. اسألوا المشارك الرقمي عمّا تغيّر وعمّن أجرى التصحيح. إذا ذكر الرقمين بالترتيب وحدّد المتحدثة، فهذا دليل على أنه تتبّع ذلك التصحيح في هذه الحالة."
+        }
+      ]
+    },
+    "ru": {
+      "title": "На дискуссию CES пригласили цифрового двойника",
+      "intro": "30 декабря Университет Центральной Флориды сообщил, что в дискуссии на выставке CES вместе с людьми примет участие цифровой двойник. Выставка пройдёт с 6 по 9 января.",
+      "sections": [
+        {
+          "heading": "Роль в разговоре",
+          "text": "По замыслу университета, система Digital Marnan будет в реальном времени учитывать речь собеседников и сигналы из окружающей среды и участвовать в разговоре. Пока это план демонстрации. Как система ответит на неожиданный вопрос, ещё предстоит узнать."
+        },
+        {
+          "heading": "Как проверить внимание",
+          "text": "Представьте, что выступающая назвала число, а потом исправила его. Спросите цифрового участника, что изменилось и кто внёс поправку. Если он назовёт оба числа по порядку и укажет, кто говорил, это покажет, что он отследил именно эту поправку."
+        }
+      ]
+    }
+  },
+  "rochester-loan-groups": {
+    "digest": "de1b6bafe935c5919a83dcbffb67396b5517ea633e3ce7d9ac5ef2fbe32c9d3a",
+    "revised": "2027-01-01",
+    "en": {
+      "title": "Rochester’s graduation debt figures use two different groups",
+      "intro": "In a December 30 review, the University of Rochester reported that 59% of its class of 2025 graduated without loan debt. The review also gives a dollar average, but the group changes between the two figures.",
+      "sections": [
+        {
+          "heading": "Who enters the average?",
+          "text": "The university puts average debt for a four-year degree at $17,677 among students who took federal loans. The percentage covers the graduating class. The review does not say everyone who left with debt borrowed through a federal program."
+        },
+        {
+          "heading": "Try a hundred squares",
+          "text": "Shade 59 squares out of 100 for debt-free graduates. That leaves 41. Could you multiply 41 by the average to calculate the debt in this imaginary class? You would first need to know which kinds of loans those graduates used."
+        }
+      ]
+    },
+    "ar": {
+      "title": "رقمان من روتشستر عن ديون الخريجين يخصّان مجموعتين مختلفتين",
+      "intro": "ذكرت جامعة روتشستر في مراجعة نشرتها في 30 ديسمبر أن 59٪ من خريجي دفعة 2025 أنهوا دراستهم من دون ديون قروض. وتعرض المراجعة أيضاً متوسطاً بالدولار يتناول مجموعة مختلفة.",
+      "sections": [
+        {
+          "heading": "من يدخل في المتوسط؟",
+          "text": "بحسب الجامعة بلغ متوسط الدين لشهادة تستغرق أربع سنوات 17,677 دولاراً بين من حصلوا على قروض فدرالية. أما النسبة فتشمل الدفعة كلها. ولا توضح المراجعة أن كل خريج عليه دين اقترض من برنامج فدرالي."
+        },
+        {
+          "heading": "جرّبوا شبكة من مئة مربع",
+          "text": "لوّنوا 59 مربعاً من مئة لتمثيل الخريجين بلا ديون. يتبقى 41 مربعاً. هل يمكن ضرب 41 في المتوسط لحساب ديون هذه الدفعة الافتراضية؟ نحتاج أولاً إلى معرفة أنواع القروض التي استخدمها هؤلاء الخريجون."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Две цифры о долгах выпускников Рочестера относятся к разным группам",
+      "intro": "В обзоре от 30 декабря Рочестерский университет сообщил, что 59% выпускников 2025 года окончили учёбу без долгов по кредитам. В том же обзоре приведена средняя сумма в долларах, рассчитанная для другой группы.",
+      "sections": [
+        {
+          "heading": "Кого включили в расчёт",
+          "text": "По данным университета, среди получателей федеральных кредитов средний долг за четыре года обучения составил 17 677 долларов. Процент относится ко всему выпуску. Из обзора неизвестно, все ли выпускники с долгами брали федеральные кредиты."
+        },
+        {
+          "heading": "Сто клеток вместо списка фамилий",
+          "text": "Закрасьте 59 клеток из ста для выпускников без долгов. Осталась 41 клетка. Можно ли умножить 41 на среднюю сумму и получить общий долг этой условной группы? Сначала надо узнать, какими видами кредитов пользовались выпускники."
+        }
+      ]
+    }
+  },
+  "manoa-preseason-votes": {
+    "digest": "a43997ffd190b5b7b802f8865b6815853781dc4efef7099cf7118d38ee68db42",
+    "revised": "2027-01-01",
+    "en": {
+      "title": "Mānoa earns all 25 first-place votes in college volleyball poll",
+      "intro": "The University of Hawaiʻi at Mānoa reported the national coaches’ preseason rankings for men’s college volleyball on December 31. The defending champion was the unanimous first choice.",
+      "sections": [
+        {
+          "heading": "Two ways to count",
+          "text": "Mānoa received all 25 first-place votes and earned 500 ranking points. Pepperdine followed with 456 points and Long Beach State with 445. These totals describe how the coaches rated the teams before the season."
+        },
+        {
+          "heading": "Which gap is wider?",
+          "text": "Subtract each team’s total from the one above it. The first two are 44 points apart. The next two are separated by 11 points. Both pairs are one place apart in the table, yet the first points gap is four times as wide."
+        }
+      ]
+    },
+    "ar": {
+      "title": "مانوا تحصد الأصوات الـ25 للمركز الأول في استطلاع الكرة الطائرة الجامعية",
+      "intro": "نشرت جامعة هاواي في مانوا في 31 ديسمبر نتائج استطلاع المدربين على المستوى الوطني قبيل موسم الكرة الطائرة الجامعية للرجال. أجمع المصوّتون على وضع حامل اللقب أولاً.",
+      "sections": [
+        {
+          "heading": "طريقتان للعدّ",
+          "text": "حصلت مانوا على الأصوات الـ25 للمركز الأول وجمعت 500 نقطة في التصنيف. وجاءت بيبرداين ثانية برصيد 456 نقطة ولونغ بيتش ستيت ثالثة برصيد 445. تعبّر هذه النقاط عن تقديرات المدربين قبل الموسم."
+        },
+        {
+          "heading": "أي الفارقين أكبر؟",
+          "text": "اطرحوا رصيد كل فريق من رصيد الفريق الذي يسبقه. الفارق بين الأول والثاني 44 نقطة وبين الثاني والثالث 11 نقطة. يفصل مركز واحد بين فريقي كل زوج، ومع ذلك يبلغ الفارق الأول أربعة أمثال الثاني."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Команда из Маноа получила все 25 голосов за первое место в опросе тренеров",
+      "intro": "31 декабря Гавайский университет в Маноа сообщил итоги общенационального опроса тренеров перед сезоном мужского студенческого волейбола. Все участники поставили действующих чемпионов на первое место.",
+      "sections": [
+        {
+          "heading": "Как читать две колонки",
+          "text": "Команда из Маноа получила все 25 голосов за первое место и набрала 500 рейтинговых баллов. У команды Пеппердайна 456 баллов, у Лонг-Бич Стейт 445. Баллы отражают оценки тренеров до начала сезона."
+        },
+        {
+          "heading": "Где разрыв больше?",
+          "text": "Вычтите баллы каждой команды из результата её соседа сверху. Первую и вторую команды разделяют 44 балла, вторую и третью — 11. В обоих случаях команды занимают соседние места, но первый разрыв в баллах вчетверо больше второго."
+        }
+      ]
+    }
+  },
+  "manoa-community-pilot": {
+    "digest": "ddd1bbbba90b1dc8cf2bc207dd1e6d1e40e87dfe8ab1301fb14d317dc93248fe",
+    "revised": "2027-01-01",
+    "en": {
+      "title": "How local language became part of a heart health course",
+      "intro": "On December 29 the University of Hawaiʻi at Mānoa reported on a pilot involving 13 Indigenous adults. The group spent eight weeks trying a mindfulness program adapted to their community.",
+      "sections": [
+        {
+          "heading": "Who shaped the sessions?",
+          "text": "Researchers worked with tribal cultural leaders to bring local language, storytelling and ceremonies into the sessions. Participants described a sense of belonging. The team also developed a guide for future facilitators."
+        },
+        {
+          "heading": "Sort the evidence",
+          "text": "Draw two columns. In one, list what an interview could reveal about the experience of attending. In the other, list the measurements needed to track a change in blood pressure. A comment about feeling connected belongs in the first column. On its own it cannot establish a medical effect."
+        }
+      ]
+    },
+    "ar": {
+      "title": "كيف دخلت اللغة المحلية إلى برنامج للتوعية بصحة القلب؟",
+      "intro": "أعلنت جامعة هاواي في مانوا في 29 ديسمبر عن دراسة أولية شارك فيها 13 بالغاً من الشعوب الأصلية. جرّبت المجموعة على مدى ثمانية أسابيع برنامجاً لليقظة الذهنية جرى تكييفه مع ثقافة المجتمع المحلي.",
+      "sections": [
+        {
+          "heading": "من صمّم اللقاءات؟",
+          "text": "عمل الباحثون مع قادة ثقافيين من المجتمع على إدماج اللغة المحلية والحكايات والطقوس في اللقاءات. ووصف المشاركون شعوراً بالانتماء. وأعدّ الفريق دليلاً لمن سيتولّون تيسير البرنامج مستقبلاً."
+        },
+        {
+          "heading": "صنّفوا الأدلة",
+          "text": "ارسموا عمودين. اكتبوا في الأول ما تكشفه مقابلة عن تجربة المشاركة، وفي الثاني القياسات اللازمة لمتابعة تغيّر ضغط الدم. مكان الحديث عن الشعور بالانتماء في العمود الأول، ولا يكفي وحده لإثبات أثر طبي."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Как местный язык стал частью курса о здоровье сердца",
+      "intro": "29 декабря Гавайский университет в Маноа рассказал о пилотном исследовании с участием 13 взрослых из числа коренных народов. В течение восьми недель группа знакомилась с программой практик осознанности, адаптированной к культуре общины.",
+      "sections": [
+        {
+          "heading": "Кто готовил занятия",
+          "text": "Исследователи вместе с хранителями культурных традиций общины включили в программу местный язык, рассказы и обряды. Участники говорили, что почувствовали связь с другими людьми. Команда также подготовила пособие для будущих ведущих."
+        },
+        {
+          "heading": "Распределите данные",
+          "text": "Разделите лист на две колонки. В первой запишите, что можно узнать из интервью о впечатлениях участников. Во второй перечислите измерения, нужные для оценки изменений давления. Отзыв о чувстве общности относится к первой колонке. Сам по себе он не доказывает медицинский эффект."
+        }
+      ]
+    }
+  },
+  "hawaii-photo-dates": {
+    "digest": "a18ecb614dda419d72227dcab6e1498fb655bdf4b94e5b531eb6b7ef78f0b42a",
+    "revised": "2027-01-01",
+    "en": {
+      "title": "Which year belongs on a university photo of the week?",
+      "intro": "The University of Hawaiʻi published its 2026 collection of weekly images on December 28. Students, alumni and employees across several campuses sent pictures. One entry in the collection is titled May Day, 1952.",
+      "sections": [
+        {
+          "heading": "Three dates for one picture",
+          "text": "The editors say pictures submitted in 2026 could still be picked in 2027. The event in a photograph, the submission and the publication can each belong to a different year. The title alone leaves the submission date of the historical image open."
+        },
+        {
+          "heading": "Write an archive caption",
+          "text": "Take a picture of a classroom object and record when it was taken and when it went on display. If you have only the display date, leave the capture date unknown. What record from the photographer could fill the gap?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "أي سنة نكتب تحت صورة الأسبوع الجامعية؟",
+      "intro": "نشرت جامعة هاواي في 28 ديسمبر مجموعة صور الأسبوع لعام 2026. أرسل الصور طلاب وخريجون وعاملون من عدة فروع. ومن بين عناوين المجموعة «احتفال مايو 1952».",
+      "sections": [
+        {
+          "heading": "ثلاثة تواريخ لصورة واحدة",
+          "text": "أوضحت هيئة التحرير أن صوراً وصلتها في 2026 قد تُختار في 2027. وقد تقع المناسبة الظاهرة في الصورة وإرسالها ونشرها في ثلاث سنوات مختلفة. ولا يبيّن العنوان وحده متى أُرسلت الصورة التاريخية."
+        },
+        {
+          "heading": "اكتبوا وصفاً للأرشيف",
+          "text": "اختاروا صورة لغرض في الصف وسجّلوا تاريخ التقاطها وتاريخ عرضها. إذا لم تعرفوا سوى تاريخ العرض، اتركوا تاريخ الالتقاط مجهولاً. أيّ سجل لدى المصوّر قد يساعدكم على استكمال المعلومة؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Какой год указать под университетским снимком недели?",
+      "intro": "28 декабря Гавайский университет опубликовал подборку фотографий недели за 2026 год. Снимки присылали студенты, выпускники и сотрудники нескольких кампусов. Среди названий встречается и «Майский праздник 1952 года».",
+      "sections": [
+        {
+          "heading": "Три даты одного снимка",
+          "text": "Редакция пояснила, что присланные в 2026 году фотографии ещё могут попасть в подборку 2027 года. Событие в кадре, отправка снимка и публикация могут относиться к разным годам. Одно название не позволяет узнать дату отправки архивного кадра."
+        },
+        {
+          "heading": "Составьте архивную подпись",
+          "text": "Возьмите фотографию предмета из класса и укажите, когда её сделали и когда выставили. Если известна лишь дата показа, оставьте дату съёмки открытой. Какая запись фотографа помогла бы её установить?"
+        }
+      ]
+    }
+  },
+  "elon-research-award-dates": {
+    "digest": "f216bea1cda84fc78d51e9072fc4b36cf6fa280e8873e9cdcbab6866918e5405",
+    "revised": "2027-01-01",
+    "en": {
+      "title": "Six Elon students recognized for undergraduate research",
+      "intro": "On December 31 Elon University in North Carolina profiled six students recognized by North Carolina Independent Colleges and Universities for undergraduate research. The projects span science and psychology.",
+      "sections": [
+        {
+          "heading": "From award to presentation",
+          "text": "The students received their awards in May and presented their work at a research symposium in November. The program serves students at 35 member institutions. Stipends vary with the type of project."
+        },
+        {
+          "heading": "Check the timeline",
+          "text": "A student editor writes that the researchers received their awards at the November symposium. Put three cards in order. The award came in May, the presentation in November and the university report in December. Which card corrects the headline?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "ستة طلاب من جامعة إيلون يفوزون بجائزة لأبحاث المرحلة الجامعية الأولى",
+      "intro": "نشرت جامعة إيلون في نورث كارولاينا يوم 31 ديسمبر عرضاً لأعمال ستة طلاب كرّمتهم رابطة الكليات والجامعات المستقلة في الولاية على أبحاثهم الجامعية. تشمل المشاريع العلوم وعلم النفس.",
+      "sections": [
+        {
+          "heading": "من التكريم إلى عرض الأبحاث",
+          "text": "مُنحت الجوائز في مايو وعرض الطلاب أعمالهم في ندوة بحثية في نوفمبر. يخدم البرنامج طلاب 35 مؤسسة عضواً في الرابطة، وتختلف قيمة المنحة باختلاف نوع المشروع."
+        },
+        {
+          "heading": "راجعوا التسلسل الزمني",
+          "text": "كتب محرر في صحيفة مدرسية أن الطلاب تسلّموا الجوائز في ندوة نوفمبر. رتّبوا ثلاث بطاقات. مُنحت الجائزة في مايو، وعُرض البحث في نوفمبر، ونُشر التقرير في ديسمبر. أي بطاقة تصحح الخطأ في العنوان؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Шесть студентов Университета Илон получили награды за исследования",
+      "intro": "31 декабря Университет Илон в Северной Каролине представил работы шести студентов бакалавриата, отмеченных ассоциацией независимых колледжей и университетов штата. Проекты посвящены естественным наукам и психологии.",
+      "sections": [
+        {
+          "heading": "От награды до выступления",
+          "text": "Награды вручили в мае, а в ноябре студенты представили свои работы на научном симпозиуме. Программа охватывает студентов 35 учебных заведений ассоциации. Размер стипендии зависит от типа проекта."
+        },
+        {
+          "heading": "Проверьте порядок событий",
+          "text": "Редактор школьной газеты написал, что студенты получили награды на ноябрьском симпозиуме. Разложите три карточки по порядку. Награждение состоялось в мае, выступление в ноябре, публикация обзора в декабре. Какая карточка помогает исправить заголовок?"
+        }
+      ]
+    }
+  },
+  "pistoia-game-night": {
+    "digest": "a64f151c4c6904147c33f99c1b79bd8b6788911aadf9bb0c366997ce9cf8fc99",
+    "revised": "2027-01-01",
+    "en": {
+      "title": "What five basketball interns learned away from the court in Italy",
+      "intro": "Five Elon University students spent the fall 2026 semester interning with Pistoia Basket in Tuscany. On December 30 the university described the first cohort’s work on an evening for students studying abroad.",
+      "sections": [
+        {
+          "heading": "From Florence to the stands",
+          "text": "The interns helped coordinate and promote the event. The club supplied tickets and transport from Florence for about 30 American students studying there. The interns also launched an English-language Instagram account about the club and their time in Italy."
+        },
+        {
+          "heading": "How full was the arena?",
+          "text": "The venue has 3,835 seats. A student proposes dividing 30 by the number of seats to find the attendance rate. That calculation covers only the visiting group from Florence. To measure occupancy, the class needs the total number of spectators who entered the arena."
+        }
+      ]
+    },
+    "ar": {
+      "title": "ماذا تعلّم خمسة متدربين في نادٍ إيطالي لكرة السلة خارج الملعب؟",
+      "intro": "أمضى خمسة طلاب من جامعة إيلون فصل الخريف لعام 2026 في تدريب لدى نادي بيستويا باسكت في توسكانا. وفي 30 ديسمبر عرضت الجامعة تجربة الدفعة الأولى في تنظيم أمسية للدارسين في الخارج.",
+      "sections": [
+        {
+          "heading": "من فلورنسا إلى المدرّجات",
+          "text": "شارك المتدربون في تنسيق الأمسية والترويج لها. ووفّر النادي التذاكر والنقل من فلورنسا لنحو 30 طالباً أمريكياً يدرسون هناك. وأطلق المتدربون أيضاً حساباً بالإنجليزية على إنستغرام عن النادي وتجربتهم في إيطاليا."
+        },
+        {
+          "heading": "كم مقعداً شغله الجمهور؟",
+          "text": "تتسع الصالة لـ3,835 متفرجاً. اقترح طالب قسمة 30 على عدد المقاعد لمعرفة نسبة الإشغال. يخصّ هذا الحساب مجموعة فلورنسا وحدها. لحساب نسبة الإشغال نحتاج إلى إجمالي عدد المتفرجين الذين دخلوا الصالة."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Чему научились пять стажёров баскетбольного клуба в Италии за пределами площадки",
+      "intro": "Осенний семестр 2026 года пять студентов Университета Илон провели на стажировке в клубе «Пистоя Баскет» в Тоскане. 30 декабря университет рассказал, как первая группа стажёров готовила вечер для студентов, обучающихся за рубежом.",
+      "sections": [
+        {
+          "heading": "Из Флоренции на трибуны",
+          "text": "Стажёры помогли организовать вечер и рассказать о нём. Клуб предоставил билеты и транспорт из Флоренции примерно 30 американским студентам, которые там учатся. Стажёры также завели англоязычный аккаунт в Instagram о клубе и своей жизни в Италии."
+        },
+        {
+          "heading": "Насколько заполнен зал?",
+          "text": "На арене 3 835 мест. Ученик предложил разделить 30 на число мест, чтобы оценить заполняемость. Такой расчёт учитывает лишь группу из Флоренции. Для оценки заполняемости нужно знать, сколько всего зрителей вошло в зал."
+        }
+      ]
+    }
+  },
+  "burlington-science-cafe": {
+    "digest": "819bde047190d73d0b9af1e98fdeb65ed8de7417ca8c56d69da1917f85664160",
+    "revised": "2027-01-01",
+    "en": {
+      "title": "Burlington science café puts field notes and classroom statistics on the calendar",
+      "intro": "Elon University released the spring schedule for the science café in Burlington, North Carolina, on December 30. The January 12 session will explore field notes from a community of East African herders.",
+      "sections": [
+        {
+          "heading": "An hour in plain language",
+          "text": "The free public meetings run from 7 to 8 p.m. local time on the second Tuesday of each month during the series. Natural darkness at night is on the agenda for February 9. Statistics in society and education follows on March 9."
+        },
+        {
+          "heading": "Plan a classroom science café",
+          "text": "Set aside one hour. An 18-minute explanation and a 12-minute demonstration leave 30 minutes for questions. Write a question that needs no specialist vocabulary. For instance, how do researchers decide what to write down while observing?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "من الملاحظات الميدانية إلى الإحصاء في التعليم في برنامج مقهى العلوم",
+      "intro": "نشرت جامعة إيلون في 30 ديسمبر برنامج الربيع لمقهى العلوم في برلينغتون بولاية نورث كارولاينا. ويتناول لقاء 12 يناير ملاحظات ميدانية من مجتمع للرعاة في شرق إفريقيا.",
+      "sections": [
+        {
+          "heading": "ساعة بلغة مبسّطة",
+          "text": "اللقاءات مجانية ومفتوحة للجمهور من السابعة إلى الثامنة مساءً بالتوقيت المحلي في ثاني ثلاثاء من كل شهر خلال السلسلة. يتناول لقاء 9 فبراير ظلام الليل الطبيعي، ويبحث لقاء 9 مارس دور الإحصاء في المجتمع والتعليم."
+        },
+        {
+          "heading": "خططوا لمقهى علوم في الصف",
+          "text": "خصّصوا ساعة للقاء. إذا استغرق الشرح 18 دقيقة والعرض العملي 12 دقيقة، بقيت 30 دقيقة للأسئلة. صوغوا سؤالاً لا يحتاج إلى مصطلحات متخصصة. كيف يختار الباحثون مثلاً ما يدوّنونه أثناء الملاحظة؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "В программе научного кафе Берлингтона появятся полевые записи и статистика в образовании",
+      "intro": "30 декабря Университет Илон опубликовал весеннее расписание научного кафе в Берлингтоне, штат Северная Каролина. Встречу 12 января посвятят полевым записям о жизни общины скотоводов в Восточной Африке.",
+      "sections": [
+        {
+          "heading": "Час разговора простым языком",
+          "text": "Бесплатные встречи открыты для всех и проходят с 19 до 20 часов по местному времени во второй вторник каждого месяца в рамках цикла. 9 февраля речь пойдёт о естественной темноте ночью, а 9 марта о роли статистики в обществе и образовании."
+        },
+        {
+          "heading": "Устройте научное кафе в классе",
+          "text": "Отведите на встречу час. После 18 минут объяснений и 12 минут демонстрации на вопросы останется 30 минут. Придумайте вопрос без специальных терминов. Как, например, исследователь выбирает, что записать во время наблюдения?"
+        }
+      ]
+    }
+  },
+  "elon-parents-english": {
+    "digest": "790667ae9e8e856f06e04804f579f0907672df4fb1802c0d50117bbf5489058f",
+    "revised": "2027-01-01",
+    "en": {
+      "title": "Three North Carolina schools host English classes for parents",
+      "intro": "Elon University’s It Takes a Village Project now runs free English classes for parents at three sites. In a December 30 update the university described how the program helps families take part in school life.",
+      "sections": [
+        {
+          "heading": "When one day a week does not work",
+          "text": "The project team identified barriers involving transport, childcare, cost and timing. A $7,500 grant secured in January 2026 helped the program expand to two instructors and spread classes across Tuesdays, Wednesdays and Thursdays."
+        },
+        {
+          "heading": "Rehearse a conversation with a teacher",
+          "text": "In pairs, practice asking which book to read and when it is due. One person plays the teacher. The other plays a parent and repeats the book title and deadline in their own words. Check that both details survived the exchange, using an invented assignment."
+        }
+      ]
+    },
+    "ar": {
+      "title": "ثلاث مدارس في نورث كارولاينا تستضيف دروساً في الإنجليزية لأولياء الأمور",
+      "intro": "يقدّم مشروع «نحتاج إلى قرية» التابع لجامعة إيلون دروساً مجانية في الإنجليزية لأولياء الأمور في ثلاثة مواقع. وشرحت الجامعة في تحديث يوم 30 ديسمبر كيف يدعم البرنامج مشاركة الأسر في الحياة المدرسية.",
+      "sections": [
+        {
+          "heading": "عندما لا يناسب الجميع يوم واحد",
+          "text": "رصد الفريق صعوبات تتعلق بالنقل ورعاية الأطفال والتكلفة والتوقيت. وساعدت منحة قدرها 7,500 دولار حصل عليها المشروع في يناير 2026 على توسيع البرنامج ليشمل معلّمين اثنين وتوزيع الحصص على أيام الثلاثاء والأربعاء والخميس."
+        },
+        {
+          "heading": "تدرّبوا على محادثة مع المعلّم",
+          "text": "اعملوا في أزواج واسألوا بالإنجليزية عن الكتاب المطلوب قراءته وموعد التسليم. يجيب أحدكما بدور المعلّم ويعيد الآخر بدور وليّ الأمر ذكر العنوان والموعد بكلماته. اختاروا واجباً خيالياً وتحقّقوا من دقة المعلومتين."
+        }
+      ]
+    },
+    "ru": {
+      "title": "В трёх школах Северной Каролины проходят занятия английским для родителей",
+      "intro": "В рамках проекта Университета Илон It Takes a Village родители теперь могут бесплатно изучать английский на трёх площадках. В сообщении от 30 декабря университет рассказал, как программа помогает семьям участвовать в школьной жизни.",
+      "sections": [
+        {
+          "heading": "Когда один день в неделю подходит не всем",
+          "text": "Организаторы выяснили, что семьям мешали расходы, расписание, трудности с транспортом и присмотром за детьми. Грант в размере 7 500 долларов, полученный в январе 2026 года, помог привлечь второго преподавателя и распределить занятия между вторником, средой и четвергом."
+        },
+        {
+          "heading": "Разыграйте разговор с учителем",
+          "text": "В парах потренируйтесь спрашивать по-английски, какую книгу прочитать и к какому сроку. Один участник отвечает от лица учителя, второй играет родителя и своими словами повторяет название и дату. Придумайте задание и проверьте, точно ли переданы обе детали."
+        }
+      ]
+    }
+  },
+  "elon-ai-interviews": {
+    "digest": "9f9c145d04c10f54bfbcf9230ae96ded50d76f003d4018d151f97e9f4eb53eed",
+    "revised": "2027-01-01",
+    "en": {
+      "title": "What 5,000 posts and a set of faculty interviews reveal about AI",
+      "intro": "On December 28 Elon University highlighted five undergraduate studies in the fall issue of its communications journal. Two of the studies examined views of artificial intelligence using different kinds of evidence.",
+      "sections": [
+        {
+          "heading": "Two sources for two questions",
+          "text": "An analysis of 5,000 posts on X about AI in public relations found that benefits featured more often than risks. A separate study interviewed professors across eight disciplines and identified advocates, cautious adopters and critics. The posts and interviews describe different populations."
+        },
+        {
+          "heading": "Match the question to a method",
+          "text": "To measure how often a risk comes up, define what counts as a mention and tally the posts. To learn why a lecturer asks students to verify a source, ask the lecturer for an example. What can a post count tell you about that individual’s reasoning?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "ماذا تكشف خمسة آلاف تدوينة ومقابلات مع أساتذة عن الذكاء الاصطناعي؟",
+      "intro": "عرضت جامعة إيلون في 28 ديسمبر خمسة أبحاث لطلاب المرحلة الجامعية الأولى نُشرت في عدد الخريف من مجلتها للاتصال. ودرس بحثان المواقف من الذكاء الاصطناعي بنوعين مختلفين من الأدلة.",
+      "sections": [
+        {
+          "heading": "مصدران لسؤالين",
+          "text": "وجد تحليل لخمسة آلاف منشور على منصة إكس عن الذكاء الاصطناعي في العلاقات العامة أن الحديث عن الفوائد تكرّر أكثر من الحديث عن المخاطر. وفي دراسة أخرى أظهرت مقابلات مع أساتذة من ثمانية تخصصات وجود مؤيدين ومستخدمين حذرين ومنتقدين. وتتناول الدراستان مجموعتين مختلفتين."
+        },
+        {
+          "heading": "اختاروا الطريقة المناسبة",
+          "text": "لمعرفة عدد مرات ذكر خطر ما، حدّدوا أولاً ما يُعدّ إشارة إليه ثم أحصوا المنشورات. ولفهم سبب طلب أستاذ من طلابه التحقق من مصدر، اسألوه عن مثال. ماذا يمكن أن يخبركم عدد المنشورات عن دوافع هذا الأستاذ؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Что рассказали об искусственном интеллекте пять тысяч постов и интервью с преподавателями",
+      "intro": "28 декабря Университет Илон представил пять студенческих исследований из осеннего выпуска научного журнала по коммуникациям. В двух работах отношение к искусственному интеллекту изучали с помощью разных источников.",
+      "sections": [
+        {
+          "heading": "Два источника для разных вопросов",
+          "text": "Анализ 5 000 постов в сети X об использовании ИИ в связях с общественностью показал, что о преимуществах говорили чаще, чем о рисках. Авторы другой работы опросили преподавателей восьми дисциплин и выделили сторонников, осторожных пользователей и критиков. Исследования охватывают разные группы людей."
+        },
+        {
+          "heading": "Подберите метод",
+          "text": "Чтобы выяснить, как часто упоминают риск, определите, что считать упоминанием, и подсчитайте посты. Чтобы узнать, почему преподаватель просит студентов проверять источник, попросите его привести пример. Что можно узнать о мотивах этого человека по числу постов?"
+        }
+      ]
+    }
   }
 }
