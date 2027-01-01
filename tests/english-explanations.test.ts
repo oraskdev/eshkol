@@ -115,3 +115,36 @@ it.each(Object.entries({ ...grammarAnswers, ...middleSchoolAnswers }))("offers t
   expect(options).toContain(">" + renderToStaticMarkup(answer) + "<");
   expect(options.indexOf(">" + renderToStaticMarkup(answer) + "<") < options.indexOf(">" + renderToStaticMarkup(choice.alternative) + "<")).toBe(choice.answerFirst);
 });
+
+const localizedChecks = [
+  ["ar-en-passive-voice", "ar", "was designed", "were designed"],
+  ["ru-eng-past-simple-ed-did", "ru", "help", "helped"],
+  ["ru-eng-irregular-verbs-three-forms", "ru", "written", "wrote"],
+  ["ru-eng-present-perfect-or-past-simple", "ru", "published", "has published"],
+  ["ru-eng-opinion-paragraph-reasons", "ru", "We could collect rainwater for the trees.", "The trees would give us more shade."],
+  ["ru-eng-false-friends-russian", "ru", "magazine", "shop"],
+  ["ru-eng-bilingual-dictionary-reverse", "ru", "light", "bright"],
+  ["ru-eng-phrasal-verbs-whole-meaning", "ru", "turn it down", "turn down it"],
+] as const;
+
+it.each(localizedChecks)("keeps the worked check in the lesson language for %s", (slug, lang, answer, alternative) => {
+  const lesson = allResources().find(r => r.slug === slug);
+  expect(lesson).toMatchObject({ subject: "אנגלית", band: "ז׳–ט׳", lang });
+  const example = englishExplanations[slug];
+  expect(example).toMatchObject({ lang, answer, choice: { alternative } });
+  expect(explanations[slug]).toBe(example);
+  expect(example.steps).toHaveLength(3);
+  expect(example.choice?.hint).toMatch(lang === "ru" ? /[а-я]/i : /[ء-ي]/);
+  expect(measurementRevisions["/learn/" + slug]).toMatch(/^2027-01-01T/);
+  const markup = renderToStaticMarkup(createElement(EnglishExample, { example }));
+  expect(markup).toContain(lang === "ru" ? 'lang="ru" dir="ltr"' : 'lang="ar" dir="rtl"');
+  expect(markup).toContain(lang === "ru" ? 'aria-label="Выбор ответа"' : 'aria-label="اختر إجابة"');
+  expect(markup).not.toMatch(/[א-ת״]/u);
+  expect(markup.match(/aria-pressed="false"/g)).toHaveLength(2);
+  expect(markup).toContain('<bdi lang="en" dir="ltr">' + answer + '</bdi>');
+  expect(markup.split("<details>")[1]).toContain("<strong>" + answer + "</strong>");
+  if (example.companion) {
+    expect(englishExplanations[example.companion.slug].lang).toBe(lang);
+    expect(example.companion.slug).not.toBe(slug);
+  }
+});

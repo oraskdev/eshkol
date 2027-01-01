@@ -1,6 +1,7 @@
 // English examples are original. The check is a second task, with its answer
 // kept separate so a reader can attempt it before opening the solution.
 export type EnglishExample = {
+  lang?: "ru" | "ar";
   title: string;
   problem: string;
   steps: [string, string, string];
@@ -575,5 +576,124 @@ export const englishExplanations: Record<string, EnglishExample> = {
     choice: { alternative: "Choir shirts – new sizes available", hint: "חפשו פועל שמבקש פעולה מהקוראים ומילה שמציינת עד מתי לבצע אותה.", answerFirst: false },
     reason: "הבקשה ״send sizes״ מציינת את הפעולה והמילים ״by Monday״ קובעות מועד. האפשרות האחרת מודיעה על זמינות מידות ומשנה את משמעות המייל.",
     companion: { slug: "en-main-idea-not-too-broad", label: "איך מבחינים בין הרעיון המרכזי לפרט בודד?" },
+  },
+  "ar-en-passive-voice": {
+    lang: "ar",
+    title: "ماذا حدث للنوافذ قبل افتتاح المعرض؟",
+    problem: "كتب طالب في تقريره ״The team cleaned the windows yesterday.״ أعد كتابة الخبر بدءًا بالنوافذ. لا حاجة إلى ذكر الفريق.",
+    steps: [
+      "نضع ״The windows״ في أول الجملة لأنّ الخبر يتعلّق بالنوافذ التي وقع عليها الفعل.",
+      "تدلّ كلمة ״yesterday״ على الماضي. ولأنّ النوافذ جمع نختار ״were״. لو تحدّثنا عن نافذة واحدة لاخترنا ״was״.",
+      "نضيف التصريف الثالث للفعل ونحتفظ بالزمن المحدّد في الخبر. ״The windows were cleaned yesterday.״",
+    ],
+    check: "صمّم الفريق ملصقًا واحدًا الأسبوع الماضي. اختر ما يُكمل الخبر بصيغة المبني للمجهول. ״The poster ___ last week.״",
+    answer: "was designed",
+    choice: { alternative: "were designed", hint: "هل نبدأ الخبر بملصق واحد أم بعدّة ملصقات؟", answerFirst: true },
+    reason: "الملصق مفرد، لذلك نستخدم صيغة المفرد في الماضي. أما كلمة ״designed״ فهي التصريف الثالث وتبقى كما هي سواء أكان الاسم مفردًا أم جمعًا.",
+  },
+  "ru-eng-past-simple-ed-did": {
+    lang: "ru",
+    title: "Как спросить о вчерашней репетиции?",
+    problem: "В дневнике группы записано ״We practised outside yesterday.״ Вы разговариваете с участниками. Спросите, репетировали ли они на улице.",
+    steps: [
+      "Вы обращаетесь к ребятам, поэтому меняете ״we״ на ״you״. Слово ״yesterday״ сохраняет время события.",
+      "Вынесите ״Did״ в начало вопроса. Теперь прошлое время выражено вспомогательным глаголом.",
+      "Верните основной глагол в начальную форму. ״Did you practise outside yesterday?״ В коротком ответе достаточно ״Yes, we did.״",
+    ],
+    check: "Саша приготовил декорации вчера. Спросите у Саши, помогала ли ему Лена. ״Did Lena ___ you with the scenery?״",
+    answer: "help",
+    choice: { alternative: "helped", hint: "Найдите слово в начале вопроса, которое уже указывает на прошлое.", answerFirst: false },
+    reason: "Вопрос уже начинается с ״Did״. Основной глагол нужен в начальной форме. Окончание прошедшего времени вернётся в утверждении ״Lena helped me.״",
+    companion: { slug: "ru-eng-irregular-verbs-three-forms", label: "Как выбрать форму неправильного глагола?" },
+  },
+  "ru-eng-irregular-verbs-three-forms": {
+    lang: "ru",
+    title: "В каком столбце искать форму глагола?",
+    problem: "Редакция выбирает снимок для обложки. Вчера выбрали один кадр, а к сегодняшнему дню уже три. Заполните оба пропуска. ״Yesterday we ___ one photo. We have now ___ three.״",
+    steps: [
+      "Запишите три формы в порядке словаря. ״choose – chose – chosen״. Первая нужна, например, после ״did״ в вопросе.",
+      "В первой фразе есть завершённый момент и нет вспомогательного глагола. Берём вторую форму. ״Yesterday we chose one photo.״",
+      "После ״have״ нужна третья форма. ״We have now chosen three.״ Так видно, почему для одного действия понадобились разные столбцы.",
+    ],
+    check: "Редактор сообщает, что подписи уже готовы. ״I have already ___ the captions.״",
+    answer: "written",
+    choice: { alternative: "wrote", hint: "Какую из трёх форм вы ставите после вспомогательного глагола в настоящем совершённом времени?", answerFirst: true },
+    reason: "У глагола ״write״ вторая форма ״wrote״, а третья — ״written״. Здесь перед пропуском уже стоят вспомогательный глагол и наречие.",
+    companion: { slug: "ru-eng-past-simple-ed-did", label: "Как задать вопрос о прошлом?" },
+  },
+  "ru-eng-present-perfect-or-past-simple": {
+    lang: "ru",
+    title: "Сколько книг прочитано за неделю?",
+    problem: "Сегодня четверг. Библиотекарь сравнивает завершённую прошлую неделю и результат с понедельника по сегодняшний день. Как передать эту разницу по-английски?",
+    steps: [
+      "Прошлая неделя закончилась. Указываем срок и сообщаем итог. ״Last week I finished two books.״",
+      "Текущая неделя ещё идёт. Слова ״so far״ обозначают промежуточный итог. ״I have finished one book so far this week.״",
+      "Если читатель уточнит день, ответ будет о конкретном событии. ״I finished it on Tuesday.״ Даже внутри текущей недели можно назвать завершённый момент.",
+    ],
+    check: "Что вписать в строку отчёта за прошлый месяц? ״Our class ___ six reviews last month.״",
+    answer: "published",
+    choice: { alternative: "has published", hint: "Проверьте, продолжается ли названный месяц в момент отчёта.", answerFirst: false },
+    reason: "Прошлый месяц завершён. Событие отнесено к этому сроку, поэтому используем простое прошедшее время. Для промежуточного итога подошло бы ״Our class has published six reviews so far.״",
+    companion: { slug: "ru-eng-opinion-paragraph-reasons", label: "Как подкрепить мнение конкретным примером?" },
+  },
+  "ru-eng-opinion-paragraph-reasons": {
+    lang: "ru",
+    title: "Как ответить на возражение о шуме?",
+    problem: "Редакция обсуждает, стоит ли открывать музыкальный кабинет на большой перемене. Соберите абзац, в котором есть позиция, довод и ответ на возражение.",
+    steps: [
+      "Сначала сформулируйте предложение так, чтобы было ясно, что изменится. ״We should open the music room at lunch.״",
+      "Покажите, кому это поможет. ״Pupils who take the early bus home could practise together.״ Такой довод объясняет, почему выбрана именно перемена.",
+      "Учитываем соседей. ״Some pupils need quiet, so we could start with keyboards and headphones.״ Предложенная мера отвечает на опасение о шуме.",
+    ],
+    check: "Класс предлагает посадить деревья для тени. Какое предложение отвечает на возражение о расходе воды?",
+    answer: "We could collect rainwater for the trees.",
+    choice: { alternative: "The trees would give us more shade.", hint: "Какое из предложений объясняет, откуда возьмётся вода?", answerFirst: true },
+    reason: "Сбор дождевой воды предлагает способ полива. Упоминание тени повторяет исходный довод и оставляет вопрос о воде открытым.",
+    companion: { slug: "ru-eng-present-perfect-or-past-simple", label: "Как указать время события в отчёте?" },
+  },
+  "ru-eng-false-friends-russian": {
+    lang: "ru",
+    title: "Что принесли на занятие по дизайну?",
+    problem: "В письме сказано ״Bring a piece of fabric to cover your notebook.״ Почему похожее русское слово «фабрика» не подходит?",
+    steps: [
+      "Найдите сочетание ״a piece of״. Нужно принести кусок материала, который можно разделить на части.",
+      "Проверьте цель. Обложку можно обтянуть тканью. Предприятие, на котором её изготовили, принести в класс невозможно.",
+      "Переведите фразу целиком. «Принесите кусок ткани, чтобы обтянуть тетрадь». При обратной проверке фабрика по-английски будет ״factory״.",
+    ],
+    check: "В школьном киоске купили журнал. Какое слово подходит? ״I bought a science ___ with an article about Mars.״",
+    answer: "magazine",
+    choice: { alternative: "shop", hint: "Нужен предмет, в котором напечатана статья, или место, где его купили?", answerFirst: false },
+    reason: "Статья напечатана в журнале. Английское слово ״magazine״ здесь обозначает издание, а русский «магазин» указывает место покупки.",
+    companion: { slug: "ru-eng-bilingual-dictionary-reverse", label: "Как проверить перевод по контексту?" },
+  },
+  "ru-eng-bilingual-dictionary-reverse": {
+    lang: "ru",
+    title: "Что обозначает слово на карте похода?",
+    problem: "На карте есть пометка ״Meet on the river bank near the bridge.״ Словарь предлагает «банк» и «берег». Как проверить выбор?",
+    steps: [
+      "Прочитайте существительное вместе с соседним словом. ״River״ задаёт место у воды, а упоминание моста помогает представить маршрут.",
+      "Подставьте вариант «берег» и переведите сочетание обратно. «Берег реки» даёт ״river bank״. Финансовое учреждение не объясняет связь с рекой.",
+      "Проверьте смысл всей инструкции. «Встретимся на берегу реки у моста». С таким переводом можно отметить точку на карте.",
+    ],
+    check: "Вы переводите фразу «Рюкзак лёгкий, он весит всего полкило». Выберите слово по подсказке о весе. ״The backpack is ___. It weighs just half a kilo.״",
+    answer: "light",
+    choice: { alternative: "bright", hint: "Какой признак измеряют в килограммах?", answerFirst: true },
+    reason: "У слова ״light״ есть значение «не тяжёлый». Обратный перевод ״bright״ даёт «яркий» и не объясняет упоминание веса.",
+    companion: { slug: "ru-eng-false-friends-russian", label: "Что делать с похожими по звучанию словами?" },
+  },
+  "ru-eng-phrasal-verbs-whole-meaning": {
+    lang: "ru",
+    title: "Куда поставить местоимение в короткой записке?",
+    problem: "Капитан пишет ״The path is flooded. We must call off the hike.״ Замените повторное упоминание похода местоимением и сохраните смысл сообщения.",
+    steps: [
+      "Из-за затопленной тропы поход отменяют. Здесь ״call off״ означает «отменить». Перевод одного слова ״call״ как «позвонить» изменил бы решение капитана.",
+      "Название похода заменяем местоимением ״it״. У этого разделяемого глагола короткое личное местоимение стоит между частями.",
+      "Получаем ״We must call it off.״ Для проверки замените выражение одним глаголом. ״We must cancel it.״ Решение осталось тем же.",
+    ],
+    check: "Гость отказался от приглашения. Восстановите реплику с разделяемым глаголом. ״I had to ___ because I was away.״",
+    answer: "turn it down",
+    choice: { alternative: "turn down it", hint: "Вспомните место короткого местоимения между двумя частями глагола.", answerFirst: false },
+    reason: "Когда приглашение заменено словом ״it״, местоимение ставят между ״turn״ и ״down״. С полным существительным возможна фраза ״turn down the invitation״.",
+    companion: { slug: "ru-eng-bilingual-dictionary-reverse", label: "Как проверить значение выражения обратным переводом?" },
   },
 };
