@@ -1,5 +1,7 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[January 1 UTC · Triangle heights and grades 4–6 collections](KitaAlef-WORKSHEET-ALTITUDES-2027-01-01.md) · [Live checks](../content/completion/worksheet-altitudes-jan01-live.json) · [Eligible counts and curriculum review](../content/completion/worksheet-eligible-status.json)
+
 [January 1 · Grade 4 algorithms and all 2,520 difficulty filters](KitaAlef-WORKSHEET-ALGORITHMS-FOUR-2027-01-01.md) · [Live receipts](../content/completion/worksheet-algorithms-four-jan01-live.json) · [Counts and curriculum assessment](../content/completion/worksheet-eligible-status.json)
 
 [January 1 · Grade 2 calendar and all 2,520 difficulty filters](KitaAlef-WORKSHEET-CALENDAR-TWO-2027-01-01.md) · [Live receipts](../content/completion/worksheet-calendar-two-jan01-live.json) · [Counts and curriculum assessment](../content/completion/worksheet-eligible-status.json)
@@ -72,7 +74,7 @@
 
 [December 27 · Preschool listening and story activities](KitaAlef-PRESCHOOL-LISTENING-2026-12-27.md) · [Live evidence](../content/completion/preschool-listening-dec27-live.json)
 
-On January 1 release a35a9240 served 7,143 standalone worksheets. All 2,520 eligible difficulty cells and 630 distinct URL unions passed. We checked every page of each named filter and each all-level result. Two age holds and thirteen lesson links remain under review.
+On January 1 UTC release 9e4fb914 served 7,143 standalone worksheets. All 2,520 eligible difficulty cells and 630 distinct URL unions passed. We checked all 193 pages of the 30 affected filters. Two age holds and twelve lesson links remain under review.
 
 This change supersedes PR #69. It preserves the newer public first-page PDF raster preview, protected originals, current content batches and existing canonical URLs.
 
