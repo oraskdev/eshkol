@@ -1,6 +1,6 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2027-01-01T14:09:02.648501+00:00",
+  "verifiedAt": "2027-01-01T14:36:12.197076+00:00",
   "verifiedRelease": "9f8a0f51c115528d4f6ec03f52e9ffd7b3005fe2",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
@@ -270,12 +270,12 @@
       "target": 2520,
       "verifiedProductionCount": 2520,
       "remaining": 0,
-      "qualityVerification": "7,143 live standalone URLs. All 2,520 eligible levels and 630 unique URL unions passed, including the separate Hebrew task and lesson age check.",
+      "qualityVerification": "Recounted 7,143 live standalone worksheets and every eligible pair. Verified all 2,520 difficulty cells and all 630 URL unions, including a separate check of distinct Hebrew tasks with age-matched lessons. Rebuilt and checked 6,641 static originals. Checked 17 signed downloads on an isolated build.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-road-six-jan01-live.json",
+      "productionEvidence": "content/completion/worksheet-calendar-one-jan01-live.json",
       "nextAction": "Review the 13 older lesson links and two age holds separately. Retain the 2,141 unmapped pairs for curriculum assessment and monitor the inspection list.",
-      "lastCheckedAt": "2027-01-01T10:32:49.443161+00:00",
+      "lastCheckedAt": "2027-01-01T14:36:12.197076+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "thresholdChanges": [],
@@ -310,7 +310,8 @@
       "productionEvidence": "content/completion/worksheet-fc6b18ce-live.json",
       "nextAction": "Thirteen worksheet links still need age review. Six have no grade overlap. Keep Hebrew-specific gaps separate from the eligibility floor.",
       "lastCheckedAt": "2026-12-31T03:57:45+00:00",
-      "civicsPendingEvidence": "content/completion/worksheet-civics-dec31-pending.json"
+      "civicsPendingEvidence": "content/completion/worksheet-civics-dec31-pending.json",
+      "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json"
     },
     {
       "section": "12",
@@ -324,7 +325,8 @@
       "productionEvidence": "content/completion/worksheet-fc6b18ce-live.json",
       "nextAction": "Complete remaining signed export and assistive technology checks. Physical printing unverified.",
       "lastCheckedAt": "2026-12-31T03:57:45+00:00",
-      "civicsPendingEvidence": "content/completion/worksheet-civics-dec31-pending.json"
+      "civicsPendingEvidence": "content/completion/worksheet-civics-dec31-pending.json",
+      "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json"
     },
     {
       "section": "13",
@@ -451,7 +453,8 @@
       "jan01GrammarEvidence": "content/completion/grammar-jan01.json",
       "jan01ScholarshipsEvidence": "content/completion/scholarships-jan01.json",
       "jan01EnglishLanguagesEvidence": "content/completion/english-languages-jan01.json",
-      "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json"
+      "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json",
+      "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json"
     },
     {
       "section": "18",
@@ -498,7 +501,8 @@
       "jan01GrammarEvidence": "content/completion/grammar-jan01.json",
       "jan01ScholarshipsEvidence": "content/completion/scholarships-jan01.json",
       "jan01EnglishLanguagesEvidence": "content/completion/english-languages-jan01.json",
-      "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json"
+      "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json",
+      "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json"
     },
     {
       "section": "19",
@@ -573,7 +577,8 @@
       "jan01GrammarEvidence": "content/completion/grammar-jan01.json",
       "jan01ScholarshipsEvidence": "content/completion/scholarships-jan01.json",
       "jan01EnglishLanguagesEvidence": "content/completion/english-languages-jan01.json",
-      "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json"
+      "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json",
+      "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json"
     },
     {
       "section": "21",
@@ -693,7 +698,8 @@
       "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json",
       "jan01ScholarshipsEvidence": "content/completion/scholarships-jan01.json",
       "jan01EnglishLanguagesEvidence": "content/completion/english-languages-jan01.json",
-      "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json"
+      "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json",
+      "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json"
     },
     {
       "section": "25",
@@ -740,7 +746,8 @@
       "jan01GrammarEvidence": "content/completion/grammar-jan01.json",
       "jan01ScholarshipsEvidence": "content/completion/scholarships-jan01.json",
       "jan01EnglishLanguagesEvidence": "content/completion/english-languages-jan01.json",
-      "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json"
+      "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json",
+      "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json"
     },
     {
       "section": "26",
@@ -820,12 +827,12 @@
       "target": 5000,
       "verifiedProductionCount": 7143,
       "remaining": 0,
-      "qualityVerification": "7,143 live standalone URLs. All 2,520 eligible levels and 630 unique URL unions passed, including the separate Hebrew task and lesson age check.",
+      "qualityVerification": "Recounted 7,143 live standalone worksheets and every eligible pair. Verified all 2,520 difficulty cells and all 630 URL unions, including a separate check of distinct Hebrew tasks with age-matched lessons. Rebuilt and checked 6,641 static originals. Checked 17 signed downloads on an isolated build.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-road-six-jan01-live.json",
+      "productionEvidence": "content/completion/worksheet-calendar-one-jan01-live.json",
       "nextAction": "Review the 13 older lesson links and two age holds separately. Retain the 2,141 unmapped pairs for curriculum assessment and monitor the inspection list.",
-      "lastCheckedAt": "2027-01-01T10:32:49.443161+00:00",
+      "lastCheckedAt": "2027-01-01T14:36:12.197076+00:00",
       "languageReview": "The Hebrew instruction check with age-matched lessons passed all 2,520 groups. This is a separate quality check, with one URL per normalized prompt at each level."
     },
     "toolsAndGames": {
@@ -1781,7 +1788,8 @@
     "jan01EnglishPractice": "IndexNow returned HTTP 200 at 08:57:40 UTC for all ten lesson changes. Carry 2,963 public URLs into the existing quota rotation. The latest Search Console aggregate predates this release. No Google or Bing verdict for these revisions. GA4 API disabled.",
     "jan01WorksheetRoadSafety": "PR #724 was integrated by #841. Retain 2,973 inspection paths until a URL-specific result is available. Live authenticated downloads were unavailable. The merged production build passed isolated signed-file checks.",
     "jan01EnglishLanguages": "No signed-in production dashboard or delivery receipt. GA4 API disabled. Keep 2,980 public URLs in quota-limited inspection follow-up. Grade 7–9 English has 14 worked examples without interactive feedback. Across all bands 38 lessons still lack a worked example. Native-language review is pending.",
-    "jan01ElementaryEnglish": "No signed-in production dashboard or delivery receipt. GA4 API disabled. Keep 2,990 public URLs in quota-limited inspection follow-up. Grade 7–9 English has 14 worked examples without interactive feedback. Across all bands 28 lessons still lack a worked example. 37 further lessons have examples without interactive choices."
+    "jan01ElementaryEnglish": "No signed-in production dashboard or delivery receipt. GA4 API disabled. Keep 2,990 public URLs in quota-limited inspection follow-up. Grade 7–9 English has 14 worked examples without interactive feedback. Across all bands 28 lessons still lack a worked example. 37 further lessons have examples without interactive choices.",
+    "jan01WorksheetCalendarOne": "The quota was used before the current release. Carry 2,990 URLs into inspection follow-up. No production test account available for signed files. Keep the two age holds, 13 source-link reviews and 2,141 curriculum assessments separate from accepted placements."
   },
   "preschoolScienceVerification": {
     "verifiedAt": "2026-12-10T09:20:53.383155+00:00",
@@ -6318,5 +6326,22 @@
     },
     "pendingInspectionFile": "content/completion/elementary-english-jan01.json#inspectionFollowUp",
     "pendingCount": 2990
+  },
+  "jan01WorksheetCalendarOne": {
+    "checkedAt": "2027-01-01T14:36:12.197076+00:00",
+    "release": "9f8a0f51c115528d4f6ec03f52e9ffd7b3005fe2",
+    "deploy": "dep-dcrqfqbncjis73c0bau0",
+    "report": "docs/KitaAlef-WORKSHEET-CALENDAR-ONE-2027-01-01.md",
+    "evidence": "content/completion/worksheet-calendar-one-jan01-live.json",
+    "eligibleCells": 2520,
+    "belowMinimum": 0,
+    "verifiedUnions": 630,
+    "reviewOnlyCount": 2141,
+    "pendingInspectionFile": "content/completion/worksheet-calendar-one-jan01-live.json#inspectionFollowUp",
+    "pendingCount": 2990,
+    "cellsAtMinimum": 1027,
+    "unionsAtMinimum": 112,
+    "lessonReviewCount": 13,
+    "hebrewSameGradeLessonBelowTen": 0
   }
 }
