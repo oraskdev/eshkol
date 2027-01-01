@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[January 1 UTC · Triangle heights and grades 4–6 collections](KitaAlef-WORKSHEET-ALTITUDES-2027-01-01.md) · [Live checks](../content/completion/worksheet-altitudes-jan01-live.json) · [Eligible counts and curriculum review](../content/completion/worksheet-eligible-status.json)
+
 [January 1 · Grade 4 algorithms and all 2,520 difficulty filters](KitaAlef-WORKSHEET-ALGORITHMS-FOUR-2027-01-01.md) · [Live receipts](../content/completion/worksheet-algorithms-four-jan01-live.json) · [Counts and curriculum assessment](../content/completion/worksheet-eligible-status.json)
 
 [January 1 · Feedback in all 42 grades 4–6 English lessons](KitaAlef-ENGLISH-FEEDBACK-2027-01-01.md) · [Live evidence](../content/completion/english-feedback-jan01.json)
