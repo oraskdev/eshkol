@@ -30,7 +30,19 @@ const workshopAnswers = {
   "english-workshop-evidence": "The grass is wet.",
 };
 
+const middleSchoolAnswers = {
+  "en-the-more-the-better": "The longer",
+  "en-very-much-better-comparatives": "much",
+  "en-future-time-clause-present": "opens",
+  "en-unless-first-conditional": "press",
+  "en-a-few-or-a-little": "a few",
+  "en-zero-article-generalisations": "Pianos",
+  "en-used-to-past-habits": "use to",
+  "en-next-last-no-preposition": "last Friday",
+};
+
 const answers = {
+  ...middleSchoolAnswers,
   ...workshopAnswers,
   "english-phrasal-verb-particle": "Please pick it up.",
   "english-subject-object-questions": "Who did Rami thank?",
@@ -69,18 +81,19 @@ it("gives each English lesson an independent problem and transfer question", () 
   expect(new Set(tasks).size).toBe(tasks.length);
 });
 
-it.each(Object.keys(workshopAnswers))("links %s to a different reciprocal practice task in grades 4–6", slug => {
+it.each([...Object.keys(workshopAnswers), ...Object.keys(middleSchoolAnswers)])("links %s to reciprocal practice in the same age band", slug => {
+  const peers = Object.hasOwn(middleSchoolAnswers, slug) ? middleSchoolAnswers : workshopAnswers;
   const example = englishExplanations[slug];
   const next = example.companion!;
   expect(next.slug).not.toBe(slug);
-  expect(Object.hasOwn(workshopAnswers, next.slug)).toBe(true);
+  expect(Object.hasOwn(peers, next.slug)).toBe(true);
   expect(englishExplanations[next.slug].companion?.slug).toBe(slug);
   const html = renderToStaticMarkup(createElement(EnglishExample, { example }));
   expect(html).toContain('href="/learn/' + next.slug + '#worked-explanation"');
   expect(html).toContain(next.label);
 });
 
-it.each(Object.entries(grammarAnswers))("offers two distinct choices and a retry hint for %s", (slug, answer) => {
+it.each(Object.entries({ ...grammarAnswers, ...middleSchoolAnswers }))("offers two distinct choices and a retry hint for %s", (slug, answer) => {
   const example = englishExplanations[slug];
   const choice = example.choice!;
   expect(choice.alternative).not.toEqual(answer);

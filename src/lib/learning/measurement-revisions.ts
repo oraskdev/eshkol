@@ -3,6 +3,14 @@ import textReview from "./text-review-paths.json";
 
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 const recorded: Record<string, string> = {
+  "/learn/en-the-more-the-better": "2027-01-01T04:52:56.482Z",
+  "/learn/en-very-much-better-comparatives": "2027-01-01T04:52:56.482Z",
+  "/learn/en-future-time-clause-present": "2027-01-01T04:52:56.482Z",
+  "/learn/en-unless-first-conditional": "2027-01-01T04:52:56.482Z",
+  "/learn/en-a-few-or-a-little": "2027-01-01T04:52:56.482Z",
+  "/learn/en-zero-article-generalisations": "2027-01-01T04:52:56.482Z",
+  "/learn/en-used-to-past-habits": "2027-01-01T04:52:56.482Z",
+  "/learn/en-next-last-no-preposition": "2027-01-01T04:52:56.482Z",
   "/worksheets/arabic-rhythm-path": "2027-01-01T03:25:40.928Z",
   "/worksheets/arabic-syllable-puppets": "2027-01-01T03:25:40.928Z",
   "/worksheets/arabic-beat-conductor": "2027-01-01T03:25:40.928Z",
