@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2027-01-01T14:36:12.197076+00:00",
-  "verifiedRelease": "9f8a0f51c115528d4f6ec03f52e9ffd7b3005fe2",
+  "verifiedAt": "2027-01-01T16:09:36.968101+00:00",
+  "verifiedRelease": "52e3e9199c0814faea919b4bac17970683f335b3",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -119,7 +119,8 @@
       "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json",
       "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json",
       "jan01EnglishLanguagesEvidence": "content/completion/english-languages-jan01.json",
-      "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json"
+      "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json",
+      "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json"
     },
     {
       "section": "4",
@@ -262,7 +263,8 @@
       "jan01GrammarEvidence": "content/completion/grammar-jan01.json",
       "jan01EnglishPracticeEvidence": "content/completion/english-practice-jan01.json",
       "jan01EnglishLanguagesEvidence": "content/completion/english-languages-jan01.json",
-      "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json"
+      "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json",
+      "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json"
     },
     {
       "section": "10",
@@ -397,7 +399,8 @@
       "jan01GrammarEvidence": "content/completion/grammar-jan01.json",
       "jan01ScholarshipsEvidence": "content/completion/scholarships-jan01.json",
       "jan01EnglishLanguagesEvidence": "content/completion/english-languages-jan01.json",
-      "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json"
+      "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json",
+      "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json"
     },
     {
       "section": "16",
@@ -454,7 +457,8 @@
       "jan01ScholarshipsEvidence": "content/completion/scholarships-jan01.json",
       "jan01EnglishLanguagesEvidence": "content/completion/english-languages-jan01.json",
       "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json",
-      "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json"
+      "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json",
+      "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json"
     },
     {
       "section": "18",
@@ -502,7 +506,8 @@
       "jan01ScholarshipsEvidence": "content/completion/scholarships-jan01.json",
       "jan01EnglishLanguagesEvidence": "content/completion/english-languages-jan01.json",
       "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json",
-      "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json"
+      "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json",
+      "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json"
     },
     {
       "section": "19",
@@ -578,7 +583,8 @@
       "jan01ScholarshipsEvidence": "content/completion/scholarships-jan01.json",
       "jan01EnglishLanguagesEvidence": "content/completion/english-languages-jan01.json",
       "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json",
-      "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json"
+      "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json",
+      "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json"
     },
     {
       "section": "21",
@@ -699,7 +705,8 @@
       "jan01ScholarshipsEvidence": "content/completion/scholarships-jan01.json",
       "jan01EnglishLanguagesEvidence": "content/completion/english-languages-jan01.json",
       "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json",
-      "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json"
+      "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json",
+      "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json"
     },
     {
       "section": "25",
@@ -747,7 +754,8 @@
       "jan01ScholarshipsEvidence": "content/completion/scholarships-jan01.json",
       "jan01EnglishLanguagesEvidence": "content/completion/english-languages-jan01.json",
       "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json",
-      "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json"
+      "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json",
+      "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json"
     },
     {
       "section": "26",
@@ -816,12 +824,12 @@
       "target": 2000,
       "verifiedProductionCount": 2138,
       "remaining": 0,
-      "qualityVerification": "Live acceptance count of 2,138 on 9f8a0f51 from the public editorial progress endpoint.",
+      "qualityVerification": "Live acceptance count of 2,138 on 52e3e919 from the public editorial progress endpoint.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/elementary-english-jan01.json",
+      "productionEvidence": "content/completion/middle-feedback-jan01.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2027-01-01T14:09:02.648501+00:00"
+      "lastCheckedAt": "2027-01-01T16:09:36.968101+00:00"
     },
     "worksheets": {
       "target": 5000,
@@ -894,12 +902,12 @@
       "target": 9600,
       "verifiedProductionCount": 12176,
       "remaining": 0,
-      "qualityVerification": "Live acceptance count of 12,176 on 9f8a0f51 from the public editorial progress endpoint.",
+      "qualityVerification": "Live acceptance count of 12,176 on 52e3e919 from the public editorial progress endpoint.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/elementary-english-jan01.json",
+      "productionEvidence": "content/completion/middle-feedback-jan01.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2027-01-01T14:09:02.648501+00:00"
+      "lastCheckedAt": "2027-01-01T16:09:36.968101+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -927,23 +935,23 @@
       "target": 50000,
       "verifiedProductionCount": 53539,
       "remaining": 0,
-      "qualityVerification": "Live acceptance count of 53,539 on 9f8a0f51 from the public editorial progress endpoint.",
+      "qualityVerification": "Live acceptance count of 53,539 on 52e3e919 from the public editorial progress endpoint.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/elementary-english-jan01.json",
+      "productionEvidence": "content/completion/middle-feedback-jan01.json",
       "nextAction": "Sample age fit, clarity and mathematical variety in each skill. Preserve the independent solver and repeat delivery checks on revision.",
-      "lastCheckedAt": "2027-01-01T14:09:02.648501+00:00"
+      "lastCheckedAt": "2027-01-01T16:09:36.968101+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
       "verifiedProductionCount": 1094,
       "remaining": 0,
-      "qualityVerification": "Live acceptance count of 1,094 on 9f8a0f51 from the public editorial progress endpoint.",
+      "qualityVerification": "Live acceptance count of 1,094 on 52e3e919 from the public editorial progress endpoint.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/elementary-english-jan01.json",
+      "productionEvidence": "content/completion/middle-feedback-jan01.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2027-01-01T14:09:02.648501+00:00"
+      "lastCheckedAt": "2027-01-01T16:09:36.968101+00:00"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -957,7 +965,7 @@
       "lastCheckedAt": "2027-01-01T02:23:38.263Z"
     }
   },
-  "deployment": "dep-dcrqfqbncjis73c0bau0",
+  "deployment": "dep-dcrs60u1egvs73bqef5g",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1789,7 +1797,8 @@
     "jan01WorksheetRoadSafety": "PR #724 was integrated by #841. Retain 2,973 inspection paths until a URL-specific result is available. Live authenticated downloads were unavailable. The merged production build passed isolated signed-file checks.",
     "jan01EnglishLanguages": "No signed-in production dashboard or delivery receipt. GA4 API disabled. Keep 2,980 public URLs in quota-limited inspection follow-up. Grade 7–9 English has 14 worked examples without interactive feedback. Across all bands 38 lessons still lack a worked example. Native-language review is pending.",
     "jan01ElementaryEnglish": "No signed-in production dashboard or delivery receipt. GA4 API disabled. Keep 2,990 public URLs in quota-limited inspection follow-up. Grade 7–9 English has 14 worked examples without interactive feedback. Across all bands 28 lessons still lack a worked example. 37 further lessons have examples without interactive choices.",
-    "jan01WorksheetCalendarOne": "The quota was used before the current release. Carry 2,990 URLs into inspection follow-up. No production test account available for signed files. Keep the two age holds, 13 source-link reviews and 2,141 curriculum assessments separate from accepted placements."
+    "jan01WorksheetCalendarOne": "The quota was used before the current release. Carry 2,990 URLs into inspection follow-up. No production test account available for signed files. Keep the two age holds, 13 source-link reviews and 2,141 curriculum assessments separate from accepted placements.",
+    "jan01MiddleFeedback": "No signed-in production dashboard or delivery receipt. GA4 API disabled. Keep 2,996 public URLs in quota-limited inspection follow-up. Across all bands 28 English lessons lack a worked example. Another 23 have examples without interactive choices."
   },
   "preschoolScienceVerification": {
     "verifiedAt": "2026-12-10T09:20:53.383155+00:00",
@@ -6343,5 +6352,61 @@
     "unionsAtMinimum": 112,
     "lessonReviewCount": 13,
     "hebrewSameGradeLessonBelowTen": 0
+  },
+  "jan01MiddleFeedback": {
+    "checkedAt": "2027-01-01T16:09:36.968101+00:00",
+    "report": "docs/KitaAlef-MIDDLE-FEEDBACK-2027-01-01.md",
+    "evidence": "content/completion/middle-feedback-jan01.json",
+    "release": "52e3e9199c0814faea919b4bac17970683f335b3",
+    "deployment": "dep-dcrs60u1egvs73bqef5g",
+    "pr": 844,
+    "paths": [
+      "/learn/past-english",
+      "/learn/en-ed-endings",
+      "/learn/english-first-second-conditional",
+      "/learn/en-will-or-going-to",
+      "/learn/english-phrasal-verb-particle",
+      "/learn/en-its-or-it-is",
+      "/learn/english-subject-object-questions",
+      "/learn/en-question-tags-auxiliary",
+      "/learn/english-past-continuous-interrupted",
+      "/learn/en-for-or-since-duration",
+      "/learn/en-adjective-order",
+      "/learn/en-relative-who-which-that",
+      "/learn/en-scanning-details",
+      "/learn/en-email-sign-off"
+    ],
+    "counts": {
+      "guides": 2246,
+      "lessons": 2138,
+      "worksheets": 7143,
+      "workedExercises": 53539,
+      "detailedExplanations": 1094,
+      "calendarAndInstitutionPages": 300,
+      "games": 60,
+      "toolsAndGames": 330,
+      "calendarPages": 300,
+      "institutions": 56,
+      "healthyNewsSources": 113,
+      "publicPagesExcludingNews": 12176,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "englishWorked": 81,
+    "englishInteractive": 58,
+    "englishReviewed": 109,
+    "middleSchool": {
+      "lessons": 40,
+      "worked": 40,
+      "interactive": 40
+    },
+    "newsByLanguage": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "pendingInspectionFile": "content/completion/middle-feedback-jan01.json#inspectionFollowUp",
+    "pendingCount": 2996
   }
 }
