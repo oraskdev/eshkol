@@ -10,6 +10,16 @@ export const worksheetEdits: Readonly<Partial<Record<string, string>>> = {
 };
 
 const recorded: Record<string, string> = {
+  "/learn/en-should-advice": "2027-01-01T07:53:03.255Z",
+  "/learn/en-say-or-tell": "2027-01-01T07:53:03.255Z",
+  "/learn/english-experience-finished-time": "2027-01-01T07:53:03.255Z",
+  "/learn/oral-history-event-before-reference": "2027-01-01T07:53:03.255Z",
+  "/learn/english-stative-verbs-no-ing": "2027-01-01T07:53:03.255Z",
+  "/learn/en-present-passive-is-are": "2027-01-01T07:53:03.255Z",
+  "/learn/en-get-on-get-in-transport": "2027-01-01T07:53:03.255Z",
+  "/learn/en-possessive-s-or-noun-noun": "2027-01-01T07:53:03.255Z",
+  "/learn/en-main-idea-not-too-broad": "2027-01-01T07:53:03.255Z",
+  "/learn/en-email-subject-line": "2027-01-01T07:53:03.255Z",
   "/learn/en-the-more-the-better": "2027-01-01T04:52:56.482Z",
   "/learn/en-very-much-better-comparatives": "2027-01-01T04:52:56.482Z",
   "/learn/en-future-time-clause-present": "2027-01-01T04:52:56.482Z",

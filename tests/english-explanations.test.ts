@@ -31,6 +31,16 @@ const workshopAnswers = {
 };
 
 const middleSchoolAnswers = {
+  "en-should-advice": "shouldn't",
+  "en-say-or-tell": "said",
+  "english-experience-finished-time": "painted",
+  "oral-history-event-before-reference": "had written",
+  "english-stative-verbs-no-ing": "know",
+  "en-present-passive-is-are": "is",
+  "en-get-on-get-in-transport": "get on",
+  "en-possessive-s-or-noun-noun": "bus stop",
+  "en-main-idea-not-too-broad": "Saving water in the class garden",
+  "en-email-subject-line": "Choir shirts – send sizes by Monday",
   "en-the-more-the-better": "The longer",
   "en-very-much-better-comparatives": "much",
   "en-future-time-clause-present": "opens",
@@ -70,7 +80,7 @@ it.each(Object.entries(answers))("keeps %s age-matched with a separate answer an
   expect(prompt.match(/<li>/g)).toHaveLength(3);
   expect(prompt).not.toContain("״");
   expect(prompt).toContain('<bdi lang="en" dir="ltr">');
-  expect(key).toContain('<p dir="ltr" lang="en"><strong>' + answer + "</strong>");
+  expect(key).toContain('<p dir="ltr" lang="en"><strong>' + renderToStaticMarkup(answer) + "</strong>");
   expect(key).toContain("<summary>");
   expect(key).toContain(example.reason.split("״")[0]);
 });
@@ -101,7 +111,7 @@ it.each(Object.entries({ ...grammarAnswers, ...middleSchoolAnswers }))("offers t
   const html = renderToStaticMarkup(createElement(EnglishExample, { example }));
   const options = html.split('role="group"')[1].split('role="status"')[0];
   expect(options.match(/aria-pressed="false"/g)).toHaveLength(2);
-  expect(options).toContain(">" + choice.alternative + "<");
-  expect(options).toContain(">" + answer + "<");
-  expect(options.indexOf(">" + answer + "<") < options.indexOf(">" + choice.alternative + "<")).toBe(choice.answerFirst);
+  expect(options).toContain(">" + renderToStaticMarkup(choice.alternative) + "<");
+  expect(options).toContain(">" + renderToStaticMarkup(answer) + "<");
+  expect(options.indexOf(">" + renderToStaticMarkup(answer) + "<") < options.indexOf(">" + renderToStaticMarkup(choice.alternative) + "<")).toBe(choice.answerFirst);
 });
