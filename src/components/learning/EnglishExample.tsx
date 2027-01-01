@@ -1,3 +1,4 @@
+import { practiceLabels } from "./english-practice-labels";
 import Link from "next/link";
 import { EnglishChoice } from "./EnglishChoice";
 import type { EnglishExample as Example } from "@/lib/learning/english-explanations";
@@ -11,23 +12,25 @@ function bilingual(text: string) {
 }
 
 export function EnglishExample({ example }: { example: Example }) {
+  const lang = example.lang ?? "he";
+  const labels = practiceLabels[lang];
   return (
-    <section id="worked-explanation" tabIndex={-1} lang="he" dir="rtl"
+    <section id="worked-explanation" tabIndex={-1} lang={lang} dir={lang === "ru" ? "ltr" : "rtl"}
       className={`resource-preview ${styles.example}`} aria-labelledby="worked-title">
       <h2 id="worked-title">{bilingual(example.title)}</h2>
       <p>{bilingual(example.problem)}</p>
       <ol>{example.steps.map(step => <li key={step}>{bilingual(step)}</li>)}</ol>
-      <h3>בדיקה עצמית</h3>
+      <h3>{labels.check}</h3>
       <p>{bilingual(example.check)}</p>
-      {example.choice && <EnglishChoice key={example.check} answer={example.answer} choice={example.choice} />}
+      {example.choice && <EnglishChoice lang={lang} key={example.check} answer={example.answer} choice={example.choice} />}
       <details>
-        <summary>הצגת תשובה והסבר</summary>
+        <summary>{labels.reveal}</summary>
         <p dir="ltr" lang="en"><strong>{example.answer}</strong></p>
         <p>{bilingual(example.reason)}</p>
       </details>
       {example.companion && (
         <p className={styles.companion}>
-          לתרגול נוסף באנגלית –{" "}
+          {labels.more} –{" "}
           <Link href={"/learn/" + example.companion.slug + "#worked-explanation"} prefetch={false}>
             {example.companion.label}
           </Link>

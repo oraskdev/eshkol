@@ -1,0 +1,30 @@
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { expect, it } from "vitest";
+import { EnglishPractice } from "../src/app/(national)/admin/growth/EnglishPractice";
+import { englishPractice } from "../src/lib/growth/english-practice";
+
+it("distinguishes unavailable inventory from measured gaps", () => {
+  const summary = englishPractice([]);
+  expect(summary).toBeNull();
+  expect(renderToStaticMarkup(createElement(EnglishPractice, { summary }))).toContain("אינם זמינים");
+});
+
+it("counts distinct English pages by exact band and language and links to the needed work", () => {
+  const paper = { slug: "english-phrasal-verb-particle", band: "ז׳–ט׳", title: "דוגמה", subject: "אנגלית" };
+  const summary = englishPractice([
+    paper, paper,
+    { ...paper, slug: "ru-eng-past-simple-ed-did", lang: "ru" },
+    { ...paper, slug: "ar-en-passive-voice", lang: "ar" },
+    { ...paper, slug: "no-example", band: "ד׳–ו׳" },
+    { ...paper, slug: "another", subject: "חשבון" },
+  ]);
+  expect(summary).toMatchObject({ total: 4, worked: 3, interactive: 2 });
+  expect(summary?.rows).toHaveLength(4);
+  expect(summary?.rows.find(row => row.lang === "ru")).toMatchObject({ interactive: 1, gaps: [] });
+  const html = renderToStaticMarkup(createElement(EnglishPractice, { summary }));
+  expect(html).toContain('href="/learn/' + paper.slug + '#worked-explanation"');
+  expect(html).toContain('href="/learn/no-example"');
+  expect(html).not.toContain('href="/learn/another"');
+  expect(html).not.toContain('href="/learn/ru-eng-past-simple-ed-did"');
+});

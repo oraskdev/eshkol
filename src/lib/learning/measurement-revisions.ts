@@ -10,6 +10,14 @@ export const worksheetEdits: Readonly<Partial<Record<string, string>>> = {
 };
 
 const recorded: Record<string, string> = {
+  "/learn/ar-en-passive-voice": "2027-01-01T10:51:09.849Z",
+  "/learn/ru-eng-past-simple-ed-did": "2027-01-01T10:51:09.849Z",
+  "/learn/ru-eng-irregular-verbs-three-forms": "2027-01-01T10:51:09.849Z",
+  "/learn/ru-eng-present-perfect-or-past-simple": "2027-01-01T10:51:09.849Z",
+  "/learn/ru-eng-opinion-paragraph-reasons": "2027-01-01T10:51:09.849Z",
+  "/learn/ru-eng-false-friends-russian": "2027-01-01T10:51:09.849Z",
+  "/learn/ru-eng-bilingual-dictionary-reverse": "2027-01-01T10:51:09.849Z",
+  "/learn/ru-eng-phrasal-verbs-whole-meaning": "2027-01-01T10:51:09.849Z",
   "/worksheets/road6-routes": "2027-01-01T09:16:57.135Z",
   "/worksheets/road6-map-key": "2027-01-01T09:16:57.135Z",
   "/worksheets/road6-stop-line": "2027-01-01T09:16:57.135Z",
