@@ -272,3 +272,32 @@ it("only records grade revisions with matching live lastmod, after a successful 
     await clean();
   }
 });
+
+it("submits a worksheet edit once, only when the public sitemap matches the revision", async () => {
+  const { worksheetEdits } = await import("../src/lib/learning/measurement-revisions");
+  const path = "/worksheets/estimate-then-measure-cm-n6";
+  const urls = [path, "/worksheets/number-line-jumps"].map(p => "https://kitaalef.com" + p);
+  await db.editorialOpportunity.deleteMany({ where: { key: "indexnow-sent" } });
+  const initial = site(urls);
+  await submitIndexNow(db, initial.fetcher, commit);
+  expect(initial.posts[0].urlList).toEqual(urls);
+  async function submit(letter: string, date: string, status: number) {
+    const release = letter.repeat(40);
+    const mock = site(urls, release);
+    const fetcher = (async (url: string, init?: RequestInit) => {
+      if (url.endsWith("/sitemaps/pages.xml")) {
+        return new Response("<urlset>" + urls.map(u =>
+          `<url><loc>${u}</loc><lastmod>${date}</lastmod></url>`).join("") + "</urlset>");
+      }
+      if (url === "https://www.bing.com/indexnow" && status !== 200) return new Response("", { status });
+      return mock.fetcher(url, init);
+    }) as typeof fetch;
+    await submitIndexNow(db, fetcher, release);
+    return mock.posts.map(post => post.urlList);
+  }
+  const date = worksheetEdits[path]!;
+  expect(await submit("b", new Date(Date.parse(date) - 1).toISOString(), 200)).toEqual([]);
+  await expect(submit("c", date, 503)).rejects.toThrow("IndexNow HTTP 503");
+  expect(await submit("c", date, 200)).toEqual([[urls[0]]]);
+  expect(await submit("d", date, 200)).toEqual([]);
+});

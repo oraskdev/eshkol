@@ -8,10 +8,10 @@ import { localePath } from "../../src/lib/i18n/config";
 import { SITE } from "../../src/lib/public-site";
 
 import { activityEditions, gradeCollections, catalogAck, indexNowStateKey as STATE, newsCatalogs } from "../../src/lib/growth/news-catalog-receipts";
-import { measurementRevisions } from "../../src/lib/learning/measurement-revisions";
+import { measurementRevisions, worksheetEdits } from "../../src/lib/learning/measurement-revisions";
 
 // Keep the original URL hashes for rollback. A separate prefixed marker tracks
-// a reviewed lesson or catalog revision, only when the live sitemap confirms its date.
+// a reviewed lesson, worksheet or catalog revision, only when the live sitemap confirms its date.
 // Start at rollout to avoid replaying the historical catalogue.
 const REVISION_START = "2026-12-17";
 // Runs once per release after that release serves traffic; only sitemap URLs are sent.
@@ -58,8 +58,12 @@ async function inventory(fetcher: typeof fetch) {
       urls.add(url.href);
       const catalog = collections.get(url.pathname);
       if (catalog?.marker && catalog.date === row.lastmod) revisions.set(url.href, catalog.marker);
-      const revised = measurementRevisions[url.pathname];
-      if (/^\/learn\/[a-z0-9-]+$/.test(url.pathname) && revised && revised >= REVISION_START && revised === row.lastmod) {
+      // A new worksheet already gets a URL receipt. Only track explicit edits
+      // to existing standalone sheets, never bulk publication or grade dates.
+      const revised = /^\/worksheets\/[a-z0-9-]+$/.test(url.pathname)
+        ? worksheetEdits[url.pathname]
+        : /^\/learn\/[a-z0-9-]+$/.test(url.pathname) ? measurementRevisions[url.pathname] : undefined;
+      if (revised && revised >= REVISION_START && revised === row.lastmod) {
         revisions.set(url.href, "r:" + digest(url.href + "#" + revised));
       }
     }
@@ -86,7 +90,7 @@ export async function submitIndexNow(db: PrismaClient, fetcher: typeof fetch = f
   });
   if (!all) return null;
   const fresh = all.urls.filter(u => !sent.has(all.revisions.get(u) ?? digest(u))).slice(0, LIMIT);
-  const edits = fresh.filter(u => u.startsWith(SITE + "/learn/") && all.revisions.has(u) && sent.has(digest(u)));
+  const edits = fresh.filter(u => all.revisions.has(u) && sent.has(digest(u)));
   if (fresh.length) {
     const res = await fetcher(ENDPOINT, {
       method: "POST",
@@ -123,9 +127,13 @@ export async function submitIndexNow(db: PrismaClient, fetcher: typeof fetch = f
       const revision = all.revisions.get(u);
       if (revision) sent.add(revision);
     }
-    if (edits.length) console.info("IndexNow lesson revisions", JSON.stringify({
-      commit, status: res.status, count: edits.length, paths: edits.slice(0, 20).map(u => new URL(u).pathname),
-    }));
+    for (const [prefix, label] of [["/learn/", "IndexNow lesson revisions"], ["/worksheets/", "IndexNow worksheet revisions"]] as const) {
+      const paths = edits.map(u => new URL(u).pathname).filter(p =>
+        p.startsWith(prefix) && (prefix === "/learn/" || worksheetEdits[p]));
+      if (paths.length) console.info(label, JSON.stringify({
+        commit, status: res.status, count: paths.length, paths: paths.slice(0, 20),
+      }));
+    }
   }
   const data = { cluster: "indexnow", query: commit, state: "SUBMITTED", source: ENDPOINT, reason: JSON.stringify([...sent]), assessedAt: new Date() };
   await db.editorialOpportunity.upsert({ where: { key: STATE }, create: { key: STATE, ...data }, update: data });
