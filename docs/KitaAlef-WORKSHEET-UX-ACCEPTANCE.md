@@ -1,5 +1,7 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[January 1 · Preschool Arabic sounds, Grade 3 time and all 630 live worksheet filters](KitaAlef-ARABIC-SOUNDS-2027-01-01.md) · [Evidence](../content/completion/worksheet-sounds-jan01-live.json) · [Coverage and curriculum review](../content/completion/worksheet-eligible-status.json)
+
 [January 1 · Arabic reading worksheets for grades 10–12 and live coverage](KitaAlef-ARABIC-READING-2027-01-01.md) · [Checks](../content/completion/worksheet-arabic-jan01-pending.json)
 
 [December 31 · Grades 7–9 Hebrew calendar worksheets and live coverage](KitaAlef-CALENDAR-WINDOWS-2026-12-31.md) · [Checks](../content/completion/worksheet-calendar-dec31-pending.json)
@@ -60,7 +62,7 @@
 
 [December 27 · Preschool listening and story activities](KitaAlef-PRESCHOOL-LISTENING-2026-12-27.md) · [Live evidence](../content/completion/preschool-listening-dec27-live.json)
 
-As of December 31, all 2,520 eligible difficulty cells and 630 unique-URL unions reached ten even after excluding general preschool labels. The separate Hebrew-only review found 36 cells below ten in 9 pairs. Thirteen worksheet links still need age review. Checked 6,619 static printables, two new live previews and their protected originals on an isolated production build.
+On January 1 release 794d7460 had 7,136 standalone worksheets. All 2,520 levels and 630 unique URL unions reached ten, including a separate Hebrew instruction check with age-matched lessons. Thirteen older lesson links and two age holds remain under review. We checked all 6,634 static printables, 15 live previews and their signed originals on an isolated production build.
 
 This change supersedes PR #69. It preserves the newer public first-page PDF raster preview, protected originals, current content batches and existing canonical URLs.
 

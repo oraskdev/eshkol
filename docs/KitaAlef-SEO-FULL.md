@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[January 1 · Preschool Arabic sounds, Grade 3 time and all 630 live worksheet filters](KitaAlef-ARABIC-SOUNDS-2027-01-01.md) · [Evidence](../content/completion/worksheet-sounds-jan01-live.json) · [Coverage and curriculum review](../content/completion/worksheet-eligible-status.json)
+
 [January 1 · Scholarship editions and seven-day source checks](KitaAlef-SCHOLARSHIPS-2027-01-01.md) · [Evidence](../content/completion/scholarships-jan01.json)
 
 [January 1 · Eight English grammar self-checks and news verification](KitaAlef-GRAMMAR-2027-01-01.md) · [Evidence](../content/completion/grammar-jan01.json)
