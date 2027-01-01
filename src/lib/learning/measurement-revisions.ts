@@ -4,6 +4,7 @@ import textReview from "./text-review-paths.json";
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 // Revised standalone printables reuse their canonical URL. Keep initial publication dates separate.
 export const worksheetEdits: Readonly<Partial<Record<string, string>>> = {
+  "/worksheets/triangle-altitudes": "2027-01-01T20:14:01.485Z",
   "/worksheets/ruler-nearest-cm-practice-n6": "2027-01-01T06:16:29.297Z",
   "/worksheets/estimate-then-measure-cm-n6": "2027-01-01T06:16:29.297Z",
   "/worksheets/ruler-nearest-cm-detective-t19": "2027-01-01T06:16:29.297Z",
@@ -446,7 +447,7 @@ const recorded: Record<string, string> = {
   "/learn/shekels-agorot-change": "2026-12-17",
   "/learn/cut-with-greatest-common-divisor": "2026-12-17",
   "/learn/divisibility-sum-of-digits": "2026-12-17",
-  "/learn/triangle-area-half-rectangle": "2026-12-17",
+  "/learn/triangle-area-half-rectangle": "2027-01-01T20:14:01.485Z",
   "/learn/trapezoid-area-two-triangles": "2026-12-17",
   "/learn/triangle-angle-sum-tear": "2026-12-17",
   "/learn/right-triangle-acute-angles-sum": "2026-12-17",
