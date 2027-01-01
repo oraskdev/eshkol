@@ -11,6 +11,12 @@ export const worksheetEdits: Readonly<Partial<Record<string, string>>> = {
 };
 
 const recorded: Record<string, string> = {
+  "/worksheets/grades/4/geometry": "2027-01-01T21:12:51.833Z",
+  "/worksheets/grades/4/math": "2027-01-01T21:12:51.833Z",
+  "/worksheets/grades/5/geometry": "2027-01-01T21:12:51.833Z",
+  "/worksheets/grades/5/math": "2027-01-01T21:12:51.833Z",
+  "/worksheets/grades/6/geometry": "2027-01-01T21:12:51.833Z",
+  "/worksheets/grades/6/math": "2027-01-01T21:12:51.833Z",
   "/learn/english-time-invitations": "2027-01-01T17:47:48.375Z",
   "/learn/compare-partitive-measures": "2027-01-01T17:47:48.375Z",
   "/learn/english-workshop-entrance": "2027-01-01T17:47:48.375Z",
