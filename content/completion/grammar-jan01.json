@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T00:34:49+00:00",
+  "checkedAt": "2027-01-01T01:16:14+00:00",
   "report": "docs/KitaAlef-GRAMMAR-2027-01-01.md",
   "evidence": "content/completion/grammar-jan01.json",
   "release": "7456c15b02488a6e265f7ff1995c401a5ffeb51a",
@@ -8622,6 +8622,14 @@
     [
       "2026-12-31T23:55:01.334529976Z",
       "KitaRadar check completed growth-reports"
+    ],
+    [
+      "2027-01-01T00:14:15.538877888Z",
+      "SEO coverage done 146 inspected 5 IndexNow 7267/13278 indexed"
+    ],
+    [
+      "2027-01-01T00:24:32.379123803Z",
+      "SEO coverage done 150 inspected 230 IndexNow 7272/13278 indexed"
     ]
   ],
   "releaseReceipts": [
@@ -8707,6 +8715,66 @@
     ],
     [
       "2027-01-01T00:31:13.709348841Z",
+      "KitaRadar job failed israeli-education AggregateError"
+    ],
+    [
+      "2027-01-01T01:03:28.889142374Z",
+      "KitaAlef verified release canonicals 7456c15b02488a6e265f7ff1995c401a5ffeb51a 13330"
+    ],
+    [
+      "2027-01-01T01:03:31.886690063Z",
+      "IndexNow grade collections {\"commit\":\"7456c15b02488a6e265f7ff1995c401a5ffeb51a\",\"status\":200,\"received\":\"2027-01-01T01:03:31.885Z\",\"revisions\":[{\"path\":\"/worksheets/grades/5\",\"date\":\"2026-12-31T06:17:48.075Z\"},{\"path\":\"/worksheets/grades/5/civics\",\"date\":\"2026-12-31T06:17:48.075Z\"},{\"path\":\"/worksheets/grades/6\",\"date\":\"2026-12-31T06:17:48.075Z\"},{\"path\":\"/worksheets/grades/6/civics\",\"date\":\"2026-12-31T06:17:48.075Z\"},{\"path\":\"/worksheets/grades/7\",\"date\":\"2026-12-31T19:18:33.774Z\"},{\"path\":\"/worksheets/grades/7/hebrew-calendar\",\"date\":\"2026-12-31T19:18:33.774Z\"},{\"path\":\"/worksheets/grades/8\",\"date\":\"2026-12-31T19:18:33.774Z\"},{\"path\":\"/worksheets/grades/8/hebrew-calendar\",\"date\":\"2026-12-31T19:18:33.774Z\"},{\"path\":\"/worksheets/grades/9\",\"date\":\"2026-12-31T19:18:33.774Z\"},{\"path\":\"/worksheets/grades/9/hebrew-calendar\",\"date\":\"2026-12-31T19:18:33.774Z\"},{\"path\":\"/worksheets/grades/10\",\"date\":\"2026-12-31T22:18:11.048Z\"},{\"path\":\"/worksheets/grades/10/arabic\",\"date\":\"2026-12-31T22:18:11.048Z\"},{\"path\":\"/worksheets/grades/11\",\"date\":\"2026-12-31T22:18:11.048Z\"},{\"path\":\"/worksheets/grades/11/arabic\",\"date\":\"2026-12-31T22:18:11.048Z\"},{\"path\":\"/worksheets/grades/12\",\"date\":\"2026-12-31T22:18:11.048Z\"},{\"path\":\"/worksheets/grades/12/arabic\",\"date\":\"2026-12-31T22:18:11.048Z\"}]}"
+    ],
+    [
+      "2027-01-01T01:03:31.886747115Z",
+      "IndexNow news activities {\"commit\":\"7456c15b02488a6e265f7ff1995c401a5ffeb51a\",\"status\":200,\"received\":\"2027-01-01T01:03:31.885Z\",\"revisions\":[{\"path\":\"/news/clemson-internship-goal\",\"date\":\"2026-12-31T16:50:17.675Z\"},{\"path\":\"/news/washu-light-magnetism\",\"date\":\"2026-12-31T17:47:04.558Z\"},{\"path\":\"/news/marquette-king-service-series\",\"date\":\"2026-12-31T18:50:50.377Z\"},{\"path\":\"/news/hawaii-research-list\",\"date\":\"2026-12-31T19:46:24.471Z\"},{\"path\":\"/news/boise-geology-mentoring\",\"date\":\"2026-12-31T15:50:15.347Z\"},{\"path\":\"/news/exeter-mistletoe-record-scale\",\"date\":\"2026-12-31T14:50:59.325Z\"},{\"path\":\"/news/berkeley-oakland-air-grid\",\"date\":\"2026-12-31T13:49:57.983Z\"},{\"path\":\"/news/uncg-document-wait\",\"date\":\"2026-12-31T12:47:35.737Z\"},{\"path\":\"/news/utah-sardinia-recipes\",\"date\":\"2026-12-31T11:52:49.867Z\"},{\"path\":\"/news/hilo-geography-boards\",\"date\":\"2026-12-31T10:50:51.383Z\"},{\"path\":\"/news/washu-light-patterns\",\"date\":\"2026-12-31T09:47:39.342Z\"},{\"path\":\"/news/maui-preschool-books\",\"date\":\"2026-12-31T08:47:08.893Z\"},{\"path\":\"/news/gardner-degree-share\",\"date\":\"2026-12-31T07:50:56.545Z\"},{\"path\":\"/ar/news/clemson-internship-goal\",\"date\":\"2026-12-31T16:50:17.675Z\"},{\"path\":\"/ar/news/washu-light-magnetism\",\"date\":\"2026-12-31T17:47:04.558Z\"},{\"path\":\"/ar/news/marquette-king-service-series\",\"date\":\"2026-12-31T18:50:50.377Z\"},{\"path\":\"/ar/news/hawaii-research-list\",\"date\":\"2026-12-31T19:46:24.471Z\"},{\"path\":\"/ar/news/boise-geology-mentoring\",\"date\":\"2026-12-31T15:50:15.347Z\"},{\"path\":\"/ar/news/exeter-mistletoe-record-scale\",\"date\":\"2026-12-31T14:50:59.325Z\"},{\"path\":\"/ar/news/berkeley-oakland-air-grid\",\"date\":\"2026-12-31T13:49:57.983Z\"},{\"path\":\"/ar/news/uncg-document-wait\",\"date\":\"2026-12-31T12:47:35.737Z\"},{\"path\":\"/ar/news/utah-sardinia-recipes\",\"date\":\"2026-12-31T11:52:49.867Z\"},{\"path\":\"/ar/news/hilo-geography-boards\",\"date\":\"2026-12-31T10:50:51.383Z\"},{\"path\":\"/ar/news/washu-light-patterns\",\"date\":\"2026-12-31T09:47:39.342Z\"},{\"path\":\"/ar/news/maui-preschool-books\",\"date\":\"2026-12-31T08:47:08.893Z\"},{\"path\":\"/ar/news/gardner-degree-share\",\"date\":\"2026-12-31T07:50:56.545Z\"},{\"path\":\"/en/news/clemson-internship-goal\",\"date\":\"2026-12-31T16:50:17.675Z\"},{\"path\":\"/en/news/washu-light-magnetism\",\"date\":\"2026-12-31T17:47:04.558Z\"},{\"path\":\"/en/news/marquette-king-service-series\",\"date\":\"2026-12-31T18:50:50.377Z\"},{\"path\":\"/en/news/hawaii-research-list\",\"date\":\"2026-12-31T19:46:24.471Z\"},{\"path\":\"/en/news/boise-geology-mentoring\",\"date\":\"2026-12-31T15:50:15.347Z\"},{\"path\":\"/en/news/exeter-mistletoe-record-scale\",\"date\":\"2026-12-31T14:50:59.325Z\"},{\"path\":\"/en/news/berkeley-oakland-air-grid\",\"date\":\"2026-12-31T13:49:57.983Z\"},{\"path\":\"/en/news/uncg-document-wait\",\"date\":\"2026-12-31T12:47:35.737Z\"},{\"path\":\"/en/news/utah-sardinia-recipes\",\"date\":\"2026-12-31T11:52:49.867Z\"},{\"path\":\"/en/news/hilo-geography-boards\",\"date\":\"2026-12-31T10:50:51.383Z\"},{\"path\":\"/en/news/washu-light-patterns\",\"date\":\"2026-12-31T09:47:39.342Z\"},{\"path\":\"/en/news/maui-preschool-books\",\"date\":\"2026-12-31T08:47:08.893Z\"},{\"path\":\"/en/news/gardner-degree-share\",\"date\":\"2026-12-31T07:50:56.545Z\"},{\"path\":\"/ru/news/clemson-internship-goal\",\"date\":\"2026-12-31T16:50:17.675Z\"},{\"path\":\"/ru/news/washu-light-magnetism\",\"date\":\"2026-12-31T17:47:04.558Z\"},{\"path\":\"/ru/news/marquette-king-service-series\",\"date\":\"2026-12-31T18:50:50.377Z\"},{\"path\":\"/ru/news/hawaii-research-list\",\"date\":\"2026-12-31T19:46:24.471Z\"},{\"path\":\"/ru/news/boise-geology-mentoring\",\"date\":\"2026-12-31T15:50:15.347Z\"},{\"path\":\"/ru/news/exeter-mistletoe-record-scale\",\"date\":\"2026-12-31T14:50:59.325Z\"},{\"path\":\"/ru/news/berkeley-oakland-air-grid\",\"date\":\"2026-12-31T13:49:57.983Z\"},{\"path\":\"/ru/news/uncg-document-wait\",\"date\":\"2026-12-31T12:47:35.737Z\"},{\"path\":\"/ru/news/utah-sardinia-recipes\",\"date\":\"2026-12-31T11:52:49.867Z\"},{\"path\":\"/ru/news/hilo-geography-boards\",\"date\":\"2026-12-31T10:50:51.383Z\"},{\"path\":\"/ru/news/washu-light-patterns\",\"date\":\"2026-12-31T09:47:39.342Z\"},{\"path\":\"/ru/news/maui-preschool-books\",\"date\":\"2026-12-31T08:47:08.893Z\"},{\"path\":\"/ru/news/gardner-degree-share\",\"date\":\"2026-12-31T07:50:56.545Z\"}]}"
+    ],
+    [
+      "2027-01-01T01:03:31.88745722Z",
+      "IndexNow lesson revisions {\"commit\":\"7456c15b02488a6e265f7ff1995c401a5ffeb51a\",\"status\":200,\"count\":24,\"paths\":[\"/learn/english-workshop-lost\",\"/learn/english-workshop-people\",\"/learn/english-workshop-place\",\"/learn/english-workshop-contrast\",\"/learn/english-workshop-choice\",\"/learn/english-workshop-missing\",\"/learn/english-workshop-time\",\"/learn/english-workshop-evidence\",\"/learn/english-phrasal-verb-particle\",\"/learn/english-subject-object-questions\",\"/learn/english-past-continuous-interrupted\",\"/learn/en-will-or-going-to\",\"/learn/en-can-for-ability\",\"/learn/en-verb-es-spelling\",\"/learn/en-frequency-words\",\"/learn/en-some-or-any\",\"/learn/en-adjective-order\",\"/learn/en-email-sign-off\",\"/learn/en-scanning-details\",\"/learn/en-object-pronouns\"]}"
+    ],
+    [
+      "2027-01-01T01:03:31.946244167Z",
+      "IndexNow submitted {\"urls\":139,\"known\":13346}"
+    ],
+    [
+      "2027-01-01T01:12:15.12923893Z",
+      "SEO coverage done 150 inspected 450 IndexNow 7279/13330 indexed"
+    ],
+    [
+      "2027-01-01T01:15:01.158880708Z",
+      "KitaRadar check completed growth-alerts"
+    ],
+    [
+      "2027-01-01T01:15:01.164451589Z",
+      "KitaRadar check completed growth-reports"
+    ],
+    [
+      "2027-01-01T01:15:32.205259467Z",
+      "Education publisher check deferred beit-berl-tech-teaching-practicum fetch failed"
+    ],
+    [
+      "2027-01-01T01:15:42.701091967Z",
+      "Education publisher check deferred beit-berl-primary-teacher-observation fetch failed"
+    ],
+    [
+      "2027-01-01T01:15:42.845764494Z",
+      "Education notice held qasemi-family-conversation Primary publisher unavailable (robots, HTTP 403)"
+    ],
+    [
+      "2027-01-01T01:15:53.196051284Z",
+      "Education publisher check deferred beit-berl-adult-learning fetch failed"
+    ],
+    [
+      "2027-01-01T01:15:53.236495727Z",
+      "Education notice held qasemi-pharmacy-theory Primary publisher unavailable (robots, HTTP 403)"
+    ],
+    [
+      "2027-01-01T01:15:53.544181071Z",
+      "Education notice held winnipeg-halftime-score Primary publisher unavailable (robots, HTTP 403)"
+    ],
+    [
+      "2027-01-01T01:15:53.554078705Z",
       "KitaRadar job failed israeli-education AggregateError"
     ]
   ],
@@ -8804,6 +8872,10 @@
     [
       "2027-01-01T00:34:48.524471+00:00",
       9
+    ],
+    [
+      "2027-01-01T00:35:06.793465+00:00",
+      9
     ]
   ],
   "archiveCheck": {
@@ -8868,7 +8940,7 @@
   },
   "lastFeed": {
     "day": "2027-01-01",
-    "checked": "2027-01-01T00:34:22.449152+00:00",
+    "checked": "2027-01-01T01:16:13.868344+00:00",
     "zone": "Asia/Jerusalem",
     "rssAndSitemaps": {
       "he": 9,
