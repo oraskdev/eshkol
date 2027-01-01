@@ -44,3 +44,14 @@ export function englishPractice(lessons: readonly Lesson[]) {
     b.gaps.length - a.gaps.length || a.band.localeCompare(b.band, "he") || a.lang.localeCompare(b.lang));
   return { total: seen.size, worked, interactive, rows };
 }
+
+// One row per published age band and explanation language. Never export
+// titles, slugs, classroom activity or individual learner results here.
+export function englishPracticeRows(summary: NonNullable<ReturnType<typeof englishPractice>>) {
+  return [
+    ["band", "language", "lessons", "missing_example", "example_without_feedback", "interactive"],
+    ...summary.rows.map(({ band, lang, total, worked, interactive }) => [
+      band, lang, total, total - worked, worked - interactive, interactive,
+    ]),
+  ];
+}
