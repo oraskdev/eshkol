@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2027-01-01T07:30:41.749709+00:00",
-  "verifiedRelease": "71ce5d9fa6325254ffa5619007f5355f94f760c9",
+  "verifiedAt": "2027-01-01T09:00:34.508973+00:00",
+  "verifiedRelease": "34906d0116977280d62ee021e320dac784eb7638",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -257,7 +257,8 @@
       "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
       "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json",
       "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json",
-      "jan01GrammarEvidence": "content/completion/grammar-jan01.json"
+      "jan01GrammarEvidence": "content/completion/grammar-jan01.json",
+      "jan01EnglishPracticeEvidence": "content/completion/english-practice-jan01.json"
     },
     {
       "section": "10",
@@ -856,14 +857,14 @@
     },
     "healthyNewsSources": {
       "target": 100,
-      "verifiedProductionCount": 111,
+      "verifiedProductionCount": 114,
       "remaining": 0,
-      "qualityVerification": "Public progress reported 112 healthy education feeds in the previous 48 hours on the unchanged production release.",
+      "qualityVerification": "Live acceptance count of 114 on 34906d01 from the public editorial progress endpoint. See the release checks for scope.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/scholarships-jan01.json",
+      "productionEvidence": "content/completion/english-practice-jan01.json",
       "nextAction": "Recheck the 48-hour education feed count on the existing worker. Keep failed or stale feeds outside the total.",
-      "lastCheckedAt": "2027-01-01T02:23:38.263Z"
+      "lastCheckedAt": "2027-01-01T08:25:07.219Z"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -911,14 +912,14 @@
     },
     "detailedExplanations": {
       "target": 1000,
-      "verifiedProductionCount": 1058,
+      "verifiedProductionCount": 1076,
       "remaining": 0,
-      "qualityVerification": "Production acceptance count on fc6b18ce was 1,034. Read from the public progress endpoint after publication.",
+      "qualityVerification": "Live acceptance count of 1,076 on 34906d01 from the public editorial progress endpoint. See the release checks for scope.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/scholarships-jan01.json",
+      "productionEvidence": "content/completion/english-practice-jan01.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2027-01-01T02:23:38.263Z"
+      "lastCheckedAt": "2027-01-01T08:25:07.219Z"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -932,7 +933,7 @@
       "lastCheckedAt": "2027-01-01T02:23:38.263Z"
     }
   },
-  "deployment": "dep-dcrkib40916s73bobqj0",
+  "deployment": "dep-dcrlub40916s73bpfeog",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1755,11 +1756,12 @@
     "englishSelfChecks": "Render canceled #831 for lack of build minutes. Verify #816 through #831 together on production, covering 72 earlier paths and 8 English lessons. Preserve release queue, rollback and spend limits.",
     "englishReading": "Render canceled #832 for lack of build minutes. Verify #816 through #832 together on production, covering 80 earlier paths and 8 English lessons. Preserve release queue, rollback and spend limits.",
     "worksheetArabicReading": "Render exhausted the build pipeline minutes. Carry 11 Arabic paths with the prior 88 paths. No live credit. Preserve the independent queue and spending limits.",
-    "jan01News": "Ten reports in each language confirmed again. Local Winnipeg source checks succeeded. Render still received HTTP 403 on robots.txt at 05:25:35 UTC. Four Winnipeg paths remain excluded. Keep previous correction holds and recheck permissions before publication.",
+    "jan01News": "All 40 January 1 editions verified. Keep the Winnipeg item off the site. Render returned a robots 403. Hawaii robots 503 blocked a January 2 lead. The three remaining leads require a fresh check.",
     "jan01Grammar": "Eight grammar revisions and 16 previous English revisions verified live. Four Winnipeg URLs held on HTTP 403 for publisher robots. Follow up with the existing runner. Keep unresolved inspection paths and production role verification open.",
     "jan01Scholarships": "At 02:53:56 UTC the production crawler verified all 13,334 canonical pages on release 6d7158b1. The release job logged four IndexNow submissions at 02:53:59 UTC. At 02:54:22 UTC the coverage job recorded five URL inspections and four IndexNow submissions. These counts can overlap the publication ping. The rolling snapshot classified 7,320 of 13,334 as indexed, leaving 6,014 without confirmation. The aggregate provides no individual verdict for the four new paths. The last recorded Search Console submission covered nine sitemaps on December 31 at 13:15 UTC. The runner observes a 24-hour minimum and checks at most once an hour. No new sitemap submission was due. GA4 reported api-disabled. The report and alert checks ran at 02:21 UTC. Delivery was not observable.",
     "jan01MiddleEnglish": "Render verified 13,341 canonicals at 05:59:07 UTC on January 1. At 05:59:09 UTC IndexNow returned HTTP 200 for all eight named lesson revisions in d68d14da. Receipt confirms submission only. No Bing indexing verdict was available. Search Console last reported nine sitemap submissions at 13:15:36 UTC on December 31, within the 24-hour interval. The January 1 worker logged 1,200 inspections, reaching its daily cap. The last available rolling snapshot, at 02:54:22 UTC before this release, showed 7,320 of 13,334 as indexed. It gives no current Google verdict for the eight updates. Prioritize the revised lessons in future quota-limited checks.",
-    "jan01WorksheetRulers": "Three worksheet revisions received IndexNow HTTP 200. Check those pages in the existing inspection rotation. No URL-specific Google or Bing verdict. Keep #724 separate, two worksheet age holds, 13 lesson link checks and 2,141 unsupported combinations outside the affected minimums."
+    "jan01WorksheetRulers": "Three worksheet revisions received IndexNow HTTP 200. Check those pages in the existing inspection rotation. No URL-specific Google or Bing verdict. Keep #724 separate, two worksheet age holds, 13 lesson link checks and 2,141 unsupported combinations outside the affected minimums.",
+    "jan01EnglishPractice": "IndexNow returned HTTP 200 at 08:57:40 UTC for all ten lesson changes. Carry 2,963 public URLs into the existing quota rotation. The latest Search Console aggregate predates this release. No Google or Bing verdict for these revisions. GA4 API disabled."
   },
   "preschoolScienceVerification": {
     "verifiedAt": "2026-12-10T09:20:53.383155+00:00",
@@ -6125,5 +6127,55 @@
     "unionsAtMinimum": 113,
     "lessonReviewCount": 13,
     "hebrewSameGradeLessonBelowTen": 0
+  },
+  "jan01EnglishPractice": {
+    "checkedAt": "2027-01-01T09:00:34.508973+00:00",
+    "report": "docs/KitaAlef-ENGLISH-PRACTICE-2027-01-01.md",
+    "evidence": "content/completion/english-practice-jan01.json",
+    "release": "34906d0116977280d62ee021e320dac784eb7638",
+    "deployment": "dep-dcrlub40916s73bpfeog",
+    "pr": 840,
+    "paths": [
+      "/learn/en-should-advice",
+      "/learn/en-say-or-tell",
+      "/learn/english-experience-finished-time",
+      "/learn/oral-history-event-before-reference",
+      "/learn/english-stative-verbs-no-ing",
+      "/learn/en-present-passive-is-are",
+      "/learn/en-get-on-get-in-transport",
+      "/learn/en-possessive-s-or-noun-noun",
+      "/learn/en-main-idea-not-too-broad",
+      "/learn/en-email-subject-line"
+    ],
+    "counts": {
+      "guides": 2246,
+      "lessons": 2135,
+      "worksheets": 7136,
+      "workedExercises": 53539,
+      "detailedExplanations": 1076,
+      "calendarAndInstitutionPages": 300,
+      "games": 60,
+      "toolsAndGames": 330,
+      "calendarPages": 300,
+      "institutions": 56,
+      "healthyNewsSources": 114,
+      "publicPagesExcludingNews": 12166,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "englishWorked": 63,
+    "englishReviewed": 109,
+    "middleSchoolWorked": 32,
+    "middleSchoolReviewed": 40,
+    "middleSchoolRemaining": 8,
+    "newsByLanguage": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "pendingInspectionFile": "content/completion/english-practice-jan01.json#inspectionFollowUp",
+    "pendingCount": 2963,
+    "pendingPullRequest": 724
   }
 }
