@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[January 1 · Feedback in all 42 grades 4–6 English lessons](KitaAlef-ENGLISH-FEEDBACK-2027-01-01.md) · [Live evidence](../content/completion/english-feedback-jan01.json)
+
 [January 1 · Feedback in all 40 middle school English lessons](KitaAlef-MIDDLE-FEEDBACK-2027-01-01.md) · [Live evidence](../content/completion/middle-feedback-jan01.json)
 
 [January 1 · Ten elementary English lessons and feedback gaps](KitaAlef-ELEMENTARY-ENGLISH-2027-01-01.md) · [Live evidence](../content/completion/elementary-english-jan01.json)
