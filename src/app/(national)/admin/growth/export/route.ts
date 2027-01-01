@@ -18,7 +18,7 @@ export async function GET(request: Request) {
   if(!auth.isSuperAdmin) return new Response("Forbidden",{status:403,headers:{"Cache-Control":"private, no-store"}});
   const q=new URL(request.url).searchParams;
   const kind = q.get("report");
-  if (kind === "news-editions" || kind === "news-week" || kind === "news-activity-gaps") {
+  if (kind === "news-editions" || kind === "news-week" || kind === "news-activity-gaps" || kind === "news-sources") {
     const headers = { "Cache-Control":"private, no-store", "X-Robots-Tag":"noindex" };
     // News reports roll over at Jerusalem midnight. Never silently shift an old link.
     if (Array.from(q.keys()).some(key => key !== "report" && key !== "day") ||
@@ -28,6 +28,14 @@ export async function GET(request: Request) {
       const report = await newsEditionReport(new Date());
       if (q.get("day") !== report.date)
         return new Response("Refresh the daily news report", { status:409, headers });
+      if (kind === "news-sources") {
+        const days = report.previous.slice().reverse();
+        return csv([
+          ["jerusalem_day", "published_stories", "supporting_source_required", "matched_pairs", "needs_review"],
+          ...days.map(({ date, published, supporting: { required, matched } }) =>
+            [date, published, required, matched, required - matched]),
+        ], "news-sources-" + days[0].date + "-" + days[days.length - 1].date);
+      }
       if (kind === "news-activity-gaps") {
         const days = report.previous.slice().reverse();
         const start = days[0].date, end = days[days.length - 1].date;

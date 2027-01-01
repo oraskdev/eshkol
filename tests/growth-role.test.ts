@@ -185,3 +185,36 @@ it("exports the weekly activity gaps without article records or unreviewed hosts
     vi.useRealTimers();vi.restoreAllMocks();role.isSuperAdmin=false;
   }
 },30000);
+
+it("limits supporting-source exports to the seven completed Jerusalem days and never includes evidence", async () => {
+  const request = (query = "day=2027-01-02") => GET(new Request("https://kitaalef.test/admin/growth/export?report=news-sources&" + query));
+  vi.useFakeTimers({ toFake: ["Date"] });
+  vi.setSystemTime(new Date("2027-01-01T22:02:00Z"));
+  try {
+    role.isSuperAdmin = false;
+    expect((await request()).status).toBe(403);
+    role.isSuperAdmin = true;
+    expect((await request("day=2027-01-02&day=2027-01-02")).status).toBe(400);
+    expect((await request("day=2027-01-01")).status).toBe(409);
+    const stories = notices.filter(n => n.supportingSource).slice(-3);
+    await prisma.publication.createMany({ data: stories.map(({ slug, title, intro, sections, resource, url, supportingSource }, i) => ({
+      slug, title, intro, sections, resource, status: "PUBLISHED", origin: "test", category: "education", channel: "news",
+      publishedAt: new Date(i === 2 ? "2027-01-01T22:00:00Z" : "2027-01-01T21:59:59Z"),
+      evidence: [{ url, claimHash: "a".repeat(64) }, { url: supportingSource!.url, claimHash: (i ? "b" : "a").repeat(64) }],
+      version: "1",
+    })) });
+    const response = await request();
+    expect(response.headers.get("cache-control")).toBe("private, no-store");
+    expect(response.headers.get("x-robots-tag")).toBe("noindex");
+    const text = await response.text();
+    expect(text.split("\r\n")).toHaveLength(8);
+    expect(text.split("\r\n").at(-1)).toBe('"2027-01-01","2","2","1","1"');
+    expect(text).not.toMatch(/https:|aaaa|bbbb|2027-01-02/);
+    vi.spyOn(prisma.publication, "findMany").mockRejectedValueOnce(new Error("private"));
+    expect((await request()).status).toBe(503);
+  } finally {
+    vi.useRealTimers();
+    vi.restoreAllMocks();
+    role.isSuperAdmin = false;
+  }
+});

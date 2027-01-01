@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { expect, it } from "vitest";
 import { supportingVersion } from "../scripts/editorial/education-news";
 import { supportingReceipts } from "../src/lib/growth/news-edition-report";
-import { newsAuthor, publicationVariants } from "../src/lib/editorial/news-editions";
+import { newsAuthor, publicationVariants, newsCopy } from "../src/lib/editorial/news-editions";
 import { findResource } from "../src/lib/learning/catalog";
 import notices from "../content/news/education-notices.json";
 import art from "../content/news/art/versions.json";
@@ -61,4 +61,18 @@ it("links ten independently sourced originals to forty matching editions and tea
     for (const copy of variants) titles.add(copy.title);
   }
   expect(titles.size).toBe(40);
+});
+
+it("keeps the scholarship example distinct from real awards in all four editions", () => {
+  const n = notices.find(row => row.slug === "utah-scholarship-questions")!;
+  expect(notices.filter(row => row.url === n.url)).toHaveLength(1);
+  expect(findResource(n.resource)).toBeTruthy();
+  expect(n.verifiedParagraphHashes).toHaveLength(3);
+  const editions = publicationVariants({ ...n, channel: "news" });
+  expect(editions).toHaveLength(4);
+  for (const copy of editions) {
+    const body = JSON.stringify(newsCopy(n, copy.language)!.sections).replace(/[, ]/g, "");
+    expect(body).toMatch(/מומצאים|fictional|افتراضية|условные/);
+    expect(body.match(/\d{4}/g)?.map(Number)).toEqual([8000, 5000, 2000, 8000 - 5000 - 2000, 8000 - 5000]);
+  }
 });
