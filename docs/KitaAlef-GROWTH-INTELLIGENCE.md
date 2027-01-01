@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[January 1 · Ten elementary English lessons and feedback gaps](KitaAlef-ELEMENTARY-ENGLISH-2027-01-01.md) · [Live evidence](../content/completion/elementary-english-jan01.json)
+
 [January 1 · Arabic and Russian English practice and the national lesson report](KitaAlef-ENGLISH-LANGUAGES-2027-01-01.md) · [Live evidence](../content/completion/english-languages-jan01.json)
 
 [January 1 · Ten English lessons for Hebrew readers and remaining language gaps](KitaAlef-ENGLISH-PRACTICE-2027-01-01.md) · [Evidence](../content/completion/english-practice-jan01.json)
