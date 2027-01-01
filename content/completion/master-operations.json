@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2027-01-01T04:46:14.301495+00:00",
-  "verifiedRelease": "794d746069bdccb90d226c38ec9a32d0f5df90aa",
+  "verifiedAt": "2027-01-01T06:00:38.531632+00:00",
+  "verifiedRelease": "d68d14dab959b5fd508ed602c7ef541d717d88aa",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -932,7 +932,7 @@
       "lastCheckedAt": "2027-01-01T02:23:38.263Z"
     }
   },
-  "deployment": "dep-dcri5kek1f9s73b86khg",
+  "deployment": "dep-dcrjaqc0916s73bnc6sg",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1755,9 +1755,10 @@
     "englishSelfChecks": "Render canceled #831 for lack of build minutes. Verify #816 through #831 together on production, covering 72 earlier paths and 8 English lessons. Preserve release queue, rollback and spend limits.",
     "englishReading": "Render canceled #832 for lack of build minutes. Verify #816 through #832 together on production, covering 80 earlier paths and 8 English lessons. Preserve release queue, rollback and spend limits.",
     "worksheetArabicReading": "Render exhausted the build pipeline minutes. Carry 11 Arabic paths with the prior 88 paths. No live credit. Preserve the independent queue and spending limits.",
-    "jan01News": "January 1 reached ten reports in each language. Winnipeg remains excluded after a robots 403. Recheck the four earlier Hawaii corrections after publisher recovery. See docs/KitaAlef-SCHOLARSHIPS-2027-01-01.md",
+    "jan01News": "Ten reports in each language confirmed again. Local Winnipeg source checks succeeded. Render still received HTTP 403 on robots.txt at 05:25:35 UTC. Four Winnipeg paths remain excluded. Keep previous correction holds and recheck permissions before publication.",
     "jan01Grammar": "Eight grammar revisions and 16 previous English revisions verified live. Four Winnipeg URLs held on HTTP 403 for publisher robots. Follow up with the existing runner. Keep unresolved inspection paths and production role verification open.",
-    "jan01Scholarships": "At 02:53:56 UTC the production crawler verified all 13,334 canonical pages on release 6d7158b1. The release job logged four IndexNow submissions at 02:53:59 UTC. At 02:54:22 UTC the coverage job recorded five URL inspections and four IndexNow submissions. These counts can overlap the publication ping. The rolling snapshot classified 7,320 of 13,334 as indexed, leaving 6,014 without confirmation. The aggregate provides no individual verdict for the four new paths. The last recorded Search Console submission covered nine sitemaps on December 31 at 13:15 UTC. The runner observes a 24-hour minimum and checks at most once an hour. No new sitemap submission was due. GA4 reported api-disabled. The report and alert checks ran at 02:21 UTC. Delivery was not observable."
+    "jan01Scholarships": "At 02:53:56 UTC the production crawler verified all 13,334 canonical pages on release 6d7158b1. The release job logged four IndexNow submissions at 02:53:59 UTC. At 02:54:22 UTC the coverage job recorded five URL inspections and four IndexNow submissions. These counts can overlap the publication ping. The rolling snapshot classified 7,320 of 13,334 as indexed, leaving 6,014 without confirmation. The aggregate provides no individual verdict for the four new paths. The last recorded Search Console submission covered nine sitemaps on December 31 at 13:15 UTC. The runner observes a 24-hour minimum and checks at most once an hour. No new sitemap submission was due. GA4 reported api-disabled. The report and alert checks ran at 02:21 UTC. Delivery was not observable.",
+    "jan01MiddleEnglish": "Render verified 13,341 canonicals at 05:59:07 UTC on January 1. At 05:59:09 UTC IndexNow returned HTTP 200 for all eight named lesson revisions in d68d14da. Receipt confirms submission only. No Bing indexing verdict was available. Search Console last reported nine sitemap submissions at 13:15:36 UTC on December 31, within the 24-hour interval. The January 1 worker logged 1,200 inspections, reaching its daily cap. The last available rolling snapshot, at 02:54:22 UTC before this release, showed 7,320 of 13,334 as indexed. It gives no current Google verdict for the eight updates. Prioritize the revised lessons in future quota-limited checks."
   },
   "preschoolScienceVerification": {
     "verifiedAt": "2026-12-10T09:20:53.383155+00:00",
@@ -6057,5 +6058,53 @@
     "unionsAtMinimum": 113,
     "lessonReviewCount": 13,
     "hebrewSameGradeLessonBelowTen": 0
+  },
+  "jan01MiddleEnglish": {
+    "checkedAt": "2027-01-01T06:00:38.531632+00:00",
+    "report": "docs/KitaAlef-MIDDLE-ENGLISH-2027-01-01.md",
+    "evidence": "content/completion/middle-english-jan01.json",
+    "release": "d68d14dab959b5fd508ed602c7ef541d717d88aa",
+    "deployment": "dep-dcrjaqc0916s73bnc6sg",
+    "pr": 838,
+    "paths": [
+      "/learn/en-the-more-the-better",
+      "/learn/en-very-much-better-comparatives",
+      "/learn/en-future-time-clause-present",
+      "/learn/en-unless-first-conditional",
+      "/learn/en-a-few-or-a-little",
+      "/learn/en-zero-article-generalisations",
+      "/learn/en-used-to-past-habits",
+      "/learn/en-next-last-no-preposition"
+    ],
+    "counts": {
+      "guides": 2246,
+      "lessons": 2135,
+      "worksheets": 7136,
+      "workedExercises": 53539,
+      "detailedExplanations": 1066,
+      "calendarAndInstitutionPages": 300,
+      "games": 60,
+      "toolsAndGames": 330,
+      "calendarPages": 300,
+      "institutions": 56,
+      "healthyNewsSources": 114,
+      "publicPagesExcludingNews": 12166,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "englishWorked": 53,
+    "englishReviewed": 109,
+    "middleSchoolWorked": 22,
+    "middleSchoolReviewed": 40,
+    "middleSchoolRemaining": 18,
+    "newsByLanguage": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "pendingInspectionFile": "content/completion/middle-english-jan01.json#inspectionFollowUp",
+    "pendingCount": 2950,
+    "pendingPullRequest": 724
   }
 }
