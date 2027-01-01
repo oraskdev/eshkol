@@ -20149,5 +20149,48 @@
     "url": "https://www.ohchr.org/en/human-rights/universal-declaration/translations/arabic",
     "checkedAt": "2026-12-31",
     "sourceSha256": "8f3c6b67c18c63dff8e59e0858035b33a2033085679bf79e82aba8099a929a1a"
+  },
+  {
+    "lesson": "safer-school-route",
+    "sheets": [
+      "road6-routes",
+      "road6-map-key"
+    ],
+    "issuer": "UK Department for Transport · THINK!",
+    "title": "Map your journey · Ages 7–12",
+    "scope": "השוואת דרכי הליכה, איתור סיכון במפה ותכנון עם מבוגר. תרגול מקורי על נייר בנתונים בדויים, ללא יציאה לכביש.",
+    "printLabel": "THINK! · Ages 7–12 · Lesson 3",
+    "url": "https://www.think.gov.uk/resource/lesson-3-map-your-journey/",
+    "checkedAt": "2027-01-01",
+    "sourceSha256": "d86ea8801b65445f5edf064440525c82a76ba8996a7fdbd5a33f416bec788930"
+  },
+  {
+    "lesson": "reaction-and-braking",
+    "sheets": [
+      "road6-stop-line",
+      "road6-missing-distance",
+      "road6-attention"
+    ],
+    "issuer": "UK Department for Transport · THINK!",
+    "title": "The science of stopping · Ages 7–12",
+    "scope": "השפעת הסחות דעת על זמן תגובה והבחנה בין מרחק תגובה למרחק בלימה. תרגול מקורי על נייר בנתונים בדויים, ללא יציאה לכביש.",
+    "printLabel": "THINK! · Ages 7–12 · Lesson 6",
+    "url": "https://www.think.gov.uk/resource/lesson-6-science-of-stopping/",
+    "checkedAt": "2027-01-01",
+    "sourceSha256": "d13e22cf7c8505eb32f3a8d6eaa085a6f4da6eec793ff660c21cc6dbe9a848ed"
+  },
+  {
+    "lesson": "road-safety-campaign",
+    "sheets": [
+      "road6-poster",
+      "road6-message-test"
+    ],
+    "issuer": "UK Department for Transport · THINK!",
+    "title": "Campaign spotlight · Ages 7–12",
+    "scope": "התאמת מסר בטיחות בדרכים לקהל צעיר ובדיקת בהירותו בכיתה. תרגול מקורי על נייר בנתונים בדויים, ללא יציאה לכביש.",
+    "printLabel": "THINK! · Ages 7–12 · Lesson 5",
+    "url": "https://www.think.gov.uk/resource/lesson-5-campaign-spotlight/",
+    "checkedAt": "2027-01-01",
+    "sourceSha256": "42338e2dbb29098cf60b011c9af74b77f645d1ea864a442c42381fed8774afe2"
   }
 ]
