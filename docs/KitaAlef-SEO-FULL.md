@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[January 1 · Grade 6 road safety and all 630 worksheet filters](KitaAlef-ROAD-SIX-2027-01-01.md) · [Live evidence](../content/completion/worksheet-road-six-jan01-live.json) · [Coverage and curriculum review](../content/completion/worksheet-eligible-status.json)
+
 [January 1 · Ten English lessons for Hebrew readers and remaining language gaps](KitaAlef-ENGLISH-PRACTICE-2027-01-01.md) · [Evidence](../content/completion/english-practice-jan01.json)
 
 [January 1 · Exact and rounded lengths in Grades 2–3 and all 630 worksheet filters](KitaAlef-RULERS-2027-01-01.md) · [Live evidence](../content/completion/worksheet-rulers-jan01-live.json) · [Coverage and curriculum review](../content/completion/worksheet-eligible-status.json)
