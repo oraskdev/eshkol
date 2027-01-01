@@ -1,5 +1,21 @@
 [
   {
+    "lesson": "ruler-closest-centimetre-mark",
+    "sheets": [
+      "ruler-nearest-cm-practice-n6",
+      "estimate-then-measure-cm-n6",
+      "ruler-nearest-cm-detective-t19"
+    ],
+    "issuer": "Department for Education",
+    "title": "National curriculum in England · Mathematics · Years 2 and 3",
+    "scope": "בתוכנית לשנה השנייה אומדים ומודדים אורכים בסרגל בסנטימטרים. בשנה השלישית משווים, מחברים ומחסרים גם במילימטרים. לתלמידי כיתה ב׳ מומלץ להתחיל בספירת הרווחים בסרגל עם מבוגר. משימות החישוב במילימטרים מיועדות להעמקה בכיתה ג׳.",
+    "printLabel": "DfE · Mathematics · Years 2–3 · Measurement",
+    "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+    "checkedAt": "2027-01-01",
+    "sourceSha256": "7703acebae3285594db8b84f3cb04e7586926c7ce2e304caf2ad0deb7d3b721a",
+    "worksheetsOnly": true
+  },
+  {
     "lesson": "ar-kg-syllable-clapping",
     "sheets": [
       "arabic-rhythm-path",

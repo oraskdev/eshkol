@@ -2,6 +2,13 @@ import worksheetRelease from "./worksheet-publication-paths.json";
 import textReview from "./text-review-paths.json";
 
 // UTC date of the most recent substantive learning resource edit, retained across builds.
+// Revised standalone printables reuse their canonical URL. Keep initial publication dates separate.
+export const worksheetEdits: Readonly<Partial<Record<string, string>>> = {
+  "/worksheets/ruler-nearest-cm-practice-n6": "2027-01-01T06:16:29.297Z",
+  "/worksheets/estimate-then-measure-cm-n6": "2027-01-01T06:16:29.297Z",
+  "/worksheets/ruler-nearest-cm-detective-t19": "2027-01-01T06:16:29.297Z",
+};
+
 const recorded: Record<string, string> = {
   "/learn/en-the-more-the-better": "2027-01-01T04:52:56.482Z",
   "/learn/en-very-much-better-comparatives": "2027-01-01T04:52:56.482Z",
@@ -1156,4 +1163,4 @@ const reviewed = Object.fromEntries(textReview.paths.map((path) => [path, textRe
 // Later page edits and text reviews take priority over the first public date.
 const published = Object.fromEntries(worksheetRelease.paths.map(path => [path, worksheetRelease.date]));
 
-export const measurementRevisions: Readonly<Partial<Record<string, string>>> = { ...published, ...recorded, ...reviewed };
+export const measurementRevisions: Readonly<Partial<Record<string, string>>> = { ...published, ...recorded, ...reviewed, ...worksheetEdits };
