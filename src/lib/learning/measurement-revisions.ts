@@ -10,6 +10,18 @@ export const worksheetEdits: Readonly<Partial<Record<string, string>>> = {
 };
 
 const recorded: Record<string, string> = {
+  "/worksheets/road6-routes": "2027-01-01T09:16:57.135Z",
+  "/worksheets/road6-map-key": "2027-01-01T09:16:57.135Z",
+  "/worksheets/road6-stop-line": "2027-01-01T09:16:57.135Z",
+  "/worksheets/road6-missing-distance": "2027-01-01T09:16:57.135Z",
+  "/worksheets/road6-attention": "2027-01-01T09:16:57.135Z",
+  "/worksheets/road6-poster": "2027-01-01T09:16:57.135Z",
+  "/worksheets/road6-message-test": "2027-01-01T09:16:57.135Z",
+  "/learn/safer-school-route": "2027-01-01T09:16:57.135Z",
+  "/learn/reaction-and-braking": "2027-01-01T09:16:57.135Z",
+  "/learn/road-safety-campaign": "2027-01-01T09:16:57.135Z",
+  "/worksheets/grades/6/road-safety": "2027-01-01T09:16:57.135Z",
+  "/worksheets/grades/6": "2027-01-01T09:16:57.135Z",
   "/learn/en-should-advice": "2027-01-01T07:53:03.255Z",
   "/learn/en-say-or-tell": "2027-01-01T07:53:03.255Z",
   "/learn/english-experience-finished-time": "2027-01-01T07:53:03.255Z",
@@ -114,7 +126,6 @@ const recorded: Record<string, string> = {
   "/worksheets/recall-feedback-g789": "2026-12-30",
   "/worksheets/recall-cues-g789": "2026-12-30",
   "/worksheets/recall-calendar-g789": "2026-12-30",
-  "/worksheets/grades/6": "2026-12-31T06:17:48.075Z",
   "/worksheets/grades/5": "2026-12-31T06:17:48.075Z",
   "/worksheets/grades/4": "2026-12-31T02:49:55.715Z",
   "/worksheets/grades/6/statistics": "2026-12-30",
