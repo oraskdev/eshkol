@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[January 1 · Ten English lessons for Hebrew readers and remaining language gaps](KitaAlef-ENGLISH-PRACTICE-2027-01-01.md) · [Evidence](../content/completion/english-practice-jan01.json)
+
 [January 1 · Eight middle-school English self-checks and live gaps](KitaAlef-MIDDLE-ENGLISH-2027-01-01.md) · [Evidence](../content/completion/middle-english-jan01.json)
 
 [January 1 · Scholarship editions and seven-day source checks](KitaAlef-SCHOLARSHIPS-2027-01-01.md) · [Evidence](../content/completion/scholarships-jan01.json)
