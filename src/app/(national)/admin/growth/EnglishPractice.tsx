@@ -8,15 +8,16 @@ function lessonCount(total: number) {
 }
 
 export function EnglishPractice({ summary }: { summary: ReturnType<typeof englishPractice> }) {
+  const complete = summary?.rows.filter(row => !row.gaps.length) ?? [];
   return <section id="english-practice" aria-labelledby="english-practice-heading">
     <h3 id="english-practice-heading">תרגול בשיעורי אנגלית לפי גיל ושפת ההסבר</h3>
     {!summary ? <p>נתוני שיעורי האנגלית אינם זמינים כעת.</p> : <>
       <p>בקטלוג {lessonCount(summary.total)}. ב־{summary.worked} יש דוגמה פתורה וב־{summary.interactive} יש גם בחירת תשובה עם משוב.</p>
       <p>ללא דוגמה פתורה — {lessonCount(summary.total - summary.worked)}. עם דוגמה אך ללא בחירה עם משוב — {lessonCount(summary.worked - summary.interactive)}.</p>
       <p className="growth-muted">מלאי הקטלוג הציבורי כעת. כל כתובת נספרת פעם אחת בקבוצת הגיל של השיעור. הרשימה מסודרת לפי מספר השיעורים שעדיין חסרה בהם בחירה עם משוב.</p>
-      {summary.rows.map(({ band, lang, total, worked, interactive, gaps }) => {
+      {summary.rows.filter(row => row.gaps.length).map(({ band, lang, total, worked, interactive, gaps }) => {
         const label = <><strong>{band} · {languages[lang]}</strong> — {lessonCount(total)}, {worked} עם דוגמה פתורה, {interactive} עם משוב</>;
-        return gaps.length ? <details key={band + lang}>
+        return <details key={band + lang}>
           <summary style={{ minHeight: 44, paddingBlock: 12, cursor: "pointer" }}>{label}</summary>
           {[false, true].map(hasExample => {
             const lessons = gaps.filter(item => item.worked === hasExample);
@@ -30,8 +31,16 @@ export function EnglishPractice({ summary }: { summary: ReturnType<typeof englis
               </li>)}</ul>
             </div>;
           })}
-        </details> : <p key={band + lang}>{label}</p>;
+        </details>;
       })}
+      {complete.length > 0 && <details>
+        <summary style={{ minHeight: 44, paddingBlock: 12, cursor: "pointer" }}>
+          קבוצות שבהן יש משוב בכל השיעורים ({complete.length})
+        </summary>
+        {complete.map(({ band, lang, total }) => <p key={band + lang}>
+          <strong>{band} · {languages[lang]}</strong> — {lessonCount(total)}
+        </p>)}
+      </details>}
     </>}
   </section>;
 }

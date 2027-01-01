@@ -45,6 +45,20 @@ const workshopAnswers = {
 };
 
 const middleSchoolAnswers = {
+  "past-english": "Did Dan take a video?",
+  "en-ed-endings": "needed",
+  "english-first-second-conditional": "had",
+  "en-will-or-going-to": "We are going to make a sign.",
+  "english-phrasal-verb-particle": "Please pick it up.",
+  "en-its-or-it-is": "It’s just finished its lunch.",
+  "english-subject-object-questions": "Who did Rami thank?",
+  "en-question-tags-auxiliary": "didn’t she?",
+  "english-past-continuous-interrupted": "Maya was drawing when the phone rang.",
+  "en-for-or-since-duration": "for",
+  "en-adjective-order": "a large blue wooden chair",
+  "en-relative-who-which-that": "who",
+  "en-scanning-details": "Room 21",
+  "en-email-sign-off": "Best regards,",
   "en-should-advice": "shouldn't",
   "en-say-or-tell": "said",
   "english-experience-finished-time": "painted",
@@ -68,14 +82,6 @@ const middleSchoolAnswers = {
 const answers = {
   ...middleSchoolAnswers,
   ...workshopAnswers,
-  "english-phrasal-verb-particle": "Please pick it up.",
-  "english-subject-object-questions": "Who did Rami thank?",
-  "english-past-continuous-interrupted": "Maya was drawing when the phone rang.",
-  "en-will-or-going-to": "We are going to make a sign.",
-  "en-adjective-order": "a large blue wooden chair",
-  "en-email-sign-off": "Best regards,",
-  "en-scanning-details": "Room 21",
-  "en-its-or-it-is": "It’s just finished its lunch.",
 };
 
 it.each(Object.entries(answers))("keeps %s age-matched with a separate answer and readable English", (slug, answer) => {
