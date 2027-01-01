@@ -1,6 +1,6 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2027-01-01T19:07:55.614305+00:00",
+  "verifiedAt": "2027-01-01T20:01:42.318463+00:00",
   "verifiedRelease": "a35a9240e3e7854729b1f614551e8ce068359eac",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
@@ -277,9 +277,9 @@
       "qualityVerification": "Recounted 7,143 live standalone worksheets and every eligible pair. Verified all 2,520 difficulty cells and all 630 URL unions, including a separate check of distinct Hebrew tasks with age-matched lessons. Rebuilt and checked 6,641 static originals. Checked 17 signed downloads on an isolated build.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-calendar-two-jan01-live.json",
+      "productionEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json",
       "nextAction": "Review the 13 older lesson links and two age holds separately. Retain the 2,141 unmapped pairs for curriculum assessment and monitor the inspection list.",
-      "lastCheckedAt": "2027-01-01T17:11:45.440027+00:00",
+      "lastCheckedAt": "2027-01-01T20:01:42.318463+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "thresholdChanges": [],
@@ -308,15 +308,16 @@
       "target": "Every printable receives a usable preview, tasks and verified solutions",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Science and space in grades 4–6 now has 10 Hebrew worksheets in basic, intermediate and advanced and 13 in application. Verified eight planetary year tasks.",
+      "qualityVerification": "Checked the structure of 26,053 tasks, independently solved the 40 Grade 4 algorithms tasks, and matched all 17 sampled live previews to the build. Item-level review remains open.",
       "dependencies": "Protected QA sessions and print receipts",
       "status": "in_progress",
-      "productionEvidence": "content/completion/worksheet-fc6b18ce-live.json",
+      "productionEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json",
       "nextAction": "Thirteen worksheet links still need age review. Six have no grade overlap. Keep Hebrew-specific gaps separate from the eligibility floor.",
-      "lastCheckedAt": "2026-12-31T03:57:45+00:00",
+      "lastCheckedAt": "2027-01-01T20:01:42.318463+00:00",
       "civicsPendingEvidence": "content/completion/worksheet-civics-dec31-pending.json",
       "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json",
-      "jan01WorksheetCalendarTwoEvidence": "content/completion/worksheet-calendar-two-jan01-live.json"
+      "jan01WorksheetCalendarTwoEvidence": "content/completion/worksheet-calendar-two-jan01-live.json",
+      "jan01WorksheetAlgorithmsFourEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json"
     },
     {
       "section": "12",
@@ -324,15 +325,16 @@
       "target": "Mark, domain, QR and legibility across every export type",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "All 6,619 static papers checked for page count, preview and QR. Verified both new papers and solution texts against the protected originals on an isolated build.",
+      "qualityVerification": "Decoded QR links on 13,282 PDF pages and 6,641 first-page previews from the deployed source. Signed delivery verified for 17 originals in isolation. Live signed access and physical printing remain unverified.",
       "dependencies": "Per-file PDF and decoded QR evidence",
       "status": "in_progress",
-      "productionEvidence": "content/completion/worksheet-fc6b18ce-live.json",
+      "productionEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json",
       "nextAction": "Complete remaining signed export and assistive technology checks. Physical printing unverified.",
-      "lastCheckedAt": "2026-12-31T03:57:45+00:00",
+      "lastCheckedAt": "2027-01-01T20:01:42.318463+00:00",
       "civicsPendingEvidence": "content/completion/worksheet-civics-dec31-pending.json",
       "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json",
-      "jan01WorksheetCalendarTwoEvidence": "content/completion/worksheet-calendar-two-jan01-live.json"
+      "jan01WorksheetCalendarTwoEvidence": "content/completion/worksheet-calendar-two-jan01-live.json",
+      "jan01WorksheetAlgorithmsFourEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json"
     },
     {
       "section": "13",
@@ -431,7 +433,7 @@
       "dependencies": "Crawl, keyword review, authorized providers",
       "status": "in_progress",
       "productionEvidence": "content/completion/english-feedback-jan01.json",
-      "nextAction": "Keep the 3,008 distinct public URLs in inspectionFollowUp under the existing quotas, including all 24 revisions. Preserve earlier science and space checks.",
+      "nextAction": "Carry the 3,010 distinct public URLs in the latest worksheet inspectionFollowUp through existing quotas. Include all 24 lesson revisions, the earlier science and space checks and both Grade 4 algorithm pages newly flagged for inspection.",
       "lastCheckedAt": "2027-01-01T19:07:55.614305+00:00",
       "lessonNavigationEvidence": "content/completion/sorting-links-live.json",
       "lessonNavigationCheck": "Matched by age, subject and language. Verified canonical links on ten live pages. Ranking and traffic outcomes remain unconfirmed.",
@@ -465,7 +467,8 @@
       "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json",
       "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json",
       "jan01WorksheetCalendarTwoEvidence": "content/completion/worksheet-calendar-two-jan01-live.json",
-      "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json"
+      "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json",
+      "jan01WorksheetAlgorithmsFourEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json"
     },
     {
       "section": "18",
@@ -516,7 +519,8 @@
       "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json",
       "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json",
       "jan01WorksheetCalendarTwoEvidence": "content/completion/worksheet-calendar-two-jan01-live.json",
-      "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json"
+      "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json",
+      "jan01WorksheetAlgorithmsFourEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json"
     },
     {
       "section": "19",
@@ -595,7 +599,8 @@
       "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json",
       "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json",
       "jan01WorksheetCalendarTwoEvidence": "content/completion/worksheet-calendar-two-jan01-live.json",
-      "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json"
+      "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json",
+      "jan01WorksheetAlgorithmsFourEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json"
     },
     {
       "section": "21",
@@ -719,7 +724,8 @@
       "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json",
       "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json",
       "jan01WorksheetCalendarTwoEvidence": "content/completion/worksheet-calendar-two-jan01-live.json",
-      "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json"
+      "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json",
+      "jan01WorksheetAlgorithmsFourEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json"
     },
     {
       "section": "25",
@@ -770,7 +776,8 @@
       "jan01WorksheetCalendarOneEvidence": "content/completion/worksheet-calendar-one-jan01-live.json",
       "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json",
       "jan01WorksheetCalendarTwoEvidence": "content/completion/worksheet-calendar-two-jan01-live.json",
-      "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json"
+      "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json",
+      "jan01WorksheetAlgorithmsFourEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json"
     },
     {
       "section": "26",
@@ -853,9 +860,9 @@
       "qualityVerification": "Recounted 7,143 live standalone worksheets and every eligible pair. Verified all 2,520 difficulty cells and all 630 URL unions, including a separate check of distinct Hebrew tasks with age-matched lessons. Rebuilt and checked 6,641 static originals. Checked 17 signed downloads on an isolated build.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-calendar-two-jan01-live.json",
+      "productionEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json",
       "nextAction": "Review the 13 older lesson links and two age holds separately. Retain the 2,141 unmapped pairs for curriculum assessment and monitor the inspection list.",
-      "lastCheckedAt": "2027-01-01T17:11:45.440027+00:00",
+      "lastCheckedAt": "2027-01-01T20:01:42.318463+00:00",
       "languageReview": "The Hebrew instruction check with age-matched lessons passed all 2,520 groups. This is a separate quality check, with one URL per normalized prompt at each level."
     },
     "toolsAndGames": {
@@ -1815,7 +1822,8 @@
     "jan01WorksheetCalendarOne": "The quota was used before the current release. Carry 2,990 URLs into inspection follow-up. No production test account available for signed files. Keep the two age holds, 13 source-link reviews and 2,141 curriculum assessments separate from accepted placements.",
     "jan01MiddleFeedback": "No signed-in production dashboard or delivery receipt. GA4 API disabled. Keep 2,996 public URLs in quota-limited inspection follow-up. Across all bands 28 English lessons lack a worked example. Another 23 have examples without interactive choices.",
     "jan01WorksheetCalendarTwo": "The quota was used before the current release. Carry 2,996 URLs into inspection follow-up. No production test account available for signed files. Keep the two age holds, 13 source-link reviews and 2,141 curriculum assessments separate from accepted placements.",
-    "jan01EnglishFeedback": "No signed-in production dashboard or delivery receipt. GA4 API disabled. Keep 3,008 public URLs in quota-limited inspection follow-up. Across all bands 22 English lessons lack a worked example. Another five have examples without interactive choices."
+    "jan01EnglishFeedback": "No signed-in production dashboard or delivery receipt. GA4 API disabled. Keep 3,008 public URLs in quota-limited inspection follow-up. Across all bands 22 English lessons lack a worked example. Another five have examples without interactive choices.",
+    "jan01WorksheetAlgorithmsFour": "The quota was used before the current release. Carry 3,010 URLs into inspection follow-up. No production test account available for signed files. Keep the two age holds, 13 source-link reviews and 2,141 curriculum assessments separate from accepted placements."
   },
   "preschoolScienceVerification": {
     "verifiedAt": "2026-12-10T09:20:53.383155+00:00",
@@ -6508,5 +6516,22 @@
     },
     "pendingInspectionFile": "content/completion/english-feedback-jan01.json#inspectionFollowUp",
     "pendingCount": 3008
+  },
+  "jan01WorksheetAlgorithmsFour": {
+    "checkedAt": "2027-01-01T20:01:42.318463+00:00",
+    "release": "a35a9240e3e7854729b1f614551e8ce068359eac",
+    "deploy": "dep-dcruqdek1f9s73blgigg",
+    "report": "docs/KitaAlef-WORKSHEET-ALGORITHMS-FOUR-2027-01-01.md",
+    "evidence": "content/completion/worksheet-algorithms-four-jan01-live.json",
+    "eligibleCells": 2520,
+    "belowMinimum": 0,
+    "verifiedUnions": 630,
+    "reviewOnlyCount": 2141,
+    "pendingInspectionFile": "content/completion/worksheet-algorithms-four-jan01-live.json#inspectionFollowUp",
+    "pendingCount": 3010,
+    "cellsAtMinimum": 1027,
+    "unionsAtMinimum": 112,
+    "lessonReviewCount": 13,
+    "hebrewSameGradeLessonBelowTen": 0
   }
 }
