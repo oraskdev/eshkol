@@ -54,8 +54,11 @@ it.each(LOCALES)("presents a translated bridge problem and respects corrections 
 });
 
 it("prioritizes missing and pending receipts without changing the shared ledger", () => {
-  const [a,b] = gradeCollections.map(r => r.marker);
-  const rows = newsReceipts(JSON.stringify([a,catalogAck(a,200,now),b,catalogAck(b,202,now)])).grades;
+  const [a, b] = gradeCollections;
+  const rows = newsReceipts(JSON.stringify([
+    a.marker, catalogAck(a.marker, 200, new Date(a.date)),
+    b.marker, catalogAck(b.marker, 202, new Date(b.date)),
+  ])).grades;
   const order = rows.map(r => r.path);
   const html = renderToStaticMarkup(createElement(GradeResponses, {rows}));
   const links = [...html.matchAll(/href="([^"]+)"/g)].map(m => m[1]);
