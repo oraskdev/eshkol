@@ -11,12 +11,12 @@ it("distinguishes unavailable inventory from measured gaps", () => {
 });
 
 it("counts distinct English pages by exact band and language and links to the needed work", () => {
-  const paper = { slug: "english-phrasal-verb-particle", band: "ז׳–ט׳", title: "דוגמה", subject: "אנגלית" };
+  const paper = { slug: "english-workshop-time", band: "ד׳–ו׳", title: "דוגמה", subject: "אנגלית" };
   const summary = englishPractice([
     paper, paper,
-    { ...paper, slug: "ru-eng-past-simple-ed-did", lang: "ru" },
-    { ...paper, slug: "ar-en-passive-voice", lang: "ar" },
-    { ...paper, slug: "no-example", band: "ד׳–ו׳" },
+    { ...paper, band: "ז׳–ט׳", slug: "ru-eng-past-simple-ed-did", lang: "ru" },
+    { ...paper, band: "ז׳–ט׳", slug: "ar-en-passive-voice", lang: "ar" },
+    { ...paper, slug: "no-example", band: "ז׳–ט׳" },
     { ...paper, slug: "another", subject: "חשבון" },
   ]);
   expect(summary).toMatchObject({ total: 4, worked: 3, interactive: 2 });
@@ -26,6 +26,10 @@ it("counts distinct English pages by exact band and language and links to the ne
   expect(html).toContain('href="/learn/' + paper.slug + '#worked-explanation"');
   expect(html).toContain('href="/learn/no-example"');
   expect(html).toContain("שיעור אחד");
+  expect(html).toContain("קבוצות שבהן יש משוב בכל השיעורים (2)");
+  expect(html.indexOf("ללא דוגמה")).toBeLessThan(html.indexOf("קבוצות שבהן"));
+  expect(html).toContain("ז׳–ט׳ · רוסית");
+  expect(html).toContain("ז׳–ט׳ · ערבית");
   expect(html).not.toContain(" 1 שיעורים");
   expect(html).not.toContain('href="/learn/another"');
   expect(html).not.toContain('href="/learn/ru-eng-past-simple-ed-did"');
@@ -43,6 +47,7 @@ it("separates missing examples from feedback-only gaps within one band", () => {
   const html = renderToStaticMarkup(createElement(EnglishPractice, { summary }));
   expect(html).toContain("ללא דוגמה פתורה — 2 שיעורים");
   expect(html).toContain("עם דוגמה אך ללא בחירה עם משוב — שיעור אחד");
+  expect(html).not.toContain("קבוצות שבהן");
   expect(html.match(/<h4>/g)).toHaveLength(2);
   expect(html.match(/href=/g)).toHaveLength(3);
   expect(html).toContain('href="/learn/english-workshop-time#worked-explanation"');

@@ -2889,16 +2889,6 @@
     ],
     "check": "צלמו בדמיון את התיק הפתוח: בתמונה יופיעו ארבעה דברים, התיק, התפוח, הספר והמכתב. נסו גם ״הכלב רעד מפחד״: כלב מוחשי, ופחד מופשט."
   },
-  "past-english": {
-    "title": "איך שואלים ומכחישים בעבר פשוט באנגלית?",
-    "problem": "Tom played football yesterday. כתבו שאלה ומשפט שלילה על אותו אירוע.",
-    "steps": [
-      "באנגלית שאלה בעבר פשוט נבנית עם מילת העזר did בתחילת המשפט: Did Tom play football yesterday?",
-      "did כבר מסמנת עבר, ולכן הפועל חוזר לצורת הבסיס: play ולא played. כך גם בשלילה: Tom did not play football yesterday.",
-      "בפועל לא סדיר זה עובד באותה דרך: Tom ate pizza הופך ל־Did Tom eat pizza? ול־Tom did not eat pizza."
-    ],
-    "check": "ענו על השאלה בקצרה: Yes, he did. או No, he didn't. בכל משפט יש סימן עבר אחד בלבד: played לבד, או did עם play. שתי צורות עבר יחד, כמו did played, הן טעות."
-  },
   "english-time-invitations": {
     "title": "in, on או at: איזו מילת יחס באה לפני כל זמן?",
     "problem": "השלימו את ההזמנה: The party is ___ Sunday, ___ 5 o'clock, ___ May.",
@@ -5159,16 +5149,6 @@
     ],
     "check": "מסדרים את המשקלים: 6,000 > 500 > 30. מי שבראש הרשימה מקבל the ...est, וכל שניים סמוכים משווים בצורת er ו־than. אם הכלב smaller than הסוס, אז הסוס bigger than הכלב, וזה מתאים לסדר."
   },
-  "english-first-second-conditional": {
-    "title": "ארנק ברחוב, ים מחר, ציפור בשמיים: איזה תנאי מתאים לכל משפט?",
-    "problem": "השלימו את הפעלים: (א) If it ___ (be) sunny tomorrow, we ___ (go) to the beach. (ב) If I ___ (find) a wallet in the street, I ___ (take) it to the police. (ג) If I ___ (be) a bird, I ___ (fly) to school.",
-    "steps": [
-      "במשפט א׳ יום שמשי מחר אפשרי ואף סביר, ולכן first conditional: If it is sunny tomorrow, we will go to the beach.",
-      "במשפט ב׳ מציאת ארנק היא מצב לא סביר ודמיוני, ולכן second conditional: If I found a wallet in the street, I would take it to the police.",
-      "במשפט ג׳ התנאי בלתי אפשרי, ולכן גם הוא second conditional: If I were a bird, I would fly to school. משתמשים ב־were גם אחרי I."
-    ],
-    "check": "בודקים את זוגות הזמנים: בתנאי אפשרי באים present simple ו־will, ובתנאי דמיוני past simple ו־would. בחלק של if לא מופיעים will או would. בשלושת המשפטים מופיע בכל חלק רק אחד מהם, במקום הנכון."
-  },
   "english-irregular-past-vowel-groups": {
     "title": "write, ride, drive מול sleep, keep, feel: שתי קבוצות של פעלים חריגים",
     "problem": "מיינו לשתי קבוצות את הפעלים write, sleep, ride, keep, drive, feel, וכתבו את צורת העבר של כל אחד מהם.",
@@ -5189,26 +5169,6 @@
     ],
     "check": "מנסים לשים one לפני כל שם עצם: one egg ו־one coin תקינים, ולכן many. one sugar ו־one money אינם תקינים, ולכן much. אותו מבחן נותן את אותה תשובה בכל ארבעת המשפטים."
   },
-  "en-for-or-since-duration": {
-    "title": "since 2014 או for eight months: ממלאים ארבעה משפטים",
-    "problem": "השלימו for או since: She has been a teacher ___ 2014. He has had his dog ___ eight months. They have waited ___ nine o'clock. We have studied English ___ a long time.",
-    "steps": [
-      "2014 ו־nine o'clock הן נקודות בזמן, הרגע שבו המצב התחיל. לכן since 2014 ו־since nine o'clock.",
-      "eight months ו־a long time הם משכי זמן, כמה זמן המצב נמשך. לכן for eight months ו־for a long time.",
-      "בכל ארבעת המשפטים מופיע הווה מושלם (has been, has had, have waited, have studied), כי המצב התחיל בעבר ועדיין נמשך."
-    ],
-    "check": "ממירים משפט אחד מ־since ל־for: אם עכשיו 2026, אז since 2014 הוא for 12 years, כי 2026 − 2014 = 12. שני המשפטים מתארים אותה עובדה, ורק המילה שלפני הזמן השתנתה לפי סוג הזמן."
-  },
-  "en-ed-endings": {
-    "title": "washed, opened, wanted, laughed: t, d או id?",
-    "problem": "מיינו את הפעלים לפי הגיית הסיומת ed: washed, opened, wanted, laughed, cleaned, visited.",
-    "steps": [
-      "ב־wash הצליל האחרון הוא ״ש״, צליל אטום, ולכן washed נשמע עם t. ב־laugh האותיות האחרונות הן gh, אבל הצליל הוא ״פ״, גם הוא אטום, ולכן גם laughed נשמע עם t.",
-      "ב־open וב־clean הצליל האחרון הוא n, צליל קולי, ולכן opened ו־cleaned נשמעים עם d.",
-      "want ו־visit מסתיימים בצליל t, ולכן נוספת הברה שלמה, id: וונטִד, ויזיטִד."
-    ],
-    "check": "סופרים הברות: wanted ו־visited גדלים בהברה אחת לעומת want ו־visit, ואילו washed נשאר בהברה אחת כמו wash. זה מאשר שרק אחרי t או d הסיומת יוצרת הברה חדשה. ו־laughed מראה שקובע הצליל ולא האות האחרונה."
-  },
   "en-there-was-there-were": {
     "title": "מורה חדשה, עשרים תלמידים ומים על הרצפה: was או were?",
     "problem": "השלימו there was או there were בתיאור הכיתה של אתמול: Yesterday ___ a new teacher in our class. ___ twenty students in the room. ___ some water on the floor, and ___ two open windows.",
@@ -5219,16 +5179,6 @@
     ],
     "check": "מעבירים את המשפטים להווה: there is a new teacher, there are twenty students, there is some water, there are two windows. בכל מקום שבו בהווה יש is, בעבר יש was, ובכל מקום שבו יש are, בעבר יש were."
   },
-  "en-relative-who-which-that": {
-    "title": "הכלב שהציל ילד והאישה שגרה בשכנות: מחברים משפטים עם who ו־which",
-    "problem": "חברו כל זוג למשפט אחד: (א) This is the dog. It saved a boy from the river. (ב) The woman is a doctor. She lives next door.",
-    "steps": [
-      "בזוג א׳ מדובר בבעל חיים, ולכן which או that באים במקום It: This is the dog which saved a boy from the river.",
-      "בזוג ב׳ מדובר באישה, ולכן who בא במקום She. הפסוקית צריכה לבוא מיד אחרי the woman: The woman who lives next door is a doctor.",
-      "בשני המשפטים לא חוזרים על כינוי הגוף: לא כותבים the dog which it saved או the woman who she lives."
-    ],
-    "check": "מפרקים את המשפטים בחזרה: מחליפים את which ב־It ואת who ב־She, ומקבלים שוב את המשפטים המקוריים. גם that מתאים לשני המשפטים: the dog that saved, the woman that lives."
-  },
   "english-possessive-apostrophe": {
     "title": "the boy's toys, the boys' toys, the children's playground: כמה בעלים יש?",
     "problem": "כמה בעלים יש בכל צירוף? the boy's toys, the boys' toys, the children's playground.",
@@ -5238,16 +5188,6 @@
       "children הוא רבים חריג שאינו מסתיים ב־s, ולכן מוסיפים לו 's רגיל: the children's playground, מגרש המשחקים של הילדים."
     ],
     "check": "כותבים כל צירוף עם of: the toys of the boy, the toys of the boys, the playground of the children. המילה שאחרי of היא הבעלים, והיא מראה אם מדובר באחד או ברבים."
-  },
-  "en-question-tags-auxiliary": {
-    "title": "You went, They aren't, She will: איזו שאלת זנב מתאימה לכל משפט?",
-    "problem": "הוסיפו שאלת זנב: You went to the party, ___? They aren't ready, ___? She will help us, ___?",
-    "steps": [
-      "ב־You went אין פועל עזר, והזמן הוא עבר. לכן משתמשים ב־did, ובמשפט חיובי הזנב שלילי: You went to the party, didn't you?",
-      "ב־They aren't ready יש are בשלילה. המשפט שלילי, ולכן הזנב חיובי: They aren't ready, are they?",
-      "ב־She will help us פועל העזר הוא will. הזנב השלילי שלו הוא won't: She will help us, won't she?"
-    ],
-    "check": "בודקים שני דברים בכל זנב: הכינוי מתאים לנושא (you, they, she), והחיוב או השלילה הפוכים למשפט. בשלושת המשפטים שני התנאים מתקיימים, ופועל העזר בזנב הוא אותו פועל שבמשפט, או did כשאין פועל עזר."
   },
   "selection-sort-swaps": {
     "title": "8, 3, 6, 2, 9, 4: כמה השוואות וכמה החלפות במיון בחירה?",
