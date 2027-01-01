@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T02:24:50+00:00",
+  "checkedAt": "2027-01-01T02:54:43+00:00",
   "report": "docs/KitaAlef-SCHOLARSHIPS-2027-01-01.md",
   "evidence": "content/completion/scholarships-jan01.json",
   "release": "6d7158b1764460a2400347e5fc023476d66f2936",
@@ -3257,7 +3257,7 @@
   ],
   "latestFeed": {
     "day": "2027-01-01",
-    "checked": "2027-01-01T02:24:18.077509+00:00",
+    "checked": "2027-01-01T02:54:27.004230+00:00",
     "zone": "Asia/Jerusalem",
     "rssAndSitemaps": {
       "he": 10,
@@ -3715,9 +3715,21 @@
     [
       "2027-01-01T02:22:03.176058577Z",
       "KitaRadar job failed israeli-education AggregateError"
+    ],
+    [
+      "2027-01-01T02:53:56.457018074Z",
+      "KitaAlef verified release canonicals 6d7158b1764460a2400347e5fc023476d66f2936 13334"
+    ],
+    [
+      "2027-01-01T02:53:59.069961731Z",
+      "IndexNow submitted {\"urls\":4,\"known\":13350}"
+    ],
+    [
+      "2027-01-01T02:54:22.116658394Z",
+      "SEO coverage done 5 inspected 4 IndexNow 7320/13334 indexed"
     ]
   ],
-  "searchStatus": "The last recorded Search Console submission covered nine sitemaps on December 31 at 13:15 UTC. The runner observes a 24-hour minimum and checks at most once an hour. The 02:19 UTC coverage receipt reported 150 inspections and 7,320 of 13,330 indexed before this article appeared. The full release crawl, bulk IndexNow receipt and individual Google verdicts for this release were still pending at 02:24 UTC. GA4 reported api-disabled. The report and alert checks ran at 02:21 UTC. Delivery was not observable.",
+  "searchStatus": "At 02:53:56 UTC the production crawler verified all 13,334 canonical pages on release 6d7158b1. The release job logged four IndexNow submissions at 02:53:59 UTC. At 02:54:22 UTC the coverage job recorded five URL inspections and four IndexNow submissions. These counts can overlap the publication ping. The rolling snapshot classified 7,320 of 13,334 as indexed, leaving 6,014 without confirmation. The aggregate provides no individual verdict for the four new paths. The last recorded Search Console submission covered nine sitemaps on December 31 at 13:15 UTC. The runner observes a 24-hour minimum and checks at most once an hour. No new sitemap submission was due. GA4 reported api-disabled. The report and alert checks ran at 02:21 UTC. Delivery was not observable.",
   "sourceChecks": [
     {
       "slug": "utah-scholarship-questions",
