@@ -34,6 +34,16 @@ const grammarAnswers = {
 
 const workshopAnswers = {
   ...grammarAnswers,
+  "english-time-invitations": "on",
+  "compare-partitive-measures": "two slices of bread",
+  "english-workshop-entrance": "a pencil",
+  "english-workshop-orders": "Wash the brush.",
+  "english-plural-s-es-ies-spelling": "trays",
+  "english-articles-a-an-the": "the",
+  "english-possessive-apostrophe": "the girls’ boat",
+  "en-much-or-many": "many",
+  "en-there-was-there-were": "were",
+  "english-directions": "Turn left.",
   "english-workshop-lost": "E",
   "english-workshop-people": "Tom",
   "english-workshop-place": "box",
@@ -79,7 +89,14 @@ const middleSchoolAnswers = {
   "en-next-last-no-preposition": "last Friday",
 };
 
+const soundChecks = {
+  "en-ch-digraph": "peach",
+  "en-th-two-sounds": "then",
+  "en-silent-letters": "knee",
+};
+
 const answers = {
+  ...soundChecks,
   ...middleSchoolAnswers,
   ...workshopAnswers,
 };
@@ -88,7 +105,7 @@ it.each(Object.entries(answers))("keeps %s age-matched with a separate answer an
   const editorial = Object.hasOwn(editorialAnswers, slug);
   const lesson = editorial ? findResource(slug) : allResources().find(item => item.slug === slug);
   if (editorial) expect(measurementRevisions["/learn/" + slug]).toMatch(/^2027-01-01T/);
-  expect(lesson).toMatchObject({ band: Object.hasOwn(workshopAnswers, slug) ? "ד׳–ו׳" : "ז׳–ט׳", subject: "אנגלית" });
+  expect(lesson).toMatchObject({ band: Object.hasOwn(middleSchoolAnswers, slug) ? "ז׳–ט׳" : "ד׳–ו׳", subject: "אנגלית" });
   expect(lesson?.lang ?? "he").toBe("he");
   const example = englishExplanations[slug];
   expect(explanations[slug]).toBe(example);
@@ -125,7 +142,7 @@ it.each([...Object.keys(workshopAnswers), ...Object.keys(middleSchoolAnswers)])(
   expect(html).toContain(next.label);
 });
 
-it.each(Object.entries({ ...grammarAnswers, ...middleSchoolAnswers }))("offers two distinct choices and a retry hint for %s", (slug, answer) => {
+it.each(Object.entries(answers))("offers two distinct choices and a retry hint for %s", (slug, answer) => {
   const example = englishExplanations[slug];
   const choice = example.choice!;
   expect(choice.alternative).not.toEqual(answer);
@@ -138,7 +155,21 @@ it.each(Object.entries({ ...grammarAnswers, ...middleSchoolAnswers }))("offers t
   expect(options.indexOf(">" + renderToStaticMarkup(answer) + "<") < options.indexOf(">" + renderToStaticMarkup(choice.alternative) + "<")).toBe(choice.answerFirst);
 });
 
+it("links all three pronunciation checks in a cycle", () => {
+  const sounds = Object.keys(soundChecks);
+  sounds.forEach((slug, index) => {
+    expect(englishExplanations[slug].companion?.slug).toBe(sounds[(index + 1) % sounds.length]);
+  });
+});
+
+const elementaryLocalized = [
+  ["ar-en-wh-question-words", "ar", "When", "Where"],
+  ["ru-eng-present-simple-he-she-it", "ru", "watches", "watch"],
+  ["ru-eng-articles-a-and-the", "ru", "the", "a"],
+] as const;
+
 const localizedChecks = [
+  ...elementaryLocalized,
   ["ar-en-passive-voice", "ar", "was designed", "were designed"],
   ["ru-eng-past-simple-ed-did", "ru", "help", "helped"],
   ["ru-eng-irregular-verbs-three-forms", "ru", "written", "wrote"],
@@ -151,7 +182,7 @@ const localizedChecks = [
 
 it.each(localizedChecks)("keeps the worked check in the lesson language for %s", (slug, lang, answer, alternative) => {
   const lesson = allResources().find(r => r.slug === slug);
-  expect(lesson).toMatchObject({ subject: "אנגלית", band: "ז׳–ט׳", lang });
+  expect(lesson).toMatchObject({ subject: "אנגלית", band: elementaryLocalized.some(([id]) => id === slug) ? "ד׳–ו׳" : "ז׳–ט׳", lang });
   const example = englishExplanations[slug];
   expect(example).toMatchObject({ lang, answer, choice: { alternative } });
   expect(explanations[slug]).toBe(example);

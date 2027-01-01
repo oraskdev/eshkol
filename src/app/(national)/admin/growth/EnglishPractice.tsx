@@ -15,6 +15,10 @@ export function EnglishPractice({ summary }: { summary: ReturnType<typeof englis
       <p>בקטלוג {lessonCount(summary.total)}. ב־{summary.worked} יש דוגמה פתורה וב־{summary.interactive} יש גם בחירת תשובה עם משוב.</p>
       <p>ללא דוגמה פתורה — {lessonCount(summary.total - summary.worked)}. עם דוגמה אך ללא בחירה עם משוב — {lessonCount(summary.worked - summary.interactive)}.</p>
       <p className="growth-muted">מלאי הקטלוג הציבורי כעת. כל כתובת נספרת פעם אחת בקבוצת הגיל של השיעור. הרשימה מסודרת לפי מספר השיעורים שעדיין חסרה בהם בחירה עם משוב.</p>
+      <a href="/admin/growth/export?report=english-practice" download
+        style={{ display: "inline-block", minHeight: 44, paddingBlock: 12 }}>
+        הורדת ספירת שיעורים ופערים לפי גיל ושפה (CSV)
+      </a>
       {summary.rows.filter(row => row.gaps.length).map(({ band, lang, total, worked, interactive, gaps }) => {
         const label = <><strong>{band} · {languages[lang]}</strong> — {lessonCount(total)}, {worked} עם דוגמה פתורה, {interactive} עם משוב</>;
         return <details key={band + lang}>

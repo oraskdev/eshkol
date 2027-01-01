@@ -2889,26 +2889,6 @@
     ],
     "check": "צלמו בדמיון את התיק הפתוח: בתמונה יופיעו ארבעה דברים, התיק, התפוח, הספר והמכתב. נסו גם ״הכלב רעד מפחד״: כלב מוחשי, ופחד מופשט."
   },
-  "english-time-invitations": {
-    "title": "in, on או at: איזו מילת יחס באה לפני כל זמן?",
-    "problem": "השלימו את ההזמנה: The party is ___ Sunday, ___ 5 o'clock, ___ May.",
-    "steps": [
-      "לפני שעה מדויקת באה at, כמו נקודה על השעון: at 5 o'clock.",
-      "לפני יום בשבוע או תאריך באה on: on Sunday, וגם on May 12.",
-      "לפני חודש, עונה או שנה, פרקי זמן ארוכים, באה in: in May. ההזמנה המלאה: The party is on Sunday, at 5 o'clock, in May."
-    ],
-    "check": "נסו הזמנה אחרת: We meet ___ Tuesday ___ 3:30. התשובה on Tuesday at 3:30. סדרו מהגדול לקטן: in לחודש, on ליום, at לשעה, וכל זמן מוצא את מקומו."
-  },
-  "compare-partitive-measures": {
-    "title": "איך מבקשים כמות של משהו שאי אפשר לספור באנגלית?",
-    "problem": "ברשימת קניות כתוב: a ___ of milk, a ___ of bread, a ___ of water. השלימו מילת כמות מתאימה.",
-    "steps": [
-      "milk, bread ו־water הם שמות שאי אפשר לספור באנגלית: לא אומרים two milks או a bread. צריך מילה שמודדת אותם.",
-      "בוחרים יחידה או כלי שמתאימים לכל מוצר: a carton of milk, a loaf of bread, a bottle of water.",
-      "ברבים משתנה רק מילת הכמות: two cartons of milk, two loaves of bread. שימו לב ש־loaf הופך ל־loaves."
-    ],
-    "check": "שאלו על הכמות בשתי דרכים: How much bread? על הלחם עצמו, ו־How many loaves? על הכיכרות שאפשר לספור. אם הצלחתם לספור, המילה שספרתם היא מילת הכמות."
-  },
   "grade-four-english-read-for-evidence": {
     "title": "איזו שורה בסיפור מוכיחה את התשובה?",
     "problem": "Sam has a cat. The cat is black. It sleeps on a blue bed. מה צבע החתול, ומה צבע המיטה?",
@@ -2928,26 +2908,6 @@
       "מסכמים: הפתק מבקש לסגור את הדלת ואוסר לרוץ."
     ],
     "check": "עשו את הפתק בגוף: סוגרים את הדלת והולכים לאט. נסו פתק אחר: Wash your hands. Do not shout. ומצאו מה מבקשים ומה אוסרים."
-  },
-  "english-workshop-entrance": {
-    "title": "מה מותר להכניס לפי השלט?",
-    "problem": "בכניסה תלוי שלט: Library. Quiet please. No food or drinks. איזה מקום זה, ומה מותר להביא?",
-    "steps": [
-      "המילה הראשונה, Library, אומרת איפה נמצאים: בספרייה.",
-      "Quiet please היא בקשה לשקט. כאן מדברים בלחש.",
-      "No food or drinks אוסר אוכל ושתייה. אסור להכניס כריך או בקבוק מיץ, ומותר להיכנס עם ספר."
-    ],
-    "check": "עברו על תיק דמיוני וסמנו: sandwich, לא; book, כן; juice, לא. כל פריט שנפסל מופיע תחת No."
-  },
-  "english-workshop-orders": {
-    "title": "מה עושים קודם כשכתוב Before?",
-    "problem": "Before you paint, cover the table with paper. After that, wash the brushes. סדרו את שלוש הפעולות.",
-    "steps": [
-      "במשפט Before you paint, cover the table הפעולה שאחרי הפסיק באה קודם: מכסים את השולחן ורק אז צובעים.",
-      "After that מתחבר לפעולה האחרונה שתיארנו, הצביעה. אחרי הצביעה שוטפים את המכחולים.",
-      "הסדר: 1. מכסים את השולחן בנייר. 2. צובעים. 3. שוטפים את המכחולים."
-    ],
-    "check": "קראו את הרשימה עם First, Then, Finally: First cover the table, then paint, finally wash the brushes. אם הסיפור הגיוני, הסדר נכון."
   },
   "slice-stop": {
     "title": "אילו תווים נכנסים לפרוסה, ואיזה נשאר בחוץ?",
@@ -5119,26 +5079,6 @@
     ],
     "check": "שתי השאלות בודקות דברים שונים: הראשונה שואלת כמה עשירה הדמות, והשנייה שואלת אם היא משתנה. לכן בטבלה של 2 × 2 יש ארבע משבצות, והמאמנת מוכיחה שדמות יכולה להיות עגולה ובכל זאת קבועה."
   },
-  "english-plural-s-es-ies-spelling": {
-    "title": "glass, brush, story, key: איזו סיומת רבים מקבלת כל מילה?",
-    "problem": "כתבו את צורת הרבים של שש מילים: glass, brush, lunch, story, puppy, key.",
-    "steps": [
-      "glass מסתיימת ב־ss, brush ב־sh ו־lunch ב־ch. אחרי הסיומות האלה מוסיפים es: glasses, brushes, lunches.",
-      "story ו־puppy מסתיימות ב־y, ולפניה עיצור: r ו־p. במקרה כזה ה־y הופכת ל־ies: stories, puppies.",
-      "key מסתיימת ב־y, אבל לפניה התנועה e. לכן מוסיפים רק s: keys."
-    ],
-    "check": "אומרים את המילים בקול: glasses, brushes ו־lunches מקבלות הברה נוספת, ולכן צריך את ה־e כדי לבטא אותה. ב־stories וב־keys לא נוספת הברה. מי שכותב keies או storys יכול לבדוק בכלל: מה בא לפני ה־y?"
-  },
-  "english-articles-a-an-the": {
-    "title": "owl, unicorn ו־sun: מתי a, מתי an ומתי the?",
-    "problem": "השלימו a, an או the: My aunt has ___ owl and ___ unicorn toy. ___ owl sleeps all day. In the morning ___ sun shines on its cage.",
-    "steps": [
-      "owl מתחילה בצליל תנועה, ״או״, ולכן an owl. unicorn מתחילה באות u, אבל בצליל ״יו״, שהוא צליל עיצור, ולכן a unicorn.",
-      "במשפט השני הינשוף כבר הוזכר, והשומע יודע על איזה ינשוף מדובר. לכן The owl.",
-      "השמש היא אחת ויחידה, וכולם יודעים לאיזו שמש הכוונה, גם אם לא הוזכרה קודם. לכן the sun."
-    ],
-    "check": "אומרים את הצירופים בקול: ״an unicorn״ נשמע כמו ״אן יוניקורן״, עם עצירה מוזרה, ו״a owl״ דורש עצירה בין שתי תנועות. הבחירה הנכונה היא זו שנשמעת רציפה, וזה בדיוק הכלל של הצליל הראשון."
-  },
   "english-comparative-superlative": {
     "title": "פיל, סוס וכלב: heavier, the heaviest, bigger, the biggest",
     "problem": "פיל שוקל כ־6,000 ק״ג, סוס כ־500 ק״ג וכלב כ־30 ק״ג. השלימו בצורת ההשוואה המתאימה: The horse is ___ (heavy) than the dog. The elephant is ___ (big) animal of the three. The dog is ___ (small) than the horse.",
@@ -5158,36 +5098,6 @@
       "משפט עם שתי הקבוצות: Yesterday I wrote a letter, and then I slept for an hour."
     ],
     "check": "בודקים שאף פועל לא קיבל ed: writed, sleeped ו־feeled שגויים. בכל קבוצה כל שלושת הפעלים משתנים בדיוק באותה דרך, ולכן מספיק לזכור פועל אחד מכל קבוצה כדי לשחזר את האחרים."
-  },
-  "en-much-or-many": {
-    "title": "How many eggs, How much sugar, How much money: ומה עם coins?",
-    "problem": "השלימו much או many: How ___ eggs do we need? How ___ sugar is in the cake? How ___ money do you have? How ___ coins are in your wallet?",
-    "steps": [
-      "eggs ו־coins הם שמות עצם שאפשר לספור: one egg, two eggs; one coin, three coins. לכן How many eggs ו־How many coins.",
-      "sugar הוא חומר שלא סופרים אחד־אחד, ולכן How much sugar. את הכמות שלו מודדים בכפות או בגרמים.",
-      "money הוא שם עצם שאין סופרים באנגלית, אף שמטבעות סופרים. לכן How much money, אבל How many coins."
-    ],
-    "check": "מנסים לשים one לפני כל שם עצם: one egg ו־one coin תקינים, ולכן many. one sugar ו־one money אינם תקינים, ולכן much. אותו מבחן נותן את אותה תשובה בכל ארבעת המשפטים."
-  },
-  "en-there-was-there-were": {
-    "title": "מורה חדשה, עשרים תלמידים ומים על הרצפה: was או were?",
-    "problem": "השלימו there was או there were בתיאור הכיתה של אתמול: Yesterday ___ a new teacher in our class. ___ twenty students in the room. ___ some water on the floor, and ___ two open windows.",
-    "steps": [
-      "a new teacher היא אחת, ולכן there was a new teacher.",
-      "twenty students ו־two open windows הם כמה, ולכן there were twenty students ו־there were two open windows.",
-      "water הוא שם עצם שאין סופרים, גם כשיש הרבה ממנו, ולכן there was some water on the floor."
-    ],
-    "check": "מעבירים את המשפטים להווה: there is a new teacher, there are twenty students, there is some water, there are two windows. בכל מקום שבו בהווה יש is, בעבר יש was, ובכל מקום שבו יש are, בעבר יש were."
-  },
-  "english-possessive-apostrophe": {
-    "title": "the boy's toys, the boys' toys, the children's playground: כמה בעלים יש?",
-    "problem": "כמה בעלים יש בכל צירוף? the boy's toys, the boys' toys, the children's playground.",
-    "steps": [
-      "ב־the boy's toys הגרש בא לפני ה־s, מיד אחרי boy ביחיד. יש בעלים אחד: הצעצועים של ילד אחד.",
-      "ב־the boys' toys הגרש בא אחרי ה־s של הרבים. יש כמה בעלים: הצעצועים של כמה ילדים.",
-      "children הוא רבים חריג שאינו מסתיים ב־s, ולכן מוסיפים לו 's רגיל: the children's playground, מגרש המשחקים של הילדים."
-    ],
-    "check": "כותבים כל צירוף עם of: the toys of the boy, the toys of the boys, the playground of the children. המילה שאחרי of היא הבעלים, והיא מראה אם מדובר באחד או ברבים."
   },
   "selection-sort-swaps": {
     "title": "8, 3, 6, 2, 9, 4: כמה השוואות וכמה החלפות במיון בחירה?",
@@ -8918,16 +8828,6 @@
       "Юпитер и Сатурн — газовые гиганты, Уран и Нептун — ледяные гиганты. Самая большая планета — Юпитер."
     ],
     "check": "Порядок помогает запомнить фраза по первым буквам: «Мы Все Знаем: Мама Юли Сварила Уху Нам» — М, В, З, М, Ю, С, У, Н. Плутон с 2006 года считается карликовой планетой, поэтому его в этом списке нет."
-  },
-  "ru-eng-present-simple-he-she-it": {
-    "title": "He play или he plays? Исправляем ошибки с окончанием -s",
-    "problem": "Исправьте ошибки в предложениях: «My brother play football every day. She watch TV in the evening. They goes to school by bus.»",
-    "steps": [
-      "После he, she, it и после одного лица или предмета (my brother) в Present Simple к глаголу добавляется -s: My brother plays football every day.",
-      "Если глагол оканчивается на -ch, -sh, -s, -x или -o, добавляем -es: watch → watches, go → goes. Правильно: She watches TV in the evening.",
-      "После I, you, we, they окончания нет: They go to school by bus. В «they goes» окончание -es лишнее."
-    ],
-    "check": "Проверяем, кто действует: brother = he → plays; she → watches; they → go. В вопросе и отрицании -s переходит на вспомогательный глагол does: Does she watch TV? She doesn't watch TV."
   },
   "ru-eng-plural-nouns-s-es": {
     "title": "One box, two… boxs или boxes?",

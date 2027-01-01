@@ -1,3 +1,5 @@
+import { allResources } from "@/lib/learning/catalog";
+import { englishPractice, englishPracticeRows } from "@/lib/growth/english-practice";
 import { dailyNewsTarget } from "@/lib/growth/news-day";
 import { newsEditionReport, weeklyActivitySources } from "@/lib/growth/news-edition-report";
 import { editionInspections } from "@/lib/growth/news-inspections";
@@ -18,6 +20,14 @@ export async function GET(request: Request) {
   if(!auth.isSuperAdmin) return new Response("Forbidden",{status:403,headers:{"Cache-Control":"private, no-store"}});
   const q=new URL(request.url).searchParams;
   const kind = q.get("report");
+  if (q.getAll("report").includes("english-practice")) {
+    const headers = { "Cache-Control": "private, no-store", "X-Robots-Tag": "noindex" };
+    if (q.size !== 1)
+      return new Response("Use the current inventory without date filters", { status: 400, headers });
+    const summary = englishPractice(allResources());
+    if (!summary) return new Response("Inventory unavailable", { status: 503, headers });
+    return csv(englishPracticeRows(summary), "english-practice");
+  }
   if (kind === "news-editions" || kind === "news-week" || kind === "news-activity-gaps" || kind === "news-sources") {
     const headers = { "Cache-Control":"private, no-store", "X-Robots-Tag":"noindex" };
     // News reports roll over at Jerusalem midnight. Never silently shift an old link.
