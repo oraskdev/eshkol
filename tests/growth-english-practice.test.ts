@@ -30,3 +30,21 @@ it("counts distinct English pages by exact band and language and links to the ne
   expect(html).not.toContain('href="/learn/another"');
   expect(html).not.toContain('href="/learn/ru-eng-past-simple-ed-did"');
 });
+
+it("separates missing examples from feedback-only gaps within one band", () => {
+  const paper = { band: "ד׳–ו׳", subject: "אנגלית", title: "תרגול" };
+  const summary = englishPractice([
+    { ...paper, slug: "english-workshop-time" },
+    { ...paper, slug: "missing-one" },
+    { ...paper, slug: "missing-two" },
+    { ...paper, slug: "english-a-an" },
+  ]);
+  expect(summary).toMatchObject({ total: 4, worked: 2, interactive: 1 });
+  const html = renderToStaticMarkup(createElement(EnglishPractice, { summary }));
+  expect(html).toContain("ללא דוגמה פתורה — 2 שיעורים");
+  expect(html).toContain("עם דוגמה אך ללא בחירה עם משוב — שיעור אחד");
+  expect(html.match(/<h4>/g)).toHaveLength(2);
+  expect(html.match(/href=/g)).toHaveLength(3);
+  expect(html).toContain('href="/learn/english-workshop-time#worked-explanation"');
+  expect(html).not.toContain('href="/learn/english-a-an');
+});

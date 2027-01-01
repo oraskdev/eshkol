@@ -10,6 +10,16 @@ export const worksheetEdits: Readonly<Partial<Record<string, string>>> = {
 };
 
 const recorded: Record<string, string> = {
+  "/learn/english-a-an": "2027-01-01T12:54:13.122Z",
+  "/learn/some-any-context": "2027-01-01T12:54:13.122Z",
+  "/learn/english-demonstratives": "2027-01-01T12:54:13.122Z",
+  "/learn/there-is-are": "2027-01-01T12:54:13.122Z",
+  "/learn/english-prepositions-place": "2027-01-01T12:54:13.122Z",
+  "/learn/imperative-recipe": "2027-01-01T12:54:13.122Z",
+  "/learn/irregular-past-timeline": "2027-01-01T12:54:13.122Z",
+  "/learn/present-progressive-now": "2027-01-01T12:54:13.122Z",
+  "/learn/possessive-pronouns": "2027-01-01T12:54:13.122Z",
+  "/learn/whose-vs-who": "2027-01-01T12:54:13.122Z",
   "/learn/ar-en-passive-voice": "2027-01-01T10:51:09.849Z",
   "/learn/ru-eng-past-simple-ed-did": "2027-01-01T10:51:09.849Z",
   "/learn/ru-eng-irregular-verbs-three-forms": "2027-01-01T10:51:09.849Z",
@@ -1186,7 +1196,10 @@ const recorded: Record<string, string> = {
 };
 
 /** Pages whose text was corrected in the site-wide review for errors and unclear wording. */
-const reviewed = Object.fromEntries(textReview.paths.map((path) => [path, textReview.date]));
+const reviewed = Object.fromEntries(textReview.paths.map(path => {
+  const edit = recorded[path];
+  return [path, edit && edit > textReview.date ? edit : textReview.date];
+}));
 
 // Worksheet releases #726–729 and #732 added 1,030 sheets and 14 grade pages.
 // Later page edits and text reviews take priority over the first public date.

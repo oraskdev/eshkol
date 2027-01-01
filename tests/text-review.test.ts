@@ -110,5 +110,5 @@ it("shows reviewed guide titles and finds a guide by its new title", () => {
 
 it("records the revision date of every changed page", () => {
   expect(paths.paths.length).toBeGreaterThan(1000);
-  for (const path of paths.paths) expect(measurementRevisions[path], path).toBe(paths.date);
+  for (const path of paths.paths) expect(Date.parse(measurementRevisions[path]!), path).toBeGreaterThanOrEqual(Date.parse(paths.date));
 });
