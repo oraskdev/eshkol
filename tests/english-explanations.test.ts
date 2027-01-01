@@ -2,12 +2,26 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { expect, it } from "vitest";
 import { EnglishExample } from "../src/components/learning/EnglishExample";
-import { allResources } from "../src/lib/learning/catalog";
+import { allResources, findResource } from "../src/lib/learning/catalog";
 import { englishExplanations } from "../src/lib/learning/english-explanations";
 import { explanations } from "../src/lib/learning/explanations";
 import { measurementRevisions } from "../src/lib/learning/measurement-revisions";
 
+const editorialAnswers = {
+  "english-a-an": "an",
+  "some-any-context": "any",
+  "english-demonstratives": "These",
+  "there-is-are": "is",
+  "english-prepositions-place": "in",
+  "imperative-recipe": "Shuffle",
+  "irregular-past-timeline": "gave",
+  "present-progressive-now": "is",
+  "possessive-pronouns": "mine",
+  "whose-vs-who": "Whose",
+};
+
 const grammarAnswers = {
+  ...editorialAnswers,
   "en-can-for-ability": "Amir can dive.",
   "en-can-i-can-you-requests": "Can you hold the map?",
   "en-verb-es-spelling": "studies",
@@ -65,7 +79,9 @@ const answers = {
 };
 
 it.each(Object.entries(answers))("keeps %s age-matched with a separate answer and readable English", (slug, answer) => {
-  const lesson = allResources().find(item => item.slug === slug);
+  const editorial = Object.hasOwn(editorialAnswers, slug);
+  const lesson = editorial ? findResource(slug) : allResources().find(item => item.slug === slug);
+  if (editorial) expect(measurementRevisions["/learn/" + slug]).toMatch(/^2027-01-01T/);
   expect(lesson).toMatchObject({ band: Object.hasOwn(workshopAnswers, slug) ? "ד׳–ו׳" : "ז׳–ט׳", subject: "אנגלית" });
   expect(lesson?.lang ?? "he").toBe("he");
   const example = englishExplanations[slug];
