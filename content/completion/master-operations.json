@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-31T23:26:14+00:00",
-  "verifiedRelease": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+  "verifiedAt": "2027-01-01T00:34:49+00:00",
+  "verifiedRelease": "7456c15b02488a6e265f7ff1995c401a5ffeb51a",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -35,7 +35,8 @@
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
       "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
       "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json",
-      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json"
+      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json",
+      "jan01GrammarEvidence": "content/completion/grammar-jan01.json"
     },
     {
       "section": "2",
@@ -65,7 +66,8 @@
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
       "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
       "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json",
-      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json"
+      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json",
+      "jan01GrammarEvidence": "content/completion/grammar-jan01.json"
     },
     {
       "section": "3",
@@ -252,7 +254,8 @@
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
       "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
       "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json",
-      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json"
+      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json",
+      "jan01GrammarEvidence": "content/completion/grammar-jan01.json"
     },
     {
       "section": "10",
@@ -381,7 +384,8 @@
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
       "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
       "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json",
-      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json"
+      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json",
+      "jan01GrammarEvidence": "content/completion/grammar-jan01.json"
     },
     {
       "section": "16",
@@ -433,7 +437,8 @@
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
       "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
       "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json",
-      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json"
+      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json",
+      "jan01GrammarEvidence": "content/completion/grammar-jan01.json"
     },
     {
       "section": "18",
@@ -476,7 +481,8 @@
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
       "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
       "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json",
-      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json"
+      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json",
+      "jan01GrammarEvidence": "content/completion/grammar-jan01.json"
     },
     {
       "section": "19",
@@ -507,7 +513,8 @@
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
       "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
       "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json",
-      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json"
+      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json",
+      "jan01GrammarEvidence": "content/completion/grammar-jan01.json"
     },
     {
       "section": "20",
@@ -545,7 +552,8 @@
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
       "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
       "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json",
-      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json"
+      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json",
+      "jan01GrammarEvidence": "content/completion/grammar-jan01.json"
     },
     {
       "section": "21",
@@ -703,7 +711,8 @@
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
       "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
       "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json",
-      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json"
+      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json",
+      "jan01GrammarEvidence": "content/completion/grammar-jan01.json"
     },
     {
       "section": "26",
@@ -734,7 +743,8 @@
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
       "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
       "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json",
-      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json"
+      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json",
+      "jan01GrammarEvidence": "content/completion/grammar-jan01.json"
     },
     {
       "section": "27",
@@ -760,31 +770,31 @@
       "qualityVerification": "Production acceptance counts for the verified release. Sitemap counts and unreviewed publications are excluded from acceptance.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/stream-means-dec31-live.json",
+      "productionEvidence": "content/completion/grammar-jan01.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
+      "lastCheckedAt": "2027-01-01T00:32:31.040Z"
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2132,
+      "verifiedProductionCount": 2135,
       "remaining": 0,
       "qualityVerification": "Production acceptance count on fc6b18ce was 2,132. Read from the public progress endpoint after publication.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/stream-means-dec31-live.json",
+      "productionEvidence": "content/completion/grammar-jan01.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
+      "lastCheckedAt": "2027-01-01T00:32:31.040Z"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 7121,
+      "verifiedProductionCount": 7129,
       "remaining": 0,
       "qualityVerification": "7,121 standalone worksheets matched the sitemap. Science and space in grades 4–6 now has 10 Hebrew worksheets in basic, intermediate and advanced and 13 in application. Verified eight planetary year tasks. Thirteen worksheet links still need age review. Six have no grade overlap. Keep Hebrew-specific gaps separate from the eligibility floor.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-arabic-jan01-pending.json",
+      "productionEvidence": "content/completion/grammar-jan01.json",
       "nextAction": "Verify #816, #829 and #833 on the next live release, including signed PDFs. Recount the Hebrew-instruction gaps before proceeding to Arabic ages 5–6.",
-      "lastCheckedAt": "2026-12-31T22:43:56+00:00",
+      "lastCheckedAt": "2027-01-01T00:32:31.040Z",
       "languageReview": "Separate from official coverage. 36 cells across 9 pairs have fewer than ten distinct Hebrew-instruction worksheets. Including the same-grade lesson requirement gives 40 cells across 10 pairs."
     },
     "toolsAndGames": {
@@ -794,9 +804,9 @@
       "qualityVerification": "Live editorial acceptance inventory. Individual play checks and source reliability over time are separate.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/stream-means-dec31-live.json",
+      "productionEvidence": "content/completion/grammar-jan01.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
+      "lastCheckedAt": "2027-01-01T00:32:31.040Z"
     },
     "games": {
       "target": 30,
@@ -805,9 +815,9 @@
       "qualityVerification": "Live editorial acceptance inventory. Individual play checks and source reliability over time are separate.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/stream-means-dec31-live.json",
+      "productionEvidence": "content/completion/grammar-jan01.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
+      "lastCheckedAt": "2027-01-01T00:32:31.040Z"
     },
     "calendarPages": {
       "target": 100,
@@ -816,9 +826,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/stream-means-dec31-live.json",
+      "productionEvidence": "content/completion/grammar-jan01.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
+      "lastCheckedAt": "2027-01-01T00:32:31.040Z"
     },
     "institutions": {
       "target": 40,
@@ -827,9 +837,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/stream-means-dec31-live.json",
+      "productionEvidence": "content/completion/grammar-jan01.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
+      "lastCheckedAt": "2027-01-01T00:32:31.040Z"
     },
     "healthyNewsSources": {
       "target": 100,
@@ -838,20 +848,20 @@
       "qualityVerification": "Public progress reported 112 healthy education feeds in the previous 48 hours on the unchanged production release.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/english-reading-dec31-pending.json",
+      "productionEvidence": "content/completion/grammar-jan01.json",
       "nextAction": "Recheck the 48-hour education feed count on the existing worker. Keep failed or stale feeds outside the total.",
-      "lastCheckedAt": "2026-12-31T22:08:28.107Z"
+      "lastCheckedAt": "2027-01-01T00:32:31.040Z"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 12148,
+      "verifiedProductionCount": 12159,
       "remaining": 0,
       "qualityVerification": "Production acceptance count on fc6b18ce was 12,148. Read from the public progress endpoint after publication.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/stream-means-dec31-live.json",
+      "productionEvidence": "content/completion/grammar-jan01.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
+      "lastCheckedAt": "2027-01-01T00:32:31.040Z"
     },
     "reviewedIntents": {
       "target": 824,
@@ -860,9 +870,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/stream-means-dec31-live.json",
+      "productionEvidence": "content/completion/grammar-jan01.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
+      "lastCheckedAt": "2027-01-01T00:32:31.040Z"
     },
     "reviewedPhrases": {
       "target": 4739,
@@ -871,9 +881,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/stream-means-dec31-live.json",
+      "productionEvidence": "content/completion/grammar-jan01.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
+      "lastCheckedAt": "2027-01-01T00:32:31.040Z"
     },
     "workedExercises": {
       "target": 50000,
@@ -882,20 +892,20 @@
       "qualityVerification": "Production acceptance count on fc6b18ce was 53,539. Read from the public progress endpoint after publication.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/stream-means-dec31-live.json",
+      "productionEvidence": "content/completion/grammar-jan01.json",
       "nextAction": "Sample age fit, clarity and mathematical variety in each skill. Preserve the independent solver and repeat delivery checks on revision.",
-      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
+      "lastCheckedAt": "2027-01-01T00:32:31.040Z"
     },
     "detailedExplanations": {
       "target": 1000,
-      "verifiedProductionCount": 1034,
+      "verifiedProductionCount": 1058,
       "remaining": 0,
       "qualityVerification": "Production acceptance count on fc6b18ce was 1,034. Read from the public progress endpoint after publication.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/stream-means-dec31-live.json",
+      "productionEvidence": "content/completion/grammar-jan01.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
+      "lastCheckedAt": "2027-01-01T00:32:31.040Z"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -904,12 +914,12 @@
       "qualityVerification": "300 unique sets of dates and titles. Checked the canonical, caption, official links and all 2,885 rows against the live release. For the twelve additions, verified 168 rows against 13 source publications and checked all twelve A4 prints.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/stream-means-dec31-live.json",
+      "productionEvidence": "content/completion/grammar-jan01.json",
       "nextAction": "Review changed schedules and source failures. Keep the current 300 distinct calendars useful and revisit expired entries.",
-      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
+      "lastCheckedAt": "2027-01-01T00:32:31.040Z"
     }
   },
-  "deployment": "dep-dcqu5n6k1f9s739g5ka0",
+  "deployment": "dep-dcrevajrjlhs73fc82o0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1732,7 +1742,8 @@
     "englishSelfChecks": "Render canceled #831 for lack of build minutes. Verify #816 through #831 together on production, covering 72 earlier paths and 8 English lessons. Preserve release queue, rollback and spend limits.",
     "englishReading": "Render canceled #832 for lack of build minutes. Verify #816 through #832 together on production, covering 80 earlier paths and 8 English lessons. Preserve release queue, rollback and spend limits.",
     "worksheetArabicReading": "Render exhausted the build pipeline minutes. Carry 11 Arabic paths with the prior 88 paths. No live credit. Preserve the independent queue and spending limits.",
-    "jan01News": "Render build minutes exhausted. Verify all 139 pending URLs, recheck daily capacity and source age, preserve prior correction holds. Ten reports and 40 editions remain unpublished."
+    "jan01News": "Each catalog contained the same 132 reports. All 528 catalog titles, summaries and image links matched the reviewed editions. We checked all 36 new canonical pages for visible and structured KitaAlef Team credit, title, description, body, reciprocal language links, source citations, time and revision. The 36 watermarked image files matched the independently generated versions. The four RSS feeds matched by title, GUID and date. Each language had nine editions and zero missing translations. The January 1 hold affects only winnipeg-halftime-score. Although the source passed the isolated checks, the publishing worker received HTTP 403 from the University of Winnipeg robots endpoint at 00:30:53 UTC. Leave publication to the existing job and recheck source permissions, freshness and daily capacity. The five older Beit Berl and Qasemi notices also have separate source holds.",
+    "jan01Grammar": "Eight grammar revisions and 16 previous English revisions verified live. Four Winnipeg URLs held on HTTP 403 for publisher robots. Follow up with the existing runner. Keep unresolved inspection paths and production role verification open."
   },
   "preschoolScienceVerification": {
     "verifiedAt": "2026-12-10T09:20:53.383155+00:00",
@@ -5942,6 +5953,53 @@
     "inspectionPending": 2604,
     "additionalUnresolved": 253,
     "extraFollowUpPaths": 67,
-    "pendingAfterDeployCount": 139
+    "pendingAfterDeployCount": 139,
+    "followUp": "content/completion/grammar-jan01.json"
+  },
+  "jan01Grammar": {
+    "checkedAt": "2027-01-01T00:34:49+00:00",
+    "report": "docs/KitaAlef-GRAMMAR-2027-01-01.md",
+    "evidence": "content/completion/grammar-jan01.json",
+    "release": "7456c15b02488a6e265f7ff1995c401a5ffeb51a",
+    "deployment": "dep-dcrevajrjlhs73fc82o0",
+    "productDeployment": {
+      "pr": 835,
+      "base": "f7ef23bcaa59d46d36d5a36714c722c0541c04f2",
+      "branch": "claude/affectionate-wozniak-jp5i6d",
+      "handoff": "kitaalef-v2-handoff",
+      "head": "3ffb367d397213ee71e2a424371921092cbaf81f",
+      "commit": "7456c15b02488a6e265f7ff1995c401a5ffeb51a",
+      "workflow": 53058484023,
+      "ci": "success",
+      "deploy": "dep-dcrevajrjlhs73fc82o0",
+      "status": "live",
+      "at": "2027-01-01T00:27:59.540852Z",
+      "live": "7456c15b02488a6e265f7ff1995c401a5ffeb51a",
+      "liveID": "dep-dcrevajrjlhs73fc82o0",
+      "build": [
+        [
+          "2027-01-01T00:24:57.919187344Z",
+          "Prepared protected originals and first-page previews for 7027 printables."
+        ],
+        [
+          "2027-01-01T00:25:57.729607371Z",
+          "==> Build successful 🎉"
+        ]
+      ]
+    },
+    "pendingPaths": [],
+    "pendingAfterDeployCount": 4,
+    "stories": 9,
+    "shortfall": 1,
+    "shortfallByLanguage": {
+      "he": 1,
+      "en": 1,
+      "ar": 1,
+      "ru": 1
+    },
+    "pendingInspectionFile": "content/completion/worksheet-civics-dec31-pending.json#activeInspectionPaths",
+    "inspectionPending": 2604,
+    "additionalUnresolved": 253,
+    "extraFollowUpPaths": 75
   }
 }
