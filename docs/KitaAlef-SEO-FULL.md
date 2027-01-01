@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[January 1 · Arabic and Russian English practice and the national lesson report](KitaAlef-ENGLISH-LANGUAGES-2027-01-01.md) · [Live evidence](../content/completion/english-languages-jan01.json)
+
 [January 1 · Grade 6 road safety and all 630 worksheet filters](KitaAlef-ROAD-SIX-2027-01-01.md) · [Live evidence](../content/completion/worksheet-road-six-jan01-live.json) · [Coverage and curriculum review](../content/completion/worksheet-eligible-status.json)
 
 [January 1 · Ten English lessons for Hebrew readers and remaining language gaps](KitaAlef-ENGLISH-PRACTICE-2027-01-01.md) · [Evidence](../content/completion/english-practice-jan01.json)
