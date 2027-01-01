@@ -38,6 +38,7 @@ function editionsForDay(date: string, rows: (Publication & { evidence: unknown }
   return {
     date,
     published: rows.length,
+    supporting: supportingReceipts(rows),
     complete: rows.length - gaps.length,
     linked: anchors.length,
     anchors,
@@ -367,7 +368,6 @@ export async function newsEditionReport(now: Date) {
   return {
     ...daily(pace.today),
     sources: dailyNewsSources(byDate.get(pace.today.date) ?? []),
-    supporting: supportingReceipts(byDate.get(pace.today.date) ?? []),
     recent: recentEditions(now, rows),
     articles: articlesFor(pace.today),
     previousArticles: pace.completed.flatMap(day =>

@@ -168,6 +168,29 @@ function EditionGaps({ gaps }: Pick<EditionReport, "gaps">) {
   </>;
 }
 
+export function SourceWeek({ report }: { report: EditionReport | null }) {
+  if (!report) return <p role="status">נתוני המקורות לשבעת הימים המלאים אינם זמינים כרגע.</p>;
+  const days = report.previous.slice().reverse();
+  const required = days.reduce((sum, day) => sum + day.supporting.required, 0);
+  const matched = days.reduce((sum, day) => sum + day.supporting.matched, 0);
+  return <details id="news-source-week" className="daily-editions">
+    <summary>תיעוד מקור נוסף בשבעת הימים המלאים האחרונים · {required
+      ? `נדרשת בדיקה של ${required - matched} מתוך ${required} כתבות`
+      : "אין כתבות שדרשו מקור נוסף"}</summary>
+    <p>לפי יום הפרסום בישראל, ללא היום הנוכחי. כל כתבה נספרת פעם אחת גם אם יש לה כמה מהדורות.
+      התאמה פירושה ששני המקורות נשמרו עם אותו מזהה בדיקה בעת הפרסום. זמינות הקישורים כעת לא נבדקה בדוח זה.</p>
+    {required > 0 && <p>תיעוד תואם לשני המקורות נמצא ב־{matched} מתוך {required} כתבות שדרשו מקור נוסף.</p>}
+    <ul>{days.map(({ date, published, supporting }) => <li key={date}>
+      <time dateTime={date} dir="ltr">{date}</time>{" · "}
+      {!published ? "לא פורסמו כתבות" : !supporting.required ? "אין כתבות שדרשו מקור נוסף" :
+        <>תיעוד תואם ב־{supporting.matched} מתוך {supporting.required}
+          {supporting.required > supporting.matched && <strong> · לבדיקה לפני שימוש חוזר {supporting.required - supporting.matched}</strong>}
+        </>}
+    </li>)}</ul>
+    <a href={"/admin/growth/export?report=news-sources&day=" + report.date} download>הורדת סיכום יומי של תיעוד המקורות בקובץ CSV</a>
+  </details>;
+}
+
 export function ActivityWeek({ days, day }: { days: EditionReport["previous"] | null; day?: string }) {
   if (!days) return <p role="status">נתוני התרגול השבועיים אינם זמינים כרגע.</p>;
   const linked = days.reduce((sum, day) => sum + day.linked, 0);
@@ -694,6 +717,7 @@ export async function NewsWindow() {
     <PublishedNews pace={editions?.pace ?? null} />
     <DailyEditions report={editions} />
     <RecentEditions data={editions?.recent ?? null} />
+    <SourceWeek report={editions ?? null} />
     <ActivityWeek days={editions?.previous ?? null} day={editions?.date} />
     <EditionInspections rows={checks} day={editions?.date} />
     {editions && <PreviousEditions report={editions} />}

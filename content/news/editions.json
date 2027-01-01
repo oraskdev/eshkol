@@ -6982,5 +6982,51 @@
         }
       ]
     }
+  },
+  "utah-scholarship-questions": {
+    "digest": "ac4e97a403e2973264f71778fd080c1cf92fd21eb1fb6b7dd0b9201417591a1c",
+    "revised": "2027-01-01",
+    "en": {
+      "title": "How a University of Utah graduate found funding beyond one scholarship",
+      "intro": "A first-generation graduate told the University of Utah how he financed four years of study. Winning a scholarship in high school was the beginning of his search for funding.",
+      "sections": [
+        {
+          "heading": "Who could explain the options?",
+          "text": "On December 28, the University of Utah published a first-person account by a graduate of its Health, Society, and Policy program. He described asking people what resources he could use and combining a high school scholarship with grants and merit aid. He kept looking throughout his degree and says he paid nothing out of pocket over those four years. His account gives no breakdown of award amounts or which expenses each award covered."
+        },
+        {
+          "heading": "Two questions to ask before adding awards",
+          "text": "Can you accept both scholarships together? Do you need to reapply each year? Imagine annual tuition of 8,000 shekels and two awards of 5,000 and 2,000. If both apply in the same year and can be combined, you still owe 1,000. If you can use only the larger award, you owe 3,000. These figures are fictional. Check the terms of each award and ask the financial aid office to confirm the rules in writing."
+        }
+      ]
+    },
+    "ar": {
+      "title": "كيف وجد خريج جامعة يوتا تمويلًا لدراسته بعد المنحة الأولى؟",
+      "intro": "روى خريج كان أول من التحق بالجامعة في أسرته كيف موّل دراسته على مدى أربع سنوات. بدأ البحث عن مصادر أخرى للتمويل بعد حصوله على منحة في المرحلة الثانوية.",
+      "sections": [
+        {
+          "heading": "من يشرح الخيارات المتاحة؟",
+          "text": "نشرت جامعة يوتا في 28 ديسمبر شهادة خريج برنامج الصحة والمجتمع والسياسات. قال إنه سأل أشخاصًا عن الموارد المتاحة له، وجمع بين المنحة التي حصل عليها في المدرسة الثانوية وإعانات مالية ودعم على أساس التفوق. واصل البحث طوال فترة الدراسة، وبحسب روايته لم يدفع من ماله الخاص خلال السنوات الأربع. ولم يحدّد قيمة كل منحة أو المصاريف التي غطّتها."
+        },
+        {
+          "heading": "سؤالان قبل جمع المبالغ",
+          "text": "هل تسمح الشروط بالجمع بين المنحتين؟ وهل يجب تقديم طلب جديد كل عام؟ لنفترض أن الرسوم السنوية تبلغ 8,000 شيكل وأن قيمة المنحتين 5,000 و2,000 شيكل. إذا أمكن الجمع بينهما في السنة نفسها، يتبقّى 1,000 شيكل للدفع. وإذا أمكن استخدام المنحة الأكبر وحدها، يتبقّى 3,000 شيكل. الأرقام افتراضية. راجعوا شروط كل منحة واطلبوا من مكتب المساعدات المالية تأكيد القواعد كتابةً."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Как выпускник Университета Юты нашёл средства на учёбу после первой стипендии",
+      "intro": "Выпускник Университета Юты первым в своей семье поступил в вуз. Он рассказал, как оплачивал четыре года учёбы и почему продолжил искать поддержку, уже получив стипендию в школе.",
+      "sections": [
+        {
+          "heading": "У кого спросить о возможностях финансирования?",
+          "text": "28 декабря Университет Юты опубликовал рассказ выпускника программы «Здоровье, общество и политика». Он расспрашивал людей о доступных ему видах помощи. К стипендии, которую он получил ещё в школе, добавились гранты и выплаты за высокие результаты. Он продолжал искать финансирование до конца учёбы. По его словам, за четыре года ему не пришлось платить из своего кармана. Суммы выплат и перечень расходов по каждой программе он не уточнил."
+        },
+        {
+          "heading": "Два вопроса перед подсчётом",
+          "text": "Можно ли получать обе стипендии одновременно? Нужно ли каждый год подавать новую заявку? Представьте, что год учёбы стоит 8 000 шекелей, а две стипендии составляют 5 000 и 2 000 шекелей. Если обе можно использовать в одном учебном году и совместить, останется заплатить 1 000 шекелей. Если разрешено взять только большую стипендию, останется 3 000. Цифры условные. Проверьте условия каждой программы и попросите отдел финансовой помощи подтвердить правила письменно."
+        }
+      ]
+    }
   }
 }
