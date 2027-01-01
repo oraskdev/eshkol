@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2027-01-01T02:54:43+00:00",
-  "verifiedRelease": "6d7158b1764460a2400347e5fc023476d66f2936",
+  "verifiedAt": "2027-01-01T04:46:14.301495+00:00",
+  "verifiedRelease": "794d746069bdccb90d226c38ec9a32d0f5df90aa",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -800,15 +800,15 @@
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 7129,
+      "verifiedProductionCount": 7136,
       "remaining": 0,
-      "qualityVerification": "7,121 standalone worksheets matched the sitemap. Science and space in grades 4–6 now has 10 Hebrew worksheets in basic, intermediate and advanced and 13 in application. Verified eight planetary year tasks. Thirteen worksheet links still need age review. Six have no grade overlap. Keep Hebrew-specific gaps separate from the eligibility floor.",
+      "qualityVerification": "All 7,136 worksheet URLs match the live sitemap. All 2,520 eligible levels and 630 filtered unions passed. Checked all 6,634 static printables and 15 signed originals on the isolated release build.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/scholarships-jan01.json",
-      "nextAction": "Verify #816, #829 and #833 on the next live release, including signed PDFs. Recount the Hebrew-instruction gaps before proceeding to Arabic ages 5–6.",
-      "lastCheckedAt": "2027-01-01T02:23:38.263Z",
-      "languageReview": "Separate from official coverage. 36 cells across 9 pairs have fewer than ten distinct Hebrew-instruction worksheets. Including the same-grade lesson requirement gives 40 cells across 10 pairs."
+      "productionEvidence": "content/completion/worksheet-sounds-jan01-live.json",
+      "nextAction": "Review 13 older lesson links, two age holds and 2,141 unsupported pairs separately. Retain the inspection list and review PR #724 independently.",
+      "lastCheckedAt": "2027-01-01T04:46:14.301495+00:00",
+      "languageReview": "The Hebrew instruction check with age-matched lessons passed all 2,520 groups. This is a separate quality check, with one URL per normalized prompt at each level."
     },
     "toolsAndGames": {
       "target": 300,
@@ -867,14 +867,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 12159,
+      "verifiedProductionCount": 12166,
       "remaining": 0,
-      "qualityVerification": "Production acceptance count on fc6b18ce was 12,148. Read from the public progress endpoint after publication.",
+      "qualityVerification": "Public progress acceptance count on 794d7460 was 12,166.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/scholarships-jan01.json",
+      "productionEvidence": "content/completion/worksheet-sounds-jan01-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2027-01-01T02:23:38.263Z"
+      "lastCheckedAt": "2027-01-01T04:46:14.301495+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -902,12 +902,12 @@
       "target": 50000,
       "verifiedProductionCount": 53539,
       "remaining": 0,
-      "qualityVerification": "Production acceptance count on fc6b18ce was 53,539. Read from the public progress endpoint after publication.",
+      "qualityVerification": "Public progress acceptance count on 794d7460 was 53,539.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/scholarships-jan01.json",
+      "productionEvidence": "content/completion/worksheet-sounds-jan01-live.json",
       "nextAction": "Sample age fit, clarity and mathematical variety in each skill. Preserve the independent solver and repeat delivery checks on revision.",
-      "lastCheckedAt": "2027-01-01T02:23:38.263Z"
+      "lastCheckedAt": "2027-01-01T04:46:14.301495+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -932,7 +932,7 @@
       "lastCheckedAt": "2027-01-01T02:23:38.263Z"
     }
   },
-  "deployment": "dep-dcrgjprncjis73bnefqg",
+  "deployment": "dep-dcri5kek1f9s73b86khg",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -6039,5 +6039,23 @@
     "pendingInspectionFile": "content/completion/worksheet-civics-dec31-pending.json#activeInspectionPaths",
     "otherInspectionFile": "content/completion/worksheet-civics-dec31-pending.json#additionalURLsWithoutInspectionEvidence",
     "extraFollowUpPaths": 79
+  },
+  "worksheetSoundsRecheck": {
+    "checkedAt": "2027-01-01T04:46:14.301495+00:00",
+    "release": "794d746069bdccb90d226c38ec9a32d0f5df90aa",
+    "deploy": "dep-dcri5kek1f9s73b86khg",
+    "report": "docs/KitaAlef-ARABIC-SOUNDS-2027-01-01.md",
+    "evidence": "content/completion/worksheet-sounds-jan01-live.json",
+    "eligibleCells": 2520,
+    "belowMinimum": 0,
+    "verifiedUnions": 630,
+    "reviewOnlyCount": 2141,
+    "pendingInspectionFile": "content/completion/worksheet-sounds-jan01-live.json#inspectionFollowUp",
+    "pendingCount": 2942,
+    "pendingPullRequest": 724,
+    "cellsAtMinimum": 1031,
+    "unionsAtMinimum": 113,
+    "lessonReviewCount": 13,
+    "hebrewSameGradeLessonBelowTen": 0
   }
 }
