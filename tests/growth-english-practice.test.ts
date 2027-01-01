@@ -25,6 +25,8 @@ it("counts distinct English pages by exact band and language and links to the ne
   const html = renderToStaticMarkup(createElement(EnglishPractice, { summary }));
   expect(html).toContain('href="/learn/' + paper.slug + '#worked-explanation"');
   expect(html).toContain('href="/learn/no-example"');
+  expect(html).toContain("שיעור אחד");
+  expect(html).not.toContain(" 1 שיעורים");
   expect(html).not.toContain('href="/learn/another"');
   expect(html).not.toContain('href="/learn/ru-eng-past-simple-ed-did"');
 });
