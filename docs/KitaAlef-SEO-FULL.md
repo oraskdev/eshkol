@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[January 1 · Exact and rounded lengths in Grades 2–3 and all 630 worksheet filters](KitaAlef-RULERS-2027-01-01.md) · [Live evidence](../content/completion/worksheet-rulers-jan01-live.json) · [Coverage and curriculum review](../content/completion/worksheet-eligible-status.json)
+
 [January 1 · Eight middle-school English self-checks and live gaps](KitaAlef-MIDDLE-ENGLISH-2027-01-01.md) · [Evidence](../content/completion/middle-english-jan01.json)
 
 [January 1 · Preschool Arabic sounds, Grade 3 time and all 630 live worksheet filters](KitaAlef-ARABIC-SOUNDS-2027-01-01.md) · [Evidence](../content/completion/worksheet-sounds-jan01-live.json) · [Coverage and curriculum review](../content/completion/worksheet-eligible-status.json)
