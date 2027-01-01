@@ -33,3 +33,43 @@
   .example details:not([open]) { display: none; }
   .example summary { display: none; }
 }
+
+.practice [role="group"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+}
+
+.practice button {
+  max-width: 100%;
+  min-height: 48px;
+  padding: .65rem 1rem;
+  border-radius: .65rem;
+  border: 2px solid #165f75;
+  background: #fff;
+  color: #124659;
+  font: inherit;
+  cursor: pointer;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.practice button[aria-pressed="true"] {
+  color: #fff;
+  background: #124659;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.practice button:focus-visible {
+  outline: 3px solid #1763db;
+  outline-offset: 3px;
+}
+
+.practice [role="status"] {
+  min-height: 3em;
+}
+
+@media print {
+  .practice { display: none; }
+}

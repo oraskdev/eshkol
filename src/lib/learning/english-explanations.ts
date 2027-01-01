@@ -7,6 +7,7 @@ export type EnglishExample = {
   check: string;
   answer: string;
   reason: string;
+  choice?: { alternative: string; hint: string; answerFirst: boolean };
   companion?: { slug: string; label: string };
 };
 
@@ -210,5 +211,117 @@ export const englishExplanations: Record<string, EnglishExample> = {
     answer: "The grass is wet.",
     reason: "במשפט שבחרנו מופיעות גם ״grass״ וגם ״wet״. השביל יבש, ומכך שקר אי אפשר להסיק שהדשא רטוב.",
     companion: { slug: "english-workshop-place", label: "קריאת רמזים על מיקום חפצים בשורה" },
+  },
+  "en-can-for-ability": {
+    title: "מה תמר יודעת לעשות על הבמה?",
+    problem: "בלוח הכישרונות כתוב ליד תמר שהיא יודעת לתופף. איך נשלב את ״play״ במשפט ״Tamar can ___ the drums.״?",
+    steps: [
+      "מיומנות מביעים כאן בעזרת ״can״. אותה מילה מתאימה גם כשמדברים על אדם אחד וגם על קבוצה.",
+      "אחרי ״can״ משאירים את הפועל בצורת הבסיס. אפילו כשמדברים על תמר לבדה, אין מוסיפים לפועל סיומת.",
+      "קוראים את השורה בשלמותה. ״Tamar can play the drums.״ עכשיו ברור גם מי מופיעה וגם מה היא יודעת לעשות.",
+    ],
+    check: "אמיר יודע לצלול. השלימו בעזרת הפועל ״dive״ את ״Amir can ___.״",
+    answer: "Amir can dive.",
+    reason: "אחרי מילת היכולת משתמשים בצורת הבסיס ״dive״. הסיומת שמוסיפים בהווה פשוט לגוף שלישי ביחיד אינה נחוצה כאן.",
+    choice: { alternative: "Amir can dives.", hint: "בדקו אם כבר יש במשפט מילה שמציינת יכולת. איזו צורה של הפועל באה אחריה?", answerFirst: true },
+    companion: { slug: "en-can-i-can-you-requests", label: "בקשת רשות ובקשת עזרה באנגלית" },
+  },
+  "en-can-i-can-you-requests": {
+    title: "מי יחזיק את המצלמה?",
+    problem: "אתם רוצים לצלם בעצמכם במוזיאון. איך מבקשים מהמדריכה רשות במילים ״Can ___ take a photo?״?",
+    steps: [
+      "מחליטים מי יבצע את הפעולה. אתם שואלים כל אחד בשם עצמו, והמצלמה תישאר אצלכם.",
+      "כדי לומר אני נשתמש בכינוי ״I״. בשאלה הוא בא אחרי ״Can״.",
+      "נקבל ״Can I take a photo?״ אם נשאל ״Can you take a photo?״ נבקש מהמדריכה לצלם.",
+    ],
+    check: "אתם מחזיקים את המצלמה בשתי ידיים ורוצים שחבר יחזיק עבורכם את המפה. בחרו כינוי להשלמת ״Can ___ hold the map?״",
+    answer: "Can you hold the map?",
+    reason: "הפעולה עוברת לחבר שאליו פונים. לכן נבחר ״you״. בחירה בכינוי לגוף ראשון הייתה משאירה את המפה אצל הדובר.",
+    choice: { alternative: "Can I hold the map?", hint: "דמיינו למי תעבור המפה. מי אמור להחזיק בה אחרי הבקשה?", answerFirst: false },
+    companion: { slug: "en-can-for-ability", label: "תיאור יכולת בעזרת פועל בצורת הבסיס" },
+  },
+  "en-verb-es-spelling": {
+    title: "מתי האות האחרונה מתחלפת בהווה פשוט?",
+    problem: "עורכים יומן של קבוצת ריצה. במשפט ״Every day, Lia ___ a new route.״ צריך להטות את ״try״.",
+    steps: [
+      "המילים ״Every day״ מציינות הרגל. ליה היא רצה אחת, ולכן הפועל יקבל סיומת של גוף שלישי ביחיד.",
+      "לפני האות האחרונה במילה ״try״ יש עיצור. מחליפים את ״y״ באות ״i״ ומוסיפים ״es״.",
+      "עכשיו אפשר לקרוא ״Every day, Lia tries a new route.״ לעומת זאת, במילה ״play״ יש תנועה לפני האות האחרונה ולכן כותבים ״plays״.",
+    ],
+    check: "נועם לומד בכל יום שישי. בחרו את הכתיב של ״study״ במשפט ״Noam ___ every Friday.״",
+    answer: "studies",
+    reason: "במילה ״study״ האות ״d״ היא עיצור. מחליפים את האות האחרונה ומקבלים ״Noam studies every Friday.״",
+    choice: { alternative: "studys", hint: "הביטו באות שלפני האות האחרונה בפועל ללמוד. האם היא אות תנועה?", answerFirst: false },
+    companion: { slug: "en-ing-form-spelling", label: "איות פעלים בזמן פעולה מתמשכת" },
+  },
+  "en-ing-form-spelling": {
+    title: "למה כותבים שתי אותיות באמצע המילה?",
+    problem: "בתמונה ילד רץ אל השער. איך משתנה ״run״ במשפט ״He is ___ to the gate.״?",
+    steps: [
+      "התמונה מראה פעולה בעיצומה. אחרי ״is״ נצטרך צורת פועל שמסתיימת באותיות ״ing״.",
+      "במילה ״run״ יש הברה אחת. בסופה אות תנועה אחת לצליל קצר ואחריה עיצור יחיד. כאן מכפילים את העיצור האחרון.",
+      "מצרפים את הסיומת וקוראים ״He is running to the gate.״ השוו למילה ״jumping״ שבה כבר היו שני עיצורים בסוף הפועל הבסיסי.",
+    ],
+    check: "בצילום הבא הכלב שוחה. מהי צורת הפועל ״swim״ במשפט ״The dog is ___.״?",
+    answer: "swimming",
+    reason: "בסוף ״swim״ יש עיצור אחד אחרי התנועה הקצרה. מכפילים אותו לפני הסיומת ומקבלים ״The dog is swimming.״",
+    choice: { alternative: "swiming", hint: "אמרו את המילה הקצרה ובדקו כמה אותיות עיצור מופיעות אחרי התנועה.", answerFirst: true },
+    companion: { slug: "en-verb-es-spelling", label: "שינויי איות בהרגלים בהווה פשוט" },
+  },
+  "en-frequency-words": {
+    title: "איפה שמים את המילה בדרך כלל?",
+    problem: "נועה רוכבת בדרך כלל לבית הספר. שבצו את ״usually״ במיקום הרגיל באמצע המשפט ״Noa rides to school.״",
+    steps: [
+      "מזהים את פועל הפעולה ״rides״. המילה שנוסיף תספר באיזו תדירות נועה רוכבת.",
+      "במשפט הזה מקומה הרגיל של מילת התדירות הוא לפני פועל הפעולה. נקבל ״Noa usually rides to school.״",
+      "אם מתארים מצב בעזרת ״is״, הסדר הרגיל משתנה. למשל ״Noa is usually early.״ כאן מילת התדירות באה אחרי הפועל.",
+    ],
+    check: "במשפט ״The gates are open.״ שלבו את ״often״ במיקום האמצעי הרגיל.",
+    answer: "The gates are often open.",
+    reason: "כאן ״are״ מחבר בין השערים לתיאור מצבם. במשפט ניטרלי מילת התדירות באה בדרך כלל אחריו. סדר אחר עשוי לשמש להדגשה.",
+    choice: { alternative: "The gates often are open.", hint: "בדקו אם הפועל מתאר פעולה שמישהו עושה או משמש לתיאור מצב השערים.", answerFirst: true },
+    companion: { slug: "en-object-pronouns", label: "זיהוי המשתתפים משני צדי הפועל" },
+  },
+  "en-object-pronouns": {
+    title: "איך מספרים על מסירה בלי לחזור על השמות?",
+    problem: "במשחק מסירות קוראים ״Dana sees Tom and Gil.״ החליפו את כל השמות בכינויי גוף.",
+    steps: [
+      "דנה היא מי שרואה. היא מבצעת את הפעולה, ולכן נפתח בכינוי הנושא ״She״.",
+      "תום וגיל הם שני האנשים שדנה רואה. שניהם יחד מקבלים את תפקיד המושא. נבחר ״them״.",
+      "נחבר ״She sees them.״ אם תום וגיל יהיו מי שרואים את דנה, נקבל ״They see her.״",
+    ],
+    check: "רון מדבר בשם עצמו ובשם יעל. השלימו ״The coach calls Yael and me. The coach calls ___.״",
+    answer: "us",
+    reason: "המאמן קורא לשנינו. אחרי הפועל נדרש כינוי מושא שכולל את הדובר. נקבל ״The coach calls us.״",
+    choice: { alternative: "we", hint: "המאמן הוא מי שקורא. באיזה תפקיד במשפט נמצאים רון ויעל?", answerFirst: false },
+    companion: { slug: "en-frequency-words", label: "מיקום מילת תדירות ביחס לפועל" },
+  },
+  "en-some-or-any": {
+    title: "מה נשאר בארגז הצבעים?",
+    problem: "בדקנו את ארגז היצירה ומצאנו מכחולים. בחרו בין ״some״ ובין ״any״ במשפט ״We have ___ brushes.״",
+    steps: [
+      "המילה ״brushes״ מציינת יותר ממכחול אחד. הכמות המדויקת אינה חשובה למי שמקבל את הדיווח.",
+      "במשפט חיובי רגיל על כמות לא מוגדרת נבחר ״some״. נכתוב ״We have some brushes.״",
+      "אם בדקנו ואין מכחולים כלל, נכתוב ״We don’t have any brushes.״ השלילה היא הרמז לשינוי.",
+    ],
+    check: "אין לנו דבק בכלל. השלימו ״We don’t have ___ glue.״",
+    answer: "any",
+    reason: "בשלילה מלאה משתמשים כאן במילה ״any״ גם כשהחומר אינו נספר ביחידות. המשפט הוא ״We don’t have any glue.״",
+    choice: { alternative: "some", hint: "מצאו את המילה שמסמנת שלילה. חשוב להעביר שלא נשאר דבק כלל.", answerFirst: true },
+    companion: { slug: "en-at-in-on-places-addresses", label: "תיאור מיקום של חפצים וחדרים" },
+  },
+  "en-at-in-on-places-addresses": {
+    title: "איך מסבירים למבקר היכן מחכה לו התערוכה?",
+    problem: "המוזיאון נמצא בעכו והתערוכה בקומה השנייה. האם בשני המקומות נשתמש באותה מילת יחס באנגלית?",
+    steps: [
+      "מתחילים בעיר. כשמציינים שהמוזיאון נמצא בתחומי העיר נכתוב ״The museum is in Acre.״",
+      "כעת מציינים באיזה מפלס נמצאת התערוכה. לפני מספר הקומה משתמשים במילה ״on״.",
+      "ההודעה השנייה תהיה ״The exhibition is on the second floor.״ אם מוסרים נקודת מפגש מדויקת אפשר לכתוב ״Meet me at the entrance.״",
+    ],
+    check: "הסדנה מתקיימת בקומה השלישית. השלימו ״The workshop is ___ the third floor.״",
+    answer: "on",
+    reason: "מציינים את הקומה שבה נערכת הסדנה. לכן כותבים ״The workshop is on the third floor.״ אילו ציינו חדר סגור היינו יכולים לומר ״in the studio״.",
+    choice: { alternative: "in", hint: "האם מציינים חלל שנכנסים לתוכו או מפלס בבניין?", answerFirst: false },
+    companion: { slug: "en-some-or-any", label: "דיווח על כמות שאינה ידועה" },
   },
 };
