@@ -49,14 +49,16 @@ it("distinguishes unavailable, absent, stale, pending and accepted grade respons
   const render = (rows: ReturnType<typeof newsReceipts>["grades"] | null) =>
     renderToStaticMarkup(createElement(GradeResponses, { rows }));
   expect(render(null)).toContain("אינם זמינים");
-  const [a, b, c, d] = gradeCollections.map(r => r.marker);
+  const [a, b, c, d] = gradeCollections;
   const result = newsReceipts(JSON.stringify([
-    a, catalogAck(a, 200, now), b, catalogAck(b, 202, now),
-    c, catalogAck(c, 200, new Date("2026-12-29")), catalogAck(d, 200, now),
+    a.marker, catalogAck(a.marker, 200, new Date(a.date)),
+    b.marker, catalogAck(b.marker, 202, new Date(Date.parse(b.date) + 1000)),
+    c.marker, catalogAck(c.marker, 200, new Date(Date.parse(c.date) - 1)),
+    catalogAck(d.marker, 200, new Date(d.date)),
   ])).grades;
   expect(result.slice(0, 4).map(r => r.ack?.status ?? null)).toEqual([200, 202, null, null]);
   const html = render(result);
   expect(html).toContain("התקבלו 1 מתוך");
   expect(html).toContain("ממתינים לאימות מפתח 1");
-  expect(html).not.toContain(a);
+  expect(html).not.toContain(a.marker);
 });

@@ -1,5 +1,51 @@
 [
   {
+    "lesson": "ar-kg-syllable-clapping",
+    "sheets": [
+      "arabic-rhythm-path",
+      "arabic-syllable-puppets",
+      "arabic-beat-conductor"
+    ],
+    "issuer": "Australian Curriculum, Assessment and Reporting Authority",
+    "title": "Australian Curriculum Version 9.0 — Foundation Arabic",
+    "scope": "תוכנית היסוד בערבית של רשות החינוך האוסטרלית מציעה לחקות הגייה ולמחוא כפיים עם מילים. במשחקים שלנו מצמידים לכל הברה צעד או תנועה. המבוגר הוגה את המילים בערבית ספרותית בלי תנועת סיום.",
+    "printLabel": "ACARA · Foundation Arabic · AC9LAF01",
+    "url": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/curriculum-workbook.xlsx",
+    "checkedAt": "2027-01-01",
+    "sourceSha256": "db446882d2c00cf7c085a03e250e2442fda6c44011fc114680c46c1dc7a822c3",
+    "worksheetsOnly": true
+  },
+  {
+    "lesson": "ar-kg-rhyming-words",
+    "sheets": [
+      "arabic-rhyme-doorbell",
+      "arabic-rhyme-market",
+      "arabic-rhyme-bridge"
+    ],
+    "issuer": "Australian Curriculum, Assessment and Reporting Authority",
+    "title": "Australian Curriculum Version 9.0 — Foundation Arabic",
+    "scope": "בתוכנית היסוד בערבית של רשות החינוך האוסטרלית הילדים משתתפים בפעילויות של חריזה וקצב. במשחקים שלנו משווים את התנועה האחרונה ואת הצלילים שאחריה במילים שנאמרות בלי תנועת סיום.",
+    "printLabel": "ACARA · Foundation Arabic · AC9LAF01",
+    "url": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/curriculum-workbook.xlsx",
+    "checkedAt": "2027-01-01",
+    "sourceSha256": "db446882d2c00cf7c085a03e250e2442fda6c44011fc114680c46c1dc7a822c3",
+    "worksheetsOnly": true
+  },
+  {
+    "lesson": "elapsed-minutes-within-hour",
+    "sheets": [
+      "grade-three-sound-studio"
+    ],
+    "issuer": "Australian Curriculum, Assessment and Reporting Authority",
+    "title": "Australian Curriculum Version 9.0 — Year 3 Mathematics",
+    "scope": "בתוכנית לכיתה ג׳ משווים משכי זמן וקוראים שעות ודקות ברמת דיוק של דקה. סיפור האולפן וחישובי משך ההקלטה הם תרגול מקורי של צוות כיתה אלף.",
+    "printLabel": "ACARA · Year 3 · AC9M3M03 / AC9M3M04",
+    "url": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/curriculum-workbook.xlsx",
+    "checkedAt": "2027-01-01",
+    "sourceSha256": "db446882d2c00cf7c085a03e250e2442fda6c44011fc114680c46c1dc7a822c3",
+    "worksheetsOnly": true
+  },
+  {
     "lesson": "path-endpoints",
     "sheets": [
       "string-ends-touch-q4",
