@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2027-01-01T09:00:34.508973+00:00",
-  "verifiedRelease": "34906d0116977280d62ee021e320dac784eb7638",
+  "verifiedAt": "2027-01-01T10:32:49.443161+00:00",
+  "verifiedRelease": "dd1501b4eac012bbd3b940b5b4fabf8160c7845c",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -266,12 +266,12 @@
       "target": 2520,
       "verifiedProductionCount": 2520,
       "remaining": 0,
-      "qualityVerification": "All 2,520 eligible difficulty cells and 630 URL unions reached ten. The 2,141 curriculum review pairs remain separate.",
+      "qualityVerification": "7,143 live standalone URLs. All 2,520 eligible levels and 630 unique URL unions passed, including the separate Hebrew task and lesson age check.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-civics-dec31-pending.json",
-      "nextAction": "Verify the seven pending #816 paths when build minutes are available. Keep PR #724 separate and retain the curriculum assessment list.",
-      "lastCheckedAt": "2026-12-31T07:17:46+00:00",
+      "productionEvidence": "content/completion/worksheet-road-six-jan01-live.json",
+      "nextAction": "Review the 13 older lesson links and two age holds separately. Retain the 2,141 unmapped pairs for curriculum assessment and monitor the inspection list.",
+      "lastCheckedAt": "2027-01-01T10:32:49.443161+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "thresholdChanges": [],
@@ -790,25 +790,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2135,
+      "verifiedProductionCount": 2138,
       "remaining": 0,
-      "qualityVerification": "Production acceptance count on fc6b18ce was 2,132. Read from the public progress endpoint after publication.",
+      "qualityVerification": "Public progress acceptance count on dd1501b4 was 2,138.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/scholarships-jan01.json",
+      "productionEvidence": "content/completion/worksheet-road-six-jan01-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2027-01-01T02:23:38.263Z"
+      "lastCheckedAt": "2027-01-01T10:32:49.443161+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 7136,
+      "verifiedProductionCount": 7143,
       "remaining": 0,
-      "qualityVerification": "All 7,136 worksheet URLs match the live sitemap. All 2,520 eligible levels and 630 filtered unions passed. Checked all 6,634 static printables and 15 signed originals on the isolated release build.",
+      "qualityVerification": "7,143 live standalone URLs. All 2,520 eligible levels and 630 unique URL unions passed, including the separate Hebrew task and lesson age check.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-sounds-jan01-live.json",
-      "nextAction": "Review 13 older lesson links, two age holds and 2,141 unsupported pairs separately. Retain the inspection list and review PR #724 independently.",
-      "lastCheckedAt": "2027-01-01T04:46:14.301495+00:00",
+      "productionEvidence": "content/completion/worksheet-road-six-jan01-live.json",
+      "nextAction": "Review the 13 older lesson links and two age holds separately. Retain the 2,141 unmapped pairs for curriculum assessment and monitor the inspection list.",
+      "lastCheckedAt": "2027-01-01T10:32:49.443161+00:00",
       "languageReview": "The Hebrew instruction check with age-matched lessons passed all 2,520 groups. This is a separate quality check, with one URL per normalized prompt at each level."
     },
     "toolsAndGames": {
@@ -868,14 +868,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 12166,
+      "verifiedProductionCount": 12176,
       "remaining": 0,
-      "qualityVerification": "Public progress acceptance count on 794d7460 was 12,166.",
+      "qualityVerification": "Public progress acceptance count on dd1501b4 was 12,176.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-sounds-jan01-live.json",
+      "productionEvidence": "content/completion/worksheet-road-six-jan01-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2027-01-01T04:46:14.301495+00:00"
+      "lastCheckedAt": "2027-01-01T10:32:49.443161+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -903,12 +903,12 @@
       "target": 50000,
       "verifiedProductionCount": 53539,
       "remaining": 0,
-      "qualityVerification": "Public progress acceptance count on 794d7460 was 53,539.",
+      "qualityVerification": "Public progress acceptance count on dd1501b4 was 53,539.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-sounds-jan01-live.json",
+      "productionEvidence": "content/completion/worksheet-road-six-jan01-live.json",
       "nextAction": "Sample age fit, clarity and mathematical variety in each skill. Preserve the independent solver and repeat delivery checks on revision.",
-      "lastCheckedAt": "2027-01-01T04:46:14.301495+00:00"
+      "lastCheckedAt": "2027-01-01T10:32:49.443161+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -933,7 +933,7 @@
       "lastCheckedAt": "2027-01-01T02:23:38.263Z"
     }
   },
-  "deployment": "dep-dcrlub40916s73bpfeog",
+  "deployment": "dep-dcrn7bs0916s73bqjt80",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1761,7 +1761,8 @@
     "jan01Scholarships": "At 02:53:56 UTC the production crawler verified all 13,334 canonical pages on release 6d7158b1. The release job logged four IndexNow submissions at 02:53:59 UTC. At 02:54:22 UTC the coverage job recorded five URL inspections and four IndexNow submissions. These counts can overlap the publication ping. The rolling snapshot classified 7,320 of 13,334 as indexed, leaving 6,014 without confirmation. The aggregate provides no individual verdict for the four new paths. The last recorded Search Console submission covered nine sitemaps on December 31 at 13:15 UTC. The runner observes a 24-hour minimum and checks at most once an hour. No new sitemap submission was due. GA4 reported api-disabled. The report and alert checks ran at 02:21 UTC. Delivery was not observable.",
     "jan01MiddleEnglish": "Render verified 13,341 canonicals at 05:59:07 UTC on January 1. At 05:59:09 UTC IndexNow returned HTTP 200 for all eight named lesson revisions in d68d14da. Receipt confirms submission only. No Bing indexing verdict was available. Search Console last reported nine sitemap submissions at 13:15:36 UTC on December 31, within the 24-hour interval. The January 1 worker logged 1,200 inspections, reaching its daily cap. The last available rolling snapshot, at 02:54:22 UTC before this release, showed 7,320 of 13,334 as indexed. It gives no current Google verdict for the eight updates. Prioritize the revised lessons in future quota-limited checks.",
     "jan01WorksheetRulers": "Three worksheet revisions received IndexNow HTTP 200. Check those pages in the existing inspection rotation. No URL-specific Google or Bing verdict. Keep #724 separate, two worksheet age holds, 13 lesson link checks and 2,141 unsupported combinations outside the affected minimums.",
-    "jan01EnglishPractice": "IndexNow returned HTTP 200 at 08:57:40 UTC for all ten lesson changes. Carry 2,963 public URLs into the existing quota rotation. The latest Search Console aggregate predates this release. No Google or Bing verdict for these revisions. GA4 API disabled."
+    "jan01EnglishPractice": "IndexNow returned HTTP 200 at 08:57:40 UTC for all ten lesson changes. Carry 2,963 public URLs into the existing quota rotation. The latest Search Console aggregate predates this release. No Google or Bing verdict for these revisions. GA4 API disabled.",
+    "jan01WorksheetRoadSafety": "PR #724 was integrated by #841. Retain 2,973 inspection paths until a URL-specific result is available. Live authenticated downloads were unavailable. The merged production build passed isolated signed-file checks."
   },
   "preschoolScienceVerification": {
     "verifiedAt": "2026-12-10T09:20:53.383155+00:00",
@@ -6177,5 +6178,26 @@
     "pendingInspectionFile": "content/completion/english-practice-jan01.json#inspectionFollowUp",
     "pendingCount": 2963,
     "pendingPullRequest": 724
+  },
+  "jan01WorksheetRoadSafety": {
+    "checkedAt": "2027-01-01T10:32:49.443161+00:00",
+    "release": "dd1501b4eac012bbd3b940b5b4fabf8160c7845c",
+    "deploy": "dep-dcrn7bs0916s73bqjt80",
+    "report": "docs/KitaAlef-ROAD-SIX-2027-01-01.md",
+    "evidence": "content/completion/worksheet-road-six-jan01-live.json",
+    "eligibleCells": 2520,
+    "belowMinimum": 0,
+    "verifiedUnions": 630,
+    "reviewOnlyCount": 2141,
+    "pendingInspectionFile": "content/completion/worksheet-road-six-jan01-live.json#inspectionFollowUp",
+    "pendingCount": 2973,
+    "mergedPRs": [
+      724,
+      841
+    ],
+    "cellsAtMinimum": 1027,
+    "unionsAtMinimum": 112,
+    "lessonReviewCount": 13,
+    "hebrewSameGradeLessonBelowTen": 0
   }
 }

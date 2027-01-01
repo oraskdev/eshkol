@@ -1,5 +1,7 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[January 1 · Grade 6 road safety and all 630 worksheet filters](KitaAlef-ROAD-SIX-2027-01-01.md) · [Live evidence](../content/completion/worksheet-road-six-jan01-live.json) · [Coverage and curriculum review](../content/completion/worksheet-eligible-status.json)
+
 [January 1 · Exact and rounded lengths in Grades 2–3 and all 630 worksheet filters](KitaAlef-RULERS-2027-01-01.md) · [Live evidence](../content/completion/worksheet-rulers-jan01-live.json) · [Coverage and curriculum review](../content/completion/worksheet-eligible-status.json)
 
 [January 1 · Preschool Arabic sounds, Grade 3 time and all 630 live worksheet filters](KitaAlef-ARABIC-SOUNDS-2027-01-01.md) · [Evidence](../content/completion/worksheet-sounds-jan01-live.json) · [Coverage and curriculum review](../content/completion/worksheet-eligible-status.json)
@@ -64,7 +66,7 @@
 
 [December 27 · Preschool listening and story activities](KitaAlef-PRESCHOOL-LISTENING-2026-12-27.md) · [Live evidence](../content/completion/preschool-listening-dec27-live.json)
 
-On January 1 release 71ce5d9f served 7,136 standalone worksheets. All 2,520 difficulty groups and 630 distinct URL unions passed. We checked all 6,634 static printables and the three revised ruler previews. Signed file checks used isolated accounts. Thirteen earlier lesson links and two age holds remain under review. See the [current report](KitaAlef-RULERS-2027-01-01.md).
+On January 1 release dd1501b4 served 7,143 standalone worksheets. All 2,520 difficulty groups and 630 distinct URL unions passed. We checked all 6,641 static printables and the seven new Grade 6 previews. Signed file checks used isolated accounts. Thirteen earlier lesson links and two age holds remain under review. See the [current report](KitaAlef-ROAD-SIX-2027-01-01.md).
 
 This change supersedes PR #69. It preserves the newer public first-page PDF raster preview, protected originals, current content batches and existing canonical URLs.
 
