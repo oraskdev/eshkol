@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[January 1 · Scholarship editions and seven-day source checks](KitaAlef-SCHOLARSHIPS-2027-01-01.md) · [Evidence](../content/completion/scholarships-jan01.json)
+
 [January 1 · Eight English grammar self-checks and news verification](KitaAlef-GRAMMAR-2027-01-01.md) · [Evidence](../content/completion/grammar-jan01.json)
 
 [January 1 · Ten education reports and source verification, deployment pending](KitaAlef-NEWS-2027-01-01.md) · [Evidence](../content/completion/news-jan01-pending.json)
