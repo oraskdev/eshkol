@@ -1,5 +1,7 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[January 1 · Exact and rounded lengths in Grades 2–3 and all 630 worksheet filters](KitaAlef-RULERS-2027-01-01.md) · [Live evidence](../content/completion/worksheet-rulers-jan01-live.json) · [Coverage and curriculum review](../content/completion/worksheet-eligible-status.json)
+
 [January 1 · Preschool Arabic sounds, Grade 3 time and all 630 live worksheet filters](KitaAlef-ARABIC-SOUNDS-2027-01-01.md) · [Evidence](../content/completion/worksheet-sounds-jan01-live.json) · [Coverage and curriculum review](../content/completion/worksheet-eligible-status.json)
 
 [January 1 · Arabic reading worksheets for grades 10–12 and live coverage](KitaAlef-ARABIC-READING-2027-01-01.md) · [Checks](../content/completion/worksheet-arabic-jan01-pending.json)
@@ -62,7 +64,7 @@
 
 [December 27 · Preschool listening and story activities](KitaAlef-PRESCHOOL-LISTENING-2026-12-27.md) · [Live evidence](../content/completion/preschool-listening-dec27-live.json)
 
-On January 1 release 794d7460 had 7,136 standalone worksheets. All 2,520 levels and 630 unique URL unions reached ten, including a separate Hebrew instruction check with age-matched lessons. Thirteen older lesson links and two age holds remain under review. We checked all 6,634 static printables, 15 live previews and their signed originals on an isolated production build.
+On January 1 release 71ce5d9f served 7,136 standalone worksheets. All 2,520 difficulty groups and 630 distinct URL unions passed. We checked all 6,634 static printables and the three revised ruler previews. Signed file checks used isolated accounts. Thirteen earlier lesson links and two age holds remain under review. See the [current report](KitaAlef-RULERS-2027-01-01.md).
 
 This change supersedes PR #69. It preserves the newer public first-page PDF raster preview, protected originals, current content batches and existing canonical URLs.
 
