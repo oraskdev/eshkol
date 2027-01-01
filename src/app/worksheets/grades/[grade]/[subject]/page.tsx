@@ -103,7 +103,8 @@ async function load(params: Props["params"]) {
   const sheets = gradeSubjectSheets(page.grade.band, page.subject.label);
   const heading = `דפי עבודה ${page.subject.phrase(page.grade.band)} ${page.grade.name}`;
   const scienceWithSpace = subject === "science" && SPACE_GRADES.some(slug => slug === grade);
-  return { ...page, sheets, heading, scienceWithSpace };
+  const triangle = sheets.find(sheet => sheet.slug === "triangle-altitudes");
+  return { ...page, sheets, heading, scienceWithSpace, triangle };
 }
 
 const arabicReading: Record<string, { question: string; sentence: string; solution: string }> = {
@@ -156,11 +157,13 @@ const civicsCases: Record<string, { question: string; hint: string; solution: st
 };
 
 export async function generateMetadata({ params }: Props) {
-  const { path, grade, subject, sheets, heading, scienceWithSpace } = await load(params);
+  const { path, grade, subject, sheets, heading, scienceWithSpace, triangle } = await load(params);
   return publicMetadata(
     path,
     `${heading} להדפסה – חינם, עם פתרונות | KitaAlef`,
-    subject.slug === "arabic" && arabicReading[grade.slug]
+    triangle
+      ? `${sheets.length} ${heading} בעברית להדפסה עם פתרונות. בוחרים דף ברמה אחת או מתרגלים בארבע רמות באותו דף. בתרגול ההעמקה מוצאים גובה מחוץ למשולש ומשווים שטחים.`
+      : subject.slug === "arabic" && arabicReading[grade.slug]
       ? `${sheets.length} ${heading} עם פתרונות. ${arabicReading[grade.slug].question} תרגול הבנת הנקרא בערבית ספרותית, כינויים ומילות יחס.`
       : subject.slug === "hebrew-calendar"
       ? `${sheets.length} ${heading} עם פתרונות. ${calendarCases[grade.slug].question} מתרגלים ספירת חודשים, שנים מעוברות וחישובי מולד.`
@@ -191,7 +194,7 @@ export async function generateMetadata({ params }: Props) {
 }
 
 export default async function Page({ params }: Props) {
-  const { grade, subject, path, sheets, heading, scienceWithSpace } = await load(params);
+  const { grade, subject, path, sheets, heading, scienceWithSpace, triangle } = await load(params);
   const reading = subject.slug === "arabic" && arabicReading[grade.slug];
   const calendar = subject.slug === "hebrew-calendar" && calendarCases[grade.slug];
   const civics = subject.slug === "civics" && civicsCases[grade.slug];
@@ -209,7 +212,13 @@ export default async function Page({ params }: Props) {
         </nav>
         <header className="hub-banner">
           <h1>{heading} להדפסה</h1>
-          {scienceWithSpace || space ? (
+          {triangle ? (
+            <p>
+              באוסף בעברית יש {sheets.length} דפי עבודה עם תצוגה מקדימה ופתרונות להדפסה.
+              ב־{sheets.filter(sheet => sheet.levels.length === 4).length} דפים מתרגלים בארבע רמות.
+              ב־{sheets.filter(sheet => sheet.levels.length === 1).length} דפים מתמקדים ברמה אחת.
+            </p>
+          ) : scienceWithSpace || space ? (
             <p>
               {sheets.length} דפים חינמיים עם תצוגה מקדימה ופתרונות להדפסה.
               ב־{sheets.filter(sheet => sheet.levels.length === 4).length} מהם יש ארבע רמות באותו דף.
@@ -222,6 +231,24 @@ export default async function Page({ params }: Props) {
             </p>
           )}
         </header>
+        {triangle && (
+          <section aria-labelledby="outside-altitude">
+            <h2 id="outside-altitude">איך מוצאים גובה כשהוא מחוץ למשולש?</h2>
+            <p>
+              המשיכו את קו הבסיס והורידו אליו אנך מהקודקוד שמולו.
+              אם אורך הבסיס 12 ס״מ והגובה 6 ס״מ, מה שטח המשולש?
+            </p>
+            <details>
+              <summary>בדיקת התשובה</summary>
+              <p>מחצית המכפלה של 12 ב־6 היא 36 סמ״ר. המשך הקו עוזר למצוא את הגובה ואינו מאריך את בסיס המשולש.</p>
+            </details>
+            <p>
+              <Link href={"/learn/" + triangle.topic}>הסבר על שטח משולש בעזרת מלבן</Link>
+              {" · "}
+              <Link href={"/worksheets/" + triangle.slug}>דף {triangle.levels[0]} על גובה במשולש קהה זווית</Link>
+            </p>
+          </section>
+        )}
         {scienceWithSpace && (
           <section aria-labelledby="orbit-activities">
             <h2 id="orbit-activities">איך מודדים שנה בכוכב לכת אחר?</h2>
@@ -381,7 +408,7 @@ export default async function Page({ params }: Props) {
         </div>
         {sheets.length > 60 && (
           <Link href={"/worksheets?" + new URLSearchParams({ band: grade.band, subject: subject.label })}>
-            לכל {sheets.length} הדפים ←
+            {triangle ? "לכל הדפים במקצוע ובכיתה בקטלוג המלא" : `לכל ${sheets.length} הדפים`} ←
           </Link>
         )}
         {siblings.length > 0 && (
