@@ -1,0 +1,4703 @@
+{
+  "checkedAt": "2027-01-01T02:24:50+00:00",
+  "report": "docs/KitaAlef-SCHOLARSHIPS-2027-01-01.md",
+  "evidence": "content/completion/scholarships-jan01.json",
+  "release": "6d7158b1764460a2400347e5fc023476d66f2936",
+  "deployment": "dep-dcrgjprncjis73bnefqg",
+  "stories": 10,
+  "editionsByLanguage": {
+    "he": 10,
+    "en": 10,
+    "ar": 10,
+    "ru": 10
+  },
+  "shortfall": 0,
+  "held": [
+    "/news/winnipeg-halftime-score",
+    "/en/news/winnipeg-halftime-score",
+    "/ar/news/winnipeg-halftime-score",
+    "/ru/news/winnipeg-halftime-score"
+  ],
+  "pendingInspectionFile": "content/completion/worksheet-civics-dec31-pending.json#activeInspectionPaths",
+  "otherInspectionFile": "content/completion/worksheet-civics-dec31-pending.json#additionalURLsWithoutInspectionEvidence",
+  "extraFollowUpPaths": 79,
+  "publication": {
+    "merge": "6d7158b1764460a2400347e5fc023476d66f2936",
+    "head": "e567166f88b02c66e2257496be7acf51457c1665",
+    "base": "c7b519477167c62b3f5d9a86f379a569173882e6",
+    "id": "dep-dcrgjprncjis73bnefqg",
+    "finished": "2027-01-01T02:19:11.84045Z",
+    "ci": "success",
+    "run": 53071447727,
+    "branch": "claude/affectionate-wozniak-jp5i6d"
+  },
+  "beforeMerge": {
+    "day": "2027-01-01",
+    "checked": "2027-01-01T02:04:04.889288+00:00",
+    "zone": "Asia/Jerusalem",
+    "rssAndSitemaps": {
+      "he": 9,
+      "en": 9,
+      "ar": 9,
+      "ru": 9
+    },
+    "missing": {
+      "he": [],
+      "en": [],
+      "ar": [],
+      "ru": []
+    },
+    "slugs": [
+      "colby-season-diary",
+      "exeter-atlas-headlines",
+      "exeter-honours-reading",
+      "georgia-degree-path",
+      "milwaukee-lake-evidence",
+      "milwaukee-music-ai",
+      "utah-attention-diary",
+      "utah-evidence-stages",
+      "washu-award-timeline"
+    ],
+    "matched": true
+  },
+  "preMergeRecheck": [
+    {
+      "slug": "utah-scholarship-questions",
+      "checkedAt": "2027-01-01T02:04:21.611Z",
+      "rss": true,
+      "version": "8132328a107e46785d7e1dea4df152a8f001f170eb819f6f16ec99d0acc16119"
+    }
+  ],
+  "beforePublication": {
+    "day": "2027-01-01",
+    "checked": "2027-01-01T02:19:32.900103+00:00",
+    "zone": "Asia/Jerusalem",
+    "rssAndSitemaps": {
+      "he": 9,
+      "en": 9,
+      "ar": 9,
+      "ru": 9
+    },
+    "missing": {
+      "he": [],
+      "en": [],
+      "ar": [],
+      "ru": []
+    },
+    "slugs": [
+      "colby-season-diary",
+      "exeter-atlas-headlines",
+      "exeter-honours-reading",
+      "georgia-degree-path",
+      "milwaukee-lake-evidence",
+      "milwaukee-music-ai",
+      "utah-attention-diary",
+      "utah-evidence-stages",
+      "washu-award-timeline"
+    ],
+    "matched": true
+  },
+  "preview": {
+    "http": 200,
+    "robots": "noindex, nofollow, noarchive",
+    "matchesPDF": true
+  },
+  "previous": "content/completion/grammar-jan01.json",
+  "opening": {
+    "start": {
+      "release": "7456c15b02488a6e265f7ff1995c401a5ffeb51a",
+      "counts": {
+        "guides": 2246,
+        "lessons": 2135,
+        "worksheets": 7129,
+        "workedExercises": 53539,
+        "detailedExplanations": 1058,
+        "calendarAndInstitutionPages": 300,
+        "games": 60,
+        "toolsAndGames": 330,
+        "calendarPages": 300,
+        "institutions": 56,
+        "healthyNewsSources": 112,
+        "publicPagesExcludingNews": 12159,
+        "reviewedIntents": 824,
+        "reviewedPhrases": 4739
+      },
+      "asOf": "2027-01-01T01:43:34.352Z"
+    },
+    "feed": {
+      "day": "2027-01-01",
+      "checked": "2027-01-01T01:41:51.081567+00:00",
+      "zone": "Asia/Jerusalem",
+      "rssAndSitemaps": {
+        "he": 9,
+        "en": 9,
+        "ar": 9,
+        "ru": 9
+      },
+      "missing": {
+        "he": [],
+        "en": [],
+        "ar": [],
+        "ru": []
+      },
+      "slugs": [
+        "colby-season-diary",
+        "exeter-atlas-headlines",
+        "exeter-honours-reading",
+        "georgia-degree-path",
+        "milwaukee-lake-evidence",
+        "milwaukee-music-ai",
+        "utah-attention-diary",
+        "utah-evidence-stages",
+        "washu-award-timeline"
+      ],
+      "matched": true
+    },
+    "children": [
+      "/sitemaps/site.xml",
+      "/sitemaps/learning.xml",
+      "/sitemaps/worksheets.xml",
+      "/sitemaps/kindergarten.xml",
+      "/sitemaps/teachers.xml",
+      "/sitemaps/parents.xml",
+      "/sitemaps/students.xml",
+      "/sitemaps/exams.xml",
+      "/sitemaps/games.xml",
+      "/sitemaps/tools.xml",
+      "/sitemaps/calendar.xml",
+      "/sitemaps/magazine.xml",
+      "/sitemaps/news.xml",
+      "/sitemaps/recent-news.xml",
+      "/sitemaps/languages.xml"
+    ],
+    "maps": {
+      "news": 528,
+      "recent-news": 76,
+      "site": 28,
+      "languages": 18
+    },
+    "catalogs": {
+      "he": {
+        "visible": 132,
+        "unique": 132,
+        "lastmod": "2027-01-01T00:30:18.744Z",
+        "linked": 9,
+        "target": true,
+        "search": true,
+        "noindex": true,
+        "batch": 9
+      },
+      "en": {
+        "visible": 132,
+        "unique": 132,
+        "lastmod": "2027-01-01T00:30:18.744Z",
+        "linked": 9,
+        "target": true,
+        "search": true,
+        "noindex": true,
+        "batch": 9
+      },
+      "ar": {
+        "visible": 132,
+        "unique": 132,
+        "lastmod": "2027-01-01T00:30:18.744Z",
+        "linked": 9,
+        "target": true,
+        "search": true,
+        "noindex": true,
+        "batch": 9
+      },
+      "ru": {
+        "visible": 132,
+        "unique": 132,
+        "lastmod": "2027-01-01T00:30:18.744Z",
+        "linked": 9,
+        "target": true,
+        "search": true,
+        "noindex": true,
+        "batch": 9
+      }
+    },
+    "articles": [
+      {
+        "path": "/news/colby-season-diary",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:55.089Z",
+        "issues": []
+      },
+      {
+        "path": "/en/news/colby-season-diary",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:55.089Z",
+        "issues": []
+      },
+      {
+        "path": "/ar/news/colby-season-diary",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:55.089Z",
+        "issues": []
+      },
+      {
+        "path": "/ru/news/colby-season-diary",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:55.089Z",
+        "issues": []
+      },
+      {
+        "path": "/news/exeter-atlas-headlines",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:11.851Z",
+        "issues": []
+      },
+      {
+        "path": "/en/news/exeter-atlas-headlines",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:11.851Z",
+        "issues": []
+      },
+      {
+        "path": "/ar/news/exeter-atlas-headlines",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:11.851Z",
+        "issues": []
+      },
+      {
+        "path": "/ru/news/exeter-atlas-headlines",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:11.851Z",
+        "issues": []
+      },
+      {
+        "path": "/news/exeter-honours-reading",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:58.116Z",
+        "issues": []
+      },
+      {
+        "path": "/en/news/exeter-honours-reading",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:58.116Z",
+        "issues": []
+      },
+      {
+        "path": "/ar/news/exeter-honours-reading",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:58.116Z",
+        "issues": []
+      },
+      {
+        "path": "/ru/news/exeter-honours-reading",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:58.116Z",
+        "issues": []
+      },
+      {
+        "path": "/news/georgia-degree-path",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:00.367Z",
+        "issues": []
+      },
+      {
+        "path": "/en/news/georgia-degree-path",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:00.367Z",
+        "issues": []
+      },
+      {
+        "path": "/ar/news/georgia-degree-path",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:00.367Z",
+        "issues": []
+      },
+      {
+        "path": "/ru/news/georgia-degree-path",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:00.367Z",
+        "issues": []
+      },
+      {
+        "path": "/news/milwaukee-lake-evidence",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:05.337Z",
+        "issues": []
+      },
+      {
+        "path": "/en/news/milwaukee-lake-evidence",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:05.337Z",
+        "issues": []
+      },
+      {
+        "path": "/ar/news/milwaukee-lake-evidence",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:05.337Z",
+        "issues": []
+      },
+      {
+        "path": "/ru/news/milwaukee-lake-evidence",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:05.337Z",
+        "issues": []
+      },
+      {
+        "path": "/news/milwaukee-music-ai",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:52.560Z",
+        "issues": []
+      },
+      {
+        "path": "/en/news/milwaukee-music-ai",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:52.560Z",
+        "issues": []
+      },
+      {
+        "path": "/ar/news/milwaukee-music-ai",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:52.560Z",
+        "issues": []
+      },
+      {
+        "path": "/ru/news/milwaukee-music-ai",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:52.560Z",
+        "issues": []
+      },
+      {
+        "path": "/news/utah-attention-diary",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:01.546Z",
+        "issues": []
+      },
+      {
+        "path": "/en/news/utah-attention-diary",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:01.546Z",
+        "issues": []
+      },
+      {
+        "path": "/ar/news/utah-attention-diary",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:01.546Z",
+        "issues": []
+      },
+      {
+        "path": "/ru/news/utah-attention-diary",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:01.546Z",
+        "issues": []
+      },
+      {
+        "path": "/news/utah-evidence-stages",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:13.117Z",
+        "issues": []
+      },
+      {
+        "path": "/en/news/utah-evidence-stages",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:13.117Z",
+        "issues": []
+      },
+      {
+        "path": "/ar/news/utah-evidence-stages",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:13.117Z",
+        "issues": []
+      },
+      {
+        "path": "/ru/news/utah-evidence-stages",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:13.117Z",
+        "issues": []
+      },
+      {
+        "path": "/news/washu-award-timeline",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:05.908Z",
+        "issues": []
+      },
+      {
+        "path": "/en/news/washu-award-timeline",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:05.908Z",
+        "issues": []
+      },
+      {
+        "path": "/ar/news/washu-award-timeline",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:05.908Z",
+        "issues": []
+      },
+      {
+        "path": "/ru/news/washu-award-timeline",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:05.908Z",
+        "issues": []
+      }
+    ],
+    "images": [
+      {
+        "path": "/media/editorial/colby-season-diary/square.webp?v=c3",
+        "bytes": 21644,
+        "sha256": "54fe77ebebfb2bb213fbc55682676d60b6b1a964f281ccba0c0de64040e85b05",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/colby-season-diary/standard.webp?v=c3",
+        "bytes": 18892,
+        "sha256": "97f0e8b845316124706340989c8245ebda14d99f559e60684ca56b79066ac319",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/colby-season-diary/wide.webp?v=c3",
+        "bytes": 14892,
+        "sha256": "ea7176b0445ba4d378fd5ccb2ca3d0bf50f48453edef87bb5f656f031cec612f",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/exeter-atlas-headlines/square.webp?v=c3",
+        "bytes": 23032,
+        "sha256": "fc8317a30c3fe39c2305c66f0b952eb73f8efbeaf11da79e0ac290f653b0a196",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/exeter-atlas-headlines/standard.webp?v=c3",
+        "bytes": 19904,
+        "sha256": "2ae80ecbd5133eb5b2766c6d2537e4bde22564b4b2d58a1e3e01f10472e3fa0f",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/exeter-atlas-headlines/wide.webp?v=c3",
+        "bytes": 15696,
+        "sha256": "7f66790e7985a1c98b1b39608b06bbfa44395facecc6aab3f8a440d0fac5da11",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/exeter-honours-reading/square.webp?v=c3",
+        "bytes": 25370,
+        "sha256": "d8bab3e979f5389c634f8c4a66b63d4d189fb11e263fe788fc94a149ee8c39e5",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/exeter-honours-reading/standard.webp?v=c3",
+        "bytes": 21564,
+        "sha256": "6957a6a3252bb9fb34ffdbdd9e1bfcc4ce875d5bb9e633c7028953d48933c3cb",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/exeter-honours-reading/wide.webp?v=c3",
+        "bytes": 16640,
+        "sha256": "7cf676be083c66f59ec72ac78fa7176e85310e3b134626ce17cc1b6f2f75c176",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/georgia-degree-path/square.webp?v=c3",
+        "bytes": 21384,
+        "sha256": "6a30a0101419f1ad82026d20da21bcfb27a29db2b05dabe514c522ed8fd4e366",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/georgia-degree-path/standard.webp?v=c3",
+        "bytes": 19198,
+        "sha256": "3e8a3f70092aeb98fa2d216e08b652bb3d07cbcbb7d250a7265b0edd4f3fb5a7",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/georgia-degree-path/wide.webp?v=c3",
+        "bytes": 15216,
+        "sha256": "aa18bbdd7e1e22edcd22574293aa45af9aada3ee4b27dc6de6a42f943ef5ab3b",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/milwaukee-lake-evidence/square.webp?v=c3",
+        "bytes": 22902,
+        "sha256": "d178b890bfda96ecbd61e284166040102354a0fc4113f16ba899fde7eb777c8c",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/milwaukee-lake-evidence/standard.webp?v=c3",
+        "bytes": 21062,
+        "sha256": "5a1d037d40303e6a4de562e1b6ad983623a4cbac64d71c859e2c73730448eb9a",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/milwaukee-lake-evidence/wide.webp?v=c3",
+        "bytes": 18116,
+        "sha256": "def4a574d698dfd84fe55d2838e39bfee53754629773a51fd1b0b82e888eb9e2",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/milwaukee-music-ai/square.webp?v=c3",
+        "bytes": 21198,
+        "sha256": "96efa29f3566bcb103fbe628e46694110624eb8d1aa2f4ae918ba24b777ecf2f",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/milwaukee-music-ai/standard.webp?v=c3",
+        "bytes": 18742,
+        "sha256": "be79367316bea38acd0bc463094a309d4aae63f1f5de4e7dba03413a35ec9140",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/milwaukee-music-ai/wide.webp?v=c3",
+        "bytes": 14792,
+        "sha256": "a3b65ce71289541c98ae31886daf176bf30487b592bb28e0314e83ebdd5a0ac1",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-attention-diary/square.webp?v=c3",
+        "bytes": 19706,
+        "sha256": "7b1816bc3b32ec53d6437b6a81833a2f534c22341c7158f5fdd073b76c078301",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-attention-diary/standard.webp?v=c3",
+        "bytes": 17372,
+        "sha256": "d4a3f757074bd4f3f1feb239d9bbce4eb73ad3b68211cb4f7d9325f7ed10a1c9",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-attention-diary/wide.webp?v=c3",
+        "bytes": 13758,
+        "sha256": "c1faabb567b7c5ade7d2997c486a9642869b4c5159782899437407a765d65652",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-evidence-stages/square.webp?v=c3",
+        "bytes": 18920,
+        "sha256": "1747e45d17a1e53bc256a815735b39cf9e9597ae7a2d587f2440899ece7f790c",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-evidence-stages/standard.webp?v=c3",
+        "bytes": 17490,
+        "sha256": "1440d624ad6556030c1de0fa3d1cc7fa883e7c73848c31801a7d106fa577e89b",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-evidence-stages/wide.webp?v=c3",
+        "bytes": 13920,
+        "sha256": "1af9af80704ee5782b23dd6b3735290eeff842f58a01473900d13019e768ad0f",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/washu-award-timeline/square.webp?v=c3",
+        "bytes": 29568,
+        "sha256": "2e954c1bbd33df62b2f7a1a94ebf3be57ef3a33a4b11fab59dbdf5fe040a15ca",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/washu-award-timeline/standard.webp?v=c3",
+        "bytes": 25156,
+        "sha256": "0a84ca354bbf005558904faf08547ae75b073cef9b72408bbf9d407ef54ecd3e",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/washu-award-timeline/wide.webp?v=c3",
+        "bytes": 19282,
+        "sha256": "c454f2d94bb66cda98503736a8f2e66af5b552b3c69d02c227193b9a5b89f145",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/colby-season-diary/card.webp?v=c3",
+        "bytes": 7888,
+        "sha256": "dbd952c52a596c77cf6667e51eedbd8608790c977de96cbb282d698587a4f8f5",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/exeter-atlas-headlines/card.webp?v=c3",
+        "bytes": 8198,
+        "sha256": "305cf108e6b39d03b174b335da1ddf83ba900245dc0d31bc51ee764972b6b367",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/exeter-honours-reading/card.webp?v=c3",
+        "bytes": 8528,
+        "sha256": "ed54c99c8a8f52d95831e746d939234f03576dbf58909af4284de5f069076d12",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/georgia-degree-path/card.webp?v=c3",
+        "bytes": 8028,
+        "sha256": "1b5278e862dae3fbe8636887aaa68d4c47967c47ee9120233483496b3f98a0b5",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/milwaukee-lake-evidence/card.webp?v=c3",
+        "bytes": 9432,
+        "sha256": "124cc76db682ba4222121473ccfa1ba737275d279cd2550a37af4b419c00df51",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/milwaukee-music-ai/card.webp?v=c3",
+        "bytes": 7986,
+        "sha256": "77029496bfca109c970a25cd5fe03363e619ec15f52abbfee0c83322e0e0a543",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-attention-diary/card.webp?v=c3",
+        "bytes": 7382,
+        "sha256": "0e1e2b669963a94f2d12bb6065cdda8a1302a0627479d4b5c5975d69aa2bb2d2",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-evidence-stages/card.webp?v=c3",
+        "bytes": 7324,
+        "sha256": "959690b41c4ec72c19ff3148095a666ecbc1e43e72fe167b4d90e05b395ec1ba",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/washu-award-timeline/card.webp?v=c3",
+        "bytes": 9748,
+        "sha256": "62b6af9e9d90d30c77c15b139eded797b5eb55a5b1a94001b6c8ea36c477db64",
+        "sameAsLocal": true
+      }
+    ],
+    "todayRSS": {
+      "he": [
+        "utah-evidence-stages",
+        "exeter-atlas-headlines",
+        "washu-award-timeline",
+        "milwaukee-lake-evidence",
+        "utah-attention-diary",
+        "georgia-degree-path",
+        "exeter-honours-reading",
+        "colby-season-diary",
+        "milwaukee-music-ai"
+      ],
+      "en": [
+        "utah-evidence-stages",
+        "exeter-atlas-headlines",
+        "washu-award-timeline",
+        "milwaukee-lake-evidence",
+        "utah-attention-diary",
+        "georgia-degree-path",
+        "exeter-honours-reading",
+        "colby-season-diary",
+        "milwaukee-music-ai"
+      ],
+      "ar": [
+        "utah-evidence-stages",
+        "exeter-atlas-headlines",
+        "washu-award-timeline",
+        "milwaukee-lake-evidence",
+        "utah-attention-diary",
+        "georgia-degree-path",
+        "exeter-honours-reading",
+        "colby-season-diary",
+        "milwaukee-music-ai"
+      ],
+      "ru": [
+        "utah-evidence-stages",
+        "exeter-atlas-headlines",
+        "washu-award-timeline",
+        "milwaukee-lake-evidence",
+        "utah-attention-diary",
+        "georgia-degree-path",
+        "exeter-honours-reading",
+        "colby-season-diary",
+        "milwaukee-music-ai"
+      ]
+    },
+    "holdPathsAbsent": [
+      "/ar/news/baqa-arabic-letter-landscape",
+      "/ar/news/baqa-language-interviews",
+      "/ar/news/beit-berl-adult-learning",
+      "/ar/news/beit-berl-primary-teacher-observation",
+      "/ar/news/beit-berl-tech-teaching-practicum",
+      "/ar/news/berkeley-twisted-light-ion-pair",
+      "/ar/news/boise-treasure-valley-water-models",
+      "/ar/news/cordoba-ai-historical-spelling",
+      "/ar/news/qasemi-arabic-mural",
+      "/ar/news/qasemi-family-conversation",
+      "/ar/news/qasemi-parent-dialogue",
+      "/ar/news/qasemi-pharmacy-theory",
+      "/ar/news/shenkar-curators-exhibition-choices",
+      "/ar/news/shenkar-respectful-critique",
+      "/ar/news/stockholm-student-research-choices",
+      "/ar/news/wifi-materials-classroom-test",
+      "/ar/news/winnipeg-return-lecture-calendar",
+      "/en/news/baqa-arabic-letter-landscape",
+      "/en/news/baqa-language-interviews",
+      "/en/news/beit-berl-adult-learning",
+      "/en/news/beit-berl-primary-teacher-observation",
+      "/en/news/beit-berl-tech-teaching-practicum",
+      "/en/news/berkeley-twisted-light-ion-pair",
+      "/en/news/boise-treasure-valley-water-models",
+      "/en/news/cordoba-ai-historical-spelling",
+      "/en/news/qasemi-arabic-mural",
+      "/en/news/qasemi-family-conversation",
+      "/en/news/qasemi-parent-dialogue",
+      "/en/news/qasemi-pharmacy-theory",
+      "/en/news/shenkar-curators-exhibition-choices",
+      "/en/news/shenkar-respectful-critique",
+      "/en/news/stockholm-student-research-choices",
+      "/en/news/wifi-materials-classroom-test",
+      "/en/news/winnipeg-return-lecture-calendar",
+      "/news/baqa-arabic-letter-landscape",
+      "/news/baqa-language-interviews",
+      "/news/beit-berl-adult-learning",
+      "/news/beit-berl-primary-teacher-observation",
+      "/news/beit-berl-tech-teaching-practicum",
+      "/news/berkeley-twisted-light-ion-pair",
+      "/news/boise-treasure-valley-water-models",
+      "/news/cordoba-ai-historical-spelling",
+      "/news/qasemi-arabic-mural",
+      "/news/qasemi-family-conversation",
+      "/news/qasemi-parent-dialogue",
+      "/news/qasemi-pharmacy-theory",
+      "/news/shenkar-curators-exhibition-choices",
+      "/news/shenkar-respectful-critique",
+      "/news/stockholm-student-research-choices",
+      "/news/wifi-materials-classroom-test",
+      "/news/winnipeg-return-lecture-calendar",
+      "/ru/news/baqa-arabic-letter-landscape",
+      "/ru/news/baqa-language-interviews",
+      "/ru/news/beit-berl-adult-learning",
+      "/ru/news/beit-berl-primary-teacher-observation",
+      "/ru/news/beit-berl-tech-teaching-practicum",
+      "/ru/news/berkeley-twisted-light-ion-pair",
+      "/ru/news/boise-treasure-valley-water-models",
+      "/ru/news/cordoba-ai-historical-spelling",
+      "/ru/news/qasemi-arabic-mural",
+      "/ru/news/qasemi-family-conversation",
+      "/ru/news/qasemi-parent-dialogue",
+      "/ru/news/qasemi-pharmacy-theory",
+      "/ru/news/shenkar-curators-exhibition-choices",
+      "/ru/news/shenkar-respectful-critique",
+      "/ru/news/stockholm-student-research-choices",
+      "/ru/news/wifi-materials-classroom-test",
+      "/ru/news/winnipeg-return-lecture-calendar"
+    ],
+    "unpublished": [
+      "winnipeg-halftime-score"
+    ],
+    "end": {
+      "release": "7456c15b02488a6e265f7ff1995c401a5ffeb51a",
+      "counts": {
+        "guides": 2246,
+        "lessons": 2135,
+        "worksheets": 7129,
+        "workedExercises": 53539,
+        "detailedExplanations": 1058,
+        "calendarAndInstitutionPages": 300,
+        "games": 60,
+        "toolsAndGames": 330,
+        "calendarPages": 300,
+        "institutions": 56,
+        "healthyNewsSources": 112,
+        "publicPagesExcludingNews": 12159,
+        "reviewedIntents": 824,
+        "reviewedPhrases": 4739
+      },
+      "asOf": "2027-01-01T01:43:50.109Z"
+    },
+    "time": "2027-01-01T01:43:50.905581+00:00"
+  },
+  "openingCatalogs": {
+    "at": "2027-01-01T01:43:52.917274+00:00",
+    "release": "7456c15b02488a6e265f7ff1995c401a5ffeb51a",
+    "canonicalSetsEqual": true,
+    "originals": 132,
+    "primaryURLs": 132,
+    "sources": {
+      "www.boisestate.edu": 17,
+      "news.berkeley.edu": 9,
+      "attheu.utah.edu": 8,
+      "news.clemson.edu": 8,
+      "showme.missouri.edu": 8,
+      "www.hawaii.edu": 7,
+      "uwm.edu": 7,
+      "news.uga.edu": 6,
+      "www.yorku.ca": 6,
+      "blogs.loc.gov": 5,
+      "today.marquette.edu": 5,
+      "news.exeter.ac.uk": 5,
+      "news.colby.edu": 4,
+      "news.uwf.edu": 4,
+      "news.ecu.edu": 3,
+      "source.washu.edu": 3,
+      "leedsunilibrary.wordpress.com": 3,
+      "www.societyforscience.org": 3,
+      "update.lib.berkeley.edu": 3,
+      "hechingerreport.org": 3,
+      "today.usc.edu": 2,
+      "w3.braude.ac.il": 2,
+      "www.unc.edu": 2,
+      "www.uncg.edu": 1,
+      "news.fullerton.edu": 1,
+      "www.mta.ac.il": 1,
+      "blogs.library.duke.edu": 1,
+      "science.nasa.gov": 1,
+      "blog.khanacademy.org": 1,
+      "americanfolkloresociety.org": 1,
+      "www.teva.org.il": 1,
+      "www.snexplores.org": 1
+    },
+    "languages": {
+      "he": {
+        "distinctTitles": 132,
+        "distinctSummaries": 132
+      },
+      "en": {
+        "distinctTitles": 132,
+        "distinctSummaries": 132
+      },
+      "ar": {
+        "distinctTitles": 132,
+        "distinctSummaries": 132
+      },
+      "ru": {
+        "distinctTitles": 132,
+        "distinctSummaries": 132
+      }
+    },
+    "issues": []
+  },
+  "openingDiscovery": [
+    "Public inventory {",
+    "  '/learn': 2135,",
+    "  '/worksheets': 7129,",
+    "  '/magazine': 2260,",
+    "  '/coloring': 400,",
+    "  '/games': 60",
+    "} Homepage [",
+    "  '2,135שיעורים מוסברים',",
+    "  '7,129דפי עבודה עם תשובות',",
+    "  '2,260מדריכים במגזין',",
+    "  '400דפי צביעה',",
+    "  '60משחקי למידה'",
+    "]",
+    "Checked 15 sitemaps and 52 requested pages. Indexing unverified."
+  ],
+  "live": {
+    "start": {
+      "release": "6d7158b1764460a2400347e5fc023476d66f2936",
+      "counts": {
+        "guides": 2246,
+        "lessons": 2135,
+        "worksheets": 7129,
+        "workedExercises": 53539,
+        "detailedExplanations": 1058,
+        "calendarAndInstitutionPages": 300,
+        "games": 60,
+        "toolsAndGames": 330,
+        "calendarPages": 300,
+        "institutions": 56,
+        "healthyNewsSources": 111,
+        "publicPagesExcludingNews": 12159,
+        "reviewedIntents": 824,
+        "reviewedPhrases": 4739
+      },
+      "asOf": "2027-01-01T02:22:21.910Z"
+    },
+    "feed": {
+      "day": "2027-01-01",
+      "checked": "2027-01-01T02:22:21.145084+00:00",
+      "zone": "Asia/Jerusalem",
+      "rssAndSitemaps": {
+        "he": 10,
+        "en": 10,
+        "ar": 10,
+        "ru": 10
+      },
+      "missing": {
+        "he": [],
+        "en": [],
+        "ar": [],
+        "ru": []
+      },
+      "slugs": [
+        "colby-season-diary",
+        "exeter-atlas-headlines",
+        "exeter-honours-reading",
+        "georgia-degree-path",
+        "milwaukee-lake-evidence",
+        "milwaukee-music-ai",
+        "utah-attention-diary",
+        "utah-evidence-stages",
+        "utah-scholarship-questions",
+        "washu-award-timeline"
+      ],
+      "matched": true
+    },
+    "children": [
+      "/sitemaps/site.xml",
+      "/sitemaps/learning.xml",
+      "/sitemaps/worksheets.xml",
+      "/sitemaps/kindergarten.xml",
+      "/sitemaps/teachers.xml",
+      "/sitemaps/parents.xml",
+      "/sitemaps/students.xml",
+      "/sitemaps/exams.xml",
+      "/sitemaps/games.xml",
+      "/sitemaps/tools.xml",
+      "/sitemaps/calendar.xml",
+      "/sitemaps/magazine.xml",
+      "/sitemaps/news.xml",
+      "/sitemaps/recent-news.xml",
+      "/sitemaps/languages.xml"
+    ],
+    "maps": {
+      "news": 532,
+      "recent-news": 80,
+      "site": 28,
+      "languages": 18
+    },
+    "catalogs": {
+      "he": {
+        "visible": 133,
+        "unique": 133,
+        "lastmod": "2027-01-01T02:21:30.152Z",
+        "linked": 10,
+        "target": true,
+        "search": true,
+        "noindex": true,
+        "batch": 10
+      },
+      "en": {
+        "visible": 133,
+        "unique": 133,
+        "lastmod": "2027-01-01T02:21:30.152Z",
+        "linked": 10,
+        "target": true,
+        "search": true,
+        "noindex": true,
+        "batch": 10
+      },
+      "ar": {
+        "visible": 133,
+        "unique": 133,
+        "lastmod": "2027-01-01T02:21:30.152Z",
+        "linked": 10,
+        "target": true,
+        "search": true,
+        "noindex": true,
+        "batch": 10
+      },
+      "ru": {
+        "visible": 133,
+        "unique": 133,
+        "lastmod": "2027-01-01T02:21:30.152Z",
+        "linked": 10,
+        "target": true,
+        "search": true,
+        "noindex": true,
+        "batch": 10
+      }
+    },
+    "articles": [
+      {
+        "path": "/news/colby-season-diary",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:55.089Z",
+        "issues": []
+      },
+      {
+        "path": "/en/news/colby-season-diary",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:55.089Z",
+        "issues": []
+      },
+      {
+        "path": "/ar/news/colby-season-diary",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:55.089Z",
+        "issues": []
+      },
+      {
+        "path": "/ru/news/colby-season-diary",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:55.089Z",
+        "issues": []
+      },
+      {
+        "path": "/news/exeter-atlas-headlines",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:11.851Z",
+        "issues": []
+      },
+      {
+        "path": "/en/news/exeter-atlas-headlines",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:11.851Z",
+        "issues": []
+      },
+      {
+        "path": "/ar/news/exeter-atlas-headlines",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:11.851Z",
+        "issues": []
+      },
+      {
+        "path": "/ru/news/exeter-atlas-headlines",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:11.851Z",
+        "issues": []
+      },
+      {
+        "path": "/news/exeter-honours-reading",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:58.116Z",
+        "issues": []
+      },
+      {
+        "path": "/en/news/exeter-honours-reading",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:58.116Z",
+        "issues": []
+      },
+      {
+        "path": "/ar/news/exeter-honours-reading",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:58.116Z",
+        "issues": []
+      },
+      {
+        "path": "/ru/news/exeter-honours-reading",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:58.116Z",
+        "issues": []
+      },
+      {
+        "path": "/news/georgia-degree-path",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:00.367Z",
+        "issues": []
+      },
+      {
+        "path": "/en/news/georgia-degree-path",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:00.367Z",
+        "issues": []
+      },
+      {
+        "path": "/ar/news/georgia-degree-path",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:00.367Z",
+        "issues": []
+      },
+      {
+        "path": "/ru/news/georgia-degree-path",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:00.367Z",
+        "issues": []
+      },
+      {
+        "path": "/news/milwaukee-lake-evidence",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:05.337Z",
+        "issues": []
+      },
+      {
+        "path": "/en/news/milwaukee-lake-evidence",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:05.337Z",
+        "issues": []
+      },
+      {
+        "path": "/ar/news/milwaukee-lake-evidence",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:05.337Z",
+        "issues": []
+      },
+      {
+        "path": "/ru/news/milwaukee-lake-evidence",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:05.337Z",
+        "issues": []
+      },
+      {
+        "path": "/news/milwaukee-music-ai",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:52.560Z",
+        "issues": []
+      },
+      {
+        "path": "/en/news/milwaukee-music-ai",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:52.560Z",
+        "issues": []
+      },
+      {
+        "path": "/ar/news/milwaukee-music-ai",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:52.560Z",
+        "issues": []
+      },
+      {
+        "path": "/ru/news/milwaukee-music-ai",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:30:52.560Z",
+        "issues": []
+      },
+      {
+        "path": "/news/utah-attention-diary",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:01.546Z",
+        "issues": []
+      },
+      {
+        "path": "/en/news/utah-attention-diary",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:01.546Z",
+        "issues": []
+      },
+      {
+        "path": "/ar/news/utah-attention-diary",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:01.546Z",
+        "issues": []
+      },
+      {
+        "path": "/ru/news/utah-attention-diary",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:01.546Z",
+        "issues": []
+      },
+      {
+        "path": "/news/utah-evidence-stages",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:13.117Z",
+        "issues": []
+      },
+      {
+        "path": "/en/news/utah-evidence-stages",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:13.117Z",
+        "issues": []
+      },
+      {
+        "path": "/ar/news/utah-evidence-stages",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:13.117Z",
+        "issues": []
+      },
+      {
+        "path": "/ru/news/utah-evidence-stages",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:13.117Z",
+        "issues": []
+      },
+      {
+        "path": "/news/utah-scholarship-questions",
+        "published": "2027-01-01T02:21:30.152Z",
+        "modified": "2027-01-01T02:22:02.474Z",
+        "issues": []
+      },
+      {
+        "path": "/en/news/utah-scholarship-questions",
+        "published": "2027-01-01T02:21:30.152Z",
+        "modified": "2027-01-01T02:22:02.474Z",
+        "issues": []
+      },
+      {
+        "path": "/ar/news/utah-scholarship-questions",
+        "published": "2027-01-01T02:21:30.152Z",
+        "modified": "2027-01-01T02:22:02.474Z",
+        "issues": []
+      },
+      {
+        "path": "/ru/news/utah-scholarship-questions",
+        "published": "2027-01-01T02:21:30.152Z",
+        "modified": "2027-01-01T02:22:02.474Z",
+        "issues": []
+      },
+      {
+        "path": "/news/washu-award-timeline",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:05.908Z",
+        "issues": []
+      },
+      {
+        "path": "/en/news/washu-award-timeline",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:05.908Z",
+        "issues": []
+      },
+      {
+        "path": "/ar/news/washu-award-timeline",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:05.908Z",
+        "issues": []
+      },
+      {
+        "path": "/ru/news/washu-award-timeline",
+        "published": "2027-01-01T00:30:18.744Z",
+        "modified": "2027-01-01T00:31:05.908Z",
+        "issues": []
+      }
+    ],
+    "images": [
+      {
+        "path": "/media/editorial/colby-season-diary/square.webp?v=c3",
+        "bytes": 21644,
+        "sha256": "54fe77ebebfb2bb213fbc55682676d60b6b1a964f281ccba0c0de64040e85b05",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/colby-season-diary/standard.webp?v=c3",
+        "bytes": 18892,
+        "sha256": "97f0e8b845316124706340989c8245ebda14d99f559e60684ca56b79066ac319",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/colby-season-diary/wide.webp?v=c3",
+        "bytes": 14892,
+        "sha256": "ea7176b0445ba4d378fd5ccb2ca3d0bf50f48453edef87bb5f656f031cec612f",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/exeter-atlas-headlines/square.webp?v=c3",
+        "bytes": 23032,
+        "sha256": "fc8317a30c3fe39c2305c66f0b952eb73f8efbeaf11da79e0ac290f653b0a196",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/exeter-atlas-headlines/standard.webp?v=c3",
+        "bytes": 19904,
+        "sha256": "2ae80ecbd5133eb5b2766c6d2537e4bde22564b4b2d58a1e3e01f10472e3fa0f",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/exeter-atlas-headlines/wide.webp?v=c3",
+        "bytes": 15696,
+        "sha256": "7f66790e7985a1c98b1b39608b06bbfa44395facecc6aab3f8a440d0fac5da11",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/exeter-honours-reading/square.webp?v=c3",
+        "bytes": 25370,
+        "sha256": "d8bab3e979f5389c634f8c4a66b63d4d189fb11e263fe788fc94a149ee8c39e5",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/exeter-honours-reading/standard.webp?v=c3",
+        "bytes": 21564,
+        "sha256": "6957a6a3252bb9fb34ffdbdd9e1bfcc4ce875d5bb9e633c7028953d48933c3cb",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/exeter-honours-reading/wide.webp?v=c3",
+        "bytes": 16640,
+        "sha256": "7cf676be083c66f59ec72ac78fa7176e85310e3b134626ce17cc1b6f2f75c176",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/georgia-degree-path/square.webp?v=c3",
+        "bytes": 21384,
+        "sha256": "6a30a0101419f1ad82026d20da21bcfb27a29db2b05dabe514c522ed8fd4e366",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/georgia-degree-path/standard.webp?v=c3",
+        "bytes": 19198,
+        "sha256": "3e8a3f70092aeb98fa2d216e08b652bb3d07cbcbb7d250a7265b0edd4f3fb5a7",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/georgia-degree-path/wide.webp?v=c3",
+        "bytes": 15216,
+        "sha256": "aa18bbdd7e1e22edcd22574293aa45af9aada3ee4b27dc6de6a42f943ef5ab3b",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/milwaukee-lake-evidence/square.webp?v=c3",
+        "bytes": 22902,
+        "sha256": "d178b890bfda96ecbd61e284166040102354a0fc4113f16ba899fde7eb777c8c",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/milwaukee-lake-evidence/standard.webp?v=c3",
+        "bytes": 21062,
+        "sha256": "5a1d037d40303e6a4de562e1b6ad983623a4cbac64d71c859e2c73730448eb9a",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/milwaukee-lake-evidence/wide.webp?v=c3",
+        "bytes": 18116,
+        "sha256": "def4a574d698dfd84fe55d2838e39bfee53754629773a51fd1b0b82e888eb9e2",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/milwaukee-music-ai/square.webp?v=c3",
+        "bytes": 21198,
+        "sha256": "96efa29f3566bcb103fbe628e46694110624eb8d1aa2f4ae918ba24b777ecf2f",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/milwaukee-music-ai/standard.webp?v=c3",
+        "bytes": 18742,
+        "sha256": "be79367316bea38acd0bc463094a309d4aae63f1f5de4e7dba03413a35ec9140",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/milwaukee-music-ai/wide.webp?v=c3",
+        "bytes": 14792,
+        "sha256": "a3b65ce71289541c98ae31886daf176bf30487b592bb28e0314e83ebdd5a0ac1",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-attention-diary/square.webp?v=c3",
+        "bytes": 19706,
+        "sha256": "7b1816bc3b32ec53d6437b6a81833a2f534c22341c7158f5fdd073b76c078301",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-attention-diary/standard.webp?v=c3",
+        "bytes": 17372,
+        "sha256": "d4a3f757074bd4f3f1feb239d9bbce4eb73ad3b68211cb4f7d9325f7ed10a1c9",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-attention-diary/wide.webp?v=c3",
+        "bytes": 13758,
+        "sha256": "c1faabb567b7c5ade7d2997c486a9642869b4c5159782899437407a765d65652",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-evidence-stages/square.webp?v=c3",
+        "bytes": 18920,
+        "sha256": "1747e45d17a1e53bc256a815735b39cf9e9597ae7a2d587f2440899ece7f790c",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-evidence-stages/standard.webp?v=c3",
+        "bytes": 17490,
+        "sha256": "1440d624ad6556030c1de0fa3d1cc7fa883e7c73848c31801a7d106fa577e89b",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-evidence-stages/wide.webp?v=c3",
+        "bytes": 13920,
+        "sha256": "1af9af80704ee5782b23dd6b3735290eeff842f58a01473900d13019e768ad0f",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-scholarship-questions/square.webp?v=c3",
+        "bytes": 27242,
+        "sha256": "17ee3b1b3fcc07a9d49114f74216312283c3cfd8e6e09cc72d0d0d430490d93c",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-scholarship-questions/standard.webp?v=c3",
+        "bytes": 23456,
+        "sha256": "50c4bdd2e35d2ef32a0209fc474bfb5ad193014ac7dce281fd5200f94f560af4",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-scholarship-questions/wide.webp?v=c3",
+        "bytes": 18082,
+        "sha256": "f3b7f6886c0eed1ec12379b846c8532567d39d963bafc28f2904b8292ea36fc7",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/washu-award-timeline/square.webp?v=c3",
+        "bytes": 29568,
+        "sha256": "2e954c1bbd33df62b2f7a1a94ebf3be57ef3a33a4b11fab59dbdf5fe040a15ca",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/washu-award-timeline/standard.webp?v=c3",
+        "bytes": 25156,
+        "sha256": "0a84ca354bbf005558904faf08547ae75b073cef9b72408bbf9d407ef54ecd3e",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/washu-award-timeline/wide.webp?v=c3",
+        "bytes": 19282,
+        "sha256": "c454f2d94bb66cda98503736a8f2e66af5b552b3c69d02c227193b9a5b89f145",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/colby-season-diary/card.webp?v=c3",
+        "bytes": 7888,
+        "sha256": "dbd952c52a596c77cf6667e51eedbd8608790c977de96cbb282d698587a4f8f5",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/exeter-atlas-headlines/card.webp?v=c3",
+        "bytes": 8198,
+        "sha256": "305cf108e6b39d03b174b335da1ddf83ba900245dc0d31bc51ee764972b6b367",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/exeter-honours-reading/card.webp?v=c3",
+        "bytes": 8528,
+        "sha256": "ed54c99c8a8f52d95831e746d939234f03576dbf58909af4284de5f069076d12",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/georgia-degree-path/card.webp?v=c3",
+        "bytes": 8028,
+        "sha256": "1b5278e862dae3fbe8636887aaa68d4c47967c47ee9120233483496b3f98a0b5",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/milwaukee-lake-evidence/card.webp?v=c3",
+        "bytes": 9432,
+        "sha256": "124cc76db682ba4222121473ccfa1ba737275d279cd2550a37af4b419c00df51",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/milwaukee-music-ai/card.webp?v=c3",
+        "bytes": 7986,
+        "sha256": "77029496bfca109c970a25cd5fe03363e619ec15f52abbfee0c83322e0e0a543",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-attention-diary/card.webp?v=c3",
+        "bytes": 7382,
+        "sha256": "0e1e2b669963a94f2d12bb6065cdda8a1302a0627479d4b5c5975d69aa2bb2d2",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-evidence-stages/card.webp?v=c3",
+        "bytes": 7324,
+        "sha256": "959690b41c4ec72c19ff3148095a666ecbc1e43e72fe167b4d90e05b395ec1ba",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/utah-scholarship-questions/card.webp?v=c3",
+        "bytes": 9368,
+        "sha256": "05e7a6f6a40276615a083e37f93509a166614ebdd31a4cdf7588dd16be335862",
+        "sameAsLocal": true
+      },
+      {
+        "path": "/media/editorial/washu-award-timeline/card.webp?v=c3",
+        "bytes": 9748,
+        "sha256": "62b6af9e9d90d30c77c15b139eded797b5eb55a5b1a94001b6c8ea36c477db64",
+        "sameAsLocal": true
+      }
+    ],
+    "todayRSS": {
+      "he": [
+        "utah-scholarship-questions",
+        "utah-evidence-stages",
+        "exeter-atlas-headlines",
+        "washu-award-timeline",
+        "milwaukee-lake-evidence",
+        "utah-attention-diary",
+        "georgia-degree-path",
+        "exeter-honours-reading",
+        "colby-season-diary",
+        "milwaukee-music-ai"
+      ],
+      "en": [
+        "utah-scholarship-questions",
+        "utah-evidence-stages",
+        "exeter-atlas-headlines",
+        "washu-award-timeline",
+        "milwaukee-lake-evidence",
+        "utah-attention-diary",
+        "georgia-degree-path",
+        "exeter-honours-reading",
+        "colby-season-diary",
+        "milwaukee-music-ai"
+      ],
+      "ar": [
+        "utah-scholarship-questions",
+        "utah-evidence-stages",
+        "exeter-atlas-headlines",
+        "washu-award-timeline",
+        "milwaukee-lake-evidence",
+        "utah-attention-diary",
+        "georgia-degree-path",
+        "exeter-honours-reading",
+        "colby-season-diary",
+        "milwaukee-music-ai"
+      ],
+      "ru": [
+        "utah-scholarship-questions",
+        "utah-evidence-stages",
+        "exeter-atlas-headlines",
+        "washu-award-timeline",
+        "milwaukee-lake-evidence",
+        "utah-attention-diary",
+        "georgia-degree-path",
+        "exeter-honours-reading",
+        "colby-season-diary",
+        "milwaukee-music-ai"
+      ]
+    },
+    "holdPathsAbsent": [
+      "/ar/news/baqa-arabic-letter-landscape",
+      "/ar/news/baqa-language-interviews",
+      "/ar/news/beit-berl-adult-learning",
+      "/ar/news/beit-berl-primary-teacher-observation",
+      "/ar/news/beit-berl-tech-teaching-practicum",
+      "/ar/news/berkeley-twisted-light-ion-pair",
+      "/ar/news/boise-treasure-valley-water-models",
+      "/ar/news/cordoba-ai-historical-spelling",
+      "/ar/news/qasemi-arabic-mural",
+      "/ar/news/qasemi-family-conversation",
+      "/ar/news/qasemi-parent-dialogue",
+      "/ar/news/qasemi-pharmacy-theory",
+      "/ar/news/shenkar-curators-exhibition-choices",
+      "/ar/news/shenkar-respectful-critique",
+      "/ar/news/stockholm-student-research-choices",
+      "/ar/news/wifi-materials-classroom-test",
+      "/ar/news/winnipeg-return-lecture-calendar",
+      "/en/news/baqa-arabic-letter-landscape",
+      "/en/news/baqa-language-interviews",
+      "/en/news/beit-berl-adult-learning",
+      "/en/news/beit-berl-primary-teacher-observation",
+      "/en/news/beit-berl-tech-teaching-practicum",
+      "/en/news/berkeley-twisted-light-ion-pair",
+      "/en/news/boise-treasure-valley-water-models",
+      "/en/news/cordoba-ai-historical-spelling",
+      "/en/news/qasemi-arabic-mural",
+      "/en/news/qasemi-family-conversation",
+      "/en/news/qasemi-parent-dialogue",
+      "/en/news/qasemi-pharmacy-theory",
+      "/en/news/shenkar-curators-exhibition-choices",
+      "/en/news/shenkar-respectful-critique",
+      "/en/news/stockholm-student-research-choices",
+      "/en/news/wifi-materials-classroom-test",
+      "/en/news/winnipeg-return-lecture-calendar",
+      "/news/baqa-arabic-letter-landscape",
+      "/news/baqa-language-interviews",
+      "/news/beit-berl-adult-learning",
+      "/news/beit-berl-primary-teacher-observation",
+      "/news/beit-berl-tech-teaching-practicum",
+      "/news/berkeley-twisted-light-ion-pair",
+      "/news/boise-treasure-valley-water-models",
+      "/news/cordoba-ai-historical-spelling",
+      "/news/qasemi-arabic-mural",
+      "/news/qasemi-family-conversation",
+      "/news/qasemi-parent-dialogue",
+      "/news/qasemi-pharmacy-theory",
+      "/news/shenkar-curators-exhibition-choices",
+      "/news/shenkar-respectful-critique",
+      "/news/stockholm-student-research-choices",
+      "/news/wifi-materials-classroom-test",
+      "/news/winnipeg-return-lecture-calendar",
+      "/ru/news/baqa-arabic-letter-landscape",
+      "/ru/news/baqa-language-interviews",
+      "/ru/news/beit-berl-adult-learning",
+      "/ru/news/beit-berl-primary-teacher-observation",
+      "/ru/news/beit-berl-tech-teaching-practicum",
+      "/ru/news/berkeley-twisted-light-ion-pair",
+      "/ru/news/boise-treasure-valley-water-models",
+      "/ru/news/cordoba-ai-historical-spelling",
+      "/ru/news/qasemi-arabic-mural",
+      "/ru/news/qasemi-family-conversation",
+      "/ru/news/qasemi-parent-dialogue",
+      "/ru/news/qasemi-pharmacy-theory",
+      "/ru/news/shenkar-curators-exhibition-choices",
+      "/ru/news/shenkar-respectful-critique",
+      "/ru/news/stockholm-student-research-choices",
+      "/ru/news/wifi-materials-classroom-test",
+      "/ru/news/winnipeg-return-lecture-calendar"
+    ],
+    "unpublished": [
+      "winnipeg-halftime-score"
+    ],
+    "end": {
+      "release": "6d7158b1764460a2400347e5fc023476d66f2936",
+      "counts": {
+        "guides": 2246,
+        "lessons": 2135,
+        "worksheets": 7129,
+        "workedExercises": 53539,
+        "detailedExplanations": 1058,
+        "calendarAndInstitutionPages": 300,
+        "games": 60,
+        "toolsAndGames": 330,
+        "calendarPages": 300,
+        "institutions": 56,
+        "healthyNewsSources": 111,
+        "publicPagesExcludingNews": 12159,
+        "reviewedIntents": 824,
+        "reviewedPhrases": 4739
+      },
+      "asOf": "2027-01-01T02:22:54.138Z"
+    },
+    "time": "2027-01-01T02:22:55.058929+00:00"
+  },
+  "catalogs": {
+    "at": "2027-01-01T02:22:57.595629+00:00",
+    "release": "6d7158b1764460a2400347e5fc023476d66f2936",
+    "canonicalSetsEqual": true,
+    "originals": 133,
+    "primaryURLs": 133,
+    "sources": {
+      "www.boisestate.edu": 17,
+      "attheu.utah.edu": 9,
+      "news.berkeley.edu": 9,
+      "showme.missouri.edu": 8,
+      "news.clemson.edu": 8,
+      "uwm.edu": 7,
+      "www.hawaii.edu": 7,
+      "www.yorku.ca": 6,
+      "news.uga.edu": 6,
+      "blogs.loc.gov": 5,
+      "news.exeter.ac.uk": 5,
+      "today.marquette.edu": 5,
+      "news.uwf.edu": 4,
+      "news.colby.edu": 4,
+      "source.washu.edu": 3,
+      "update.lib.berkeley.edu": 3,
+      "leedsunilibrary.wordpress.com": 3,
+      "www.societyforscience.org": 3,
+      "hechingerreport.org": 3,
+      "news.ecu.edu": 3,
+      "w3.braude.ac.il": 2,
+      "today.usc.edu": 2,
+      "www.unc.edu": 2,
+      "www.mta.ac.il": 1,
+      "americanfolkloresociety.org": 1,
+      "blogs.library.duke.edu": 1,
+      "news.fullerton.edu": 1,
+      "science.nasa.gov": 1,
+      "www.teva.org.il": 1,
+      "www.uncg.edu": 1,
+      "blog.khanacademy.org": 1,
+      "www.snexplores.org": 1
+    },
+    "languages": {
+      "he": {
+        "distinctTitles": 133,
+        "distinctSummaries": 133
+      },
+      "en": {
+        "distinctTitles": 133,
+        "distinctSummaries": 133
+      },
+      "ar": {
+        "distinctTitles": 133,
+        "distinctSummaries": 133
+      },
+      "ru": {
+        "distinctTitles": 133,
+        "distinctSummaries": 133
+      }
+    },
+    "issues": []
+  },
+  "isolated": {
+    "roles": [
+      {
+        "role": "guest",
+        "status": 307,
+        "metrics": false,
+        "csv": [
+          307,
+          "private, no-store, max-age=0",
+          "noindex, nofollow, noarchive"
+        ],
+        "routes": [
+          {
+            "sub": "/export?report=news-sources&day=2027-01-01",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": true
+          },
+          {
+            "sub": "/export?report=news-sources&day=2026-12-31",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": true
+          },
+          {
+            "sub": "/accounts",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": true
+          },
+          {
+            "sub": "/navigation",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": true
+          },
+          {
+            "sub": "/previews",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": true
+          },
+          {
+            "sub": "/operations",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": true
+          },
+          {
+            "sub": "/joiners",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": true
+          },
+          {
+            "sub": "/downloads",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": true
+          },
+          {
+            "sub": "/tutors",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": true
+          },
+          {
+            "sub": "/export?report=navigation",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": true
+          },
+          {
+            "sub": "/export?report=previews",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": true
+          },
+          {
+            "sub": "/export?report=news-editions&day=2027-01-01",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": true
+          },
+          {
+            "sub": "/export?report=news-week&day=2027-01-01",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": true
+          },
+          {
+            "sub": "/export?report=news-week&day=2026-12-31",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": true
+          },
+          {
+            "sub": "/export?report=news-activity-gaps&day=2027-01-01",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": true
+          },
+          {
+            "sub": "/export?report=news-activity-gaps&day=2026-12-31",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": true
+          }
+        ]
+      },
+      {
+        "role": "ADMIN",
+        "status": 404,
+        "metrics": false,
+        "csv": [
+          403,
+          "private, no-store, max-age=0",
+          "noindex, nofollow, noarchive"
+        ],
+        "routes": [
+          {
+            "sub": "/export?report=news-sources&day=2027-01-01",
+            "status": 403,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=news-sources&day=2026-12-31",
+            "status": 403,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/accounts",
+            "status": 404,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/navigation",
+            "status": 404,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/previews",
+            "status": 404,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/operations",
+            "status": 403,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/joiners",
+            "status": 404,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/downloads",
+            "status": 404,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/tutors",
+            "status": 404,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=navigation",
+            "status": 403,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=previews",
+            "status": 403,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=news-editions&day=2027-01-01",
+            "status": 403,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=news-week&day=2027-01-01",
+            "status": 403,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=news-week&day=2026-12-31",
+            "status": 403,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=news-activity-gaps&day=2027-01-01",
+            "status": 403,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=news-activity-gaps&day=2026-12-31",
+            "status": 403,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          }
+        ]
+      },
+      {
+        "role": "TEACHER",
+        "status": 307,
+        "metrics": false,
+        "csv": [
+          307,
+          "private, no-store, max-age=0",
+          "noindex, nofollow, noarchive"
+        ],
+        "routes": [
+          {
+            "sub": "/export?report=news-sources&day=2027-01-01",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=news-sources&day=2026-12-31",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/accounts",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/navigation",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/previews",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/operations",
+            "status": 403,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/joiners",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/downloads",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/tutors",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=navigation",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=previews",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=news-editions&day=2027-01-01",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=news-week&day=2027-01-01",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=news-week&day=2026-12-31",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=news-activity-gaps&day=2027-01-01",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=news-activity-gaps&day=2026-12-31",
+            "status": 307,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          }
+        ]
+      },
+      {
+        "role": "super",
+        "status": 200,
+        "metrics": true,
+        "csv": [
+          200,
+          "private, no-store, max-age=0",
+          "noindex, nofollow, noarchive"
+        ],
+        "routes": [
+          {
+            "sub": "/export?report=news-sources&day=2027-01-01",
+            "status": 200,
+            "csv": true,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=news-sources&day=2026-12-31",
+            "status": 409,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/accounts",
+            "status": 200,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": true,
+            "login": false
+          },
+          {
+            "sub": "/navigation",
+            "status": 200,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": true,
+            "login": false
+          },
+          {
+            "sub": "/previews",
+            "status": 200,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": true,
+            "login": false
+          },
+          {
+            "sub": "/operations",
+            "status": 200,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/joiners",
+            "status": 200,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": true,
+            "login": false
+          },
+          {
+            "sub": "/downloads",
+            "status": 200,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": true,
+            "login": false
+          },
+          {
+            "sub": "/tutors",
+            "status": 200,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": true,
+            "login": false
+          },
+          {
+            "sub": "/export?report=navigation",
+            "status": 200,
+            "csv": true,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=previews",
+            "status": 200,
+            "csv": true,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=news-editions&day=2027-01-01",
+            "status": 200,
+            "csv": true,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=news-week&day=2027-01-01",
+            "status": 200,
+            "csv": true,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=news-week&day=2026-12-31",
+            "status": 409,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=news-activity-gaps&day=2027-01-01",
+            "status": 200,
+            "csv": true,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          },
+          {
+            "sub": "/export?report=news-activity-gaps&day=2026-12-31",
+            "status": 409,
+            "csv": false,
+            "noindex": true,
+            "noStore": true,
+            "shell": false,
+            "login": false
+          }
+        ]
+      }
+    ],
+    "layout": {
+      "accessibility": [
+        [
+          "/news",
+          320,
+          []
+        ],
+        [
+          "/news",
+          1440,
+          []
+        ],
+        [
+          "/en/news",
+          320,
+          []
+        ],
+        [
+          "/en/news",
+          1440,
+          []
+        ],
+        [
+          "/ar/news",
+          320,
+          []
+        ],
+        [
+          "/ar/news",
+          1440,
+          []
+        ],
+        [
+          "/ru/news",
+          320,
+          []
+        ],
+        [
+          "/ru/news",
+          1440,
+          []
+        ],
+        [
+          "/news/utah-scholarship-questions",
+          320,
+          []
+        ],
+        [
+          "/news/utah-scholarship-questions",
+          1440,
+          []
+        ],
+        [
+          "/en/news/utah-scholarship-questions",
+          320,
+          []
+        ],
+        [
+          "/en/news/utah-scholarship-questions",
+          1440,
+          []
+        ],
+        [
+          "/ar/news/utah-scholarship-questions",
+          320,
+          []
+        ],
+        [
+          "/ar/news/utah-scholarship-questions",
+          1440,
+          []
+        ],
+        [
+          "/ru/news/utah-scholarship-questions",
+          320,
+          []
+        ],
+        [
+          "/ru/news/utah-scholarship-questions",
+          1440,
+          []
+        ]
+      ],
+      "sizes": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ],
+      "issues": [],
+      "printed": [
+        [
+          "/news/utah-scholarship-questions",
+          4,
+          2014
+        ],
+        [
+          "/en/news/utah-scholarship-questions",
+          2,
+          1936
+        ],
+        [
+          "/ar/news/utah-scholarship-questions",
+          2,
+          1761
+        ],
+        [
+          "/ru/news/utah-scholarship-questions",
+          3,
+          2113
+        ]
+      ],
+      "assets": 9
+    },
+    "widths": [
+      [
+        320,
+        true
+      ],
+      [
+        390,
+        true
+      ],
+      [
+        430,
+        true
+      ],
+      [
+        768,
+        true
+      ],
+      [
+        1440,
+        true
+      ]
+    ],
+    "seed": {
+      "published": [
+        "milwaukee-music-ai",
+        "colby-season-diary",
+        "exeter-honours-reading",
+        "georgia-degree-path",
+        "utah-attention-diary",
+        "milwaukee-lake-evidence",
+        "washu-award-timeline",
+        "exeter-atlas-headlines",
+        "utah-evidence-stages",
+        "utah-scholarship-questions"
+      ],
+      "supporting": {
+        "required": 5,
+        "matched": 5
+      },
+      "checks": 10
+    },
+    "publication": {
+      "start": {},
+      "feed": {
+        "slugs": [
+          "colby-season-diary",
+          "exeter-atlas-headlines",
+          "exeter-honours-reading",
+          "georgia-degree-path",
+          "milwaukee-lake-evidence",
+          "milwaukee-music-ai",
+          "utah-attention-diary",
+          "utah-evidence-stages",
+          "washu-award-timeline",
+          "utah-scholarship-questions"
+        ],
+        "day": "2027-01-01"
+      },
+      "children": [
+        "/sitemaps/site.xml",
+        "/sitemaps/learning.xml",
+        "/sitemaps/worksheets.xml",
+        "/sitemaps/kindergarten.xml",
+        "/sitemaps/teachers.xml",
+        "/sitemaps/parents.xml",
+        "/sitemaps/students.xml",
+        "/sitemaps/exams.xml",
+        "/sitemaps/games.xml",
+        "/sitemaps/tools.xml",
+        "/sitemaps/calendar.xml",
+        "/sitemaps/magazine.xml",
+        "/sitemaps/news.xml",
+        "/sitemaps/recent-news.xml",
+        "/sitemaps/languages.xml"
+      ],
+      "maps": {
+        "news": 172,
+        "recent-news": 40,
+        "site": 28,
+        "languages": 18
+      },
+      "catalogs": {
+        "he": {
+          "visible": 43,
+          "unique": 43,
+          "lastmod": "2027-01-01T01:48:49.271Z",
+          "linked": 10,
+          "target": true,
+          "search": true,
+          "noindex": true
+        },
+        "en": {
+          "visible": 43,
+          "unique": 43,
+          "lastmod": "2027-01-01T01:48:49.271Z",
+          "linked": 10,
+          "target": true,
+          "search": true,
+          "noindex": true
+        },
+        "ar": {
+          "visible": 43,
+          "unique": 43,
+          "lastmod": "2027-01-01T01:48:49.271Z",
+          "linked": 10,
+          "target": true,
+          "search": true,
+          "noindex": true
+        },
+        "ru": {
+          "visible": 43,
+          "unique": 43,
+          "lastmod": "2027-01-01T01:48:49.271Z",
+          "linked": 10,
+          "target": true,
+          "search": true,
+          "noindex": true
+        }
+      },
+      "articles": [
+        {
+          "path": "/news/colby-season-diary",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:48:54.298Z",
+          "issues": []
+        },
+        {
+          "path": "/en/news/colby-season-diary",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:48:54.298Z",
+          "issues": []
+        },
+        {
+          "path": "/ar/news/colby-season-diary",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:48:54.298Z",
+          "issues": []
+        },
+        {
+          "path": "/ru/news/colby-season-diary",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:48:54.298Z",
+          "issues": []
+        },
+        {
+          "path": "/news/exeter-atlas-headlines",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:13.650Z",
+          "issues": []
+        },
+        {
+          "path": "/en/news/exeter-atlas-headlines",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:13.650Z",
+          "issues": []
+        },
+        {
+          "path": "/ar/news/exeter-atlas-headlines",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:13.650Z",
+          "issues": []
+        },
+        {
+          "path": "/ru/news/exeter-atlas-headlines",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:13.650Z",
+          "issues": []
+        },
+        {
+          "path": "/news/exeter-honours-reading",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:00.998Z",
+          "issues": []
+        },
+        {
+          "path": "/en/news/exeter-honours-reading",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:00.998Z",
+          "issues": []
+        },
+        {
+          "path": "/ar/news/exeter-honours-reading",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:00.998Z",
+          "issues": []
+        },
+        {
+          "path": "/ru/news/exeter-honours-reading",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:00.998Z",
+          "issues": []
+        },
+        {
+          "path": "/news/georgia-degree-path",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:04.505Z",
+          "issues": []
+        },
+        {
+          "path": "/en/news/georgia-degree-path",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:04.505Z",
+          "issues": []
+        },
+        {
+          "path": "/ar/news/georgia-degree-path",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:04.505Z",
+          "issues": []
+        },
+        {
+          "path": "/ru/news/georgia-degree-path",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:04.505Z",
+          "issues": []
+        },
+        {
+          "path": "/news/milwaukee-lake-evidence",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:08.434Z",
+          "issues": []
+        },
+        {
+          "path": "/en/news/milwaukee-lake-evidence",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:08.434Z",
+          "issues": []
+        },
+        {
+          "path": "/ar/news/milwaukee-lake-evidence",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:08.434Z",
+          "issues": []
+        },
+        {
+          "path": "/ru/news/milwaukee-lake-evidence",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:08.434Z",
+          "issues": []
+        },
+        {
+          "path": "/news/milwaukee-music-ai",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:48:52.522Z",
+          "issues": []
+        },
+        {
+          "path": "/en/news/milwaukee-music-ai",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:48:52.522Z",
+          "issues": []
+        },
+        {
+          "path": "/ar/news/milwaukee-music-ai",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:48:52.522Z",
+          "issues": []
+        },
+        {
+          "path": "/ru/news/milwaukee-music-ai",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:48:52.522Z",
+          "issues": []
+        },
+        {
+          "path": "/news/utah-attention-diary",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:05.233Z",
+          "issues": []
+        },
+        {
+          "path": "/en/news/utah-attention-diary",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:05.233Z",
+          "issues": []
+        },
+        {
+          "path": "/ar/news/utah-attention-diary",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:05.233Z",
+          "issues": []
+        },
+        {
+          "path": "/ru/news/utah-attention-diary",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:05.233Z",
+          "issues": []
+        },
+        {
+          "path": "/news/utah-evidence-stages",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:14.069Z",
+          "issues": []
+        },
+        {
+          "path": "/en/news/utah-evidence-stages",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:14.069Z",
+          "issues": []
+        },
+        {
+          "path": "/ar/news/utah-evidence-stages",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:14.069Z",
+          "issues": []
+        },
+        {
+          "path": "/ru/news/utah-evidence-stages",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:14.069Z",
+          "issues": []
+        },
+        {
+          "path": "/news/washu-award-timeline",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:09.163Z",
+          "issues": []
+        },
+        {
+          "path": "/en/news/washu-award-timeline",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:09.163Z",
+          "issues": []
+        },
+        {
+          "path": "/ar/news/washu-award-timeline",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:09.163Z",
+          "issues": []
+        },
+        {
+          "path": "/ru/news/washu-award-timeline",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:09.163Z",
+          "issues": []
+        },
+        {
+          "path": "/news/utah-scholarship-questions",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:14.499Z",
+          "issues": []
+        },
+        {
+          "path": "/en/news/utah-scholarship-questions",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:14.499Z",
+          "issues": []
+        },
+        {
+          "path": "/ar/news/utah-scholarship-questions",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:14.499Z",
+          "issues": []
+        },
+        {
+          "path": "/ru/news/utah-scholarship-questions",
+          "published": "2027-01-01T01:48:49.271Z",
+          "modified": "2027-01-01T01:49:14.499Z",
+          "issues": []
+        }
+      ],
+      "images": [
+        {
+          "path": "/media/editorial/colby-season-diary/square.webp?v=c3",
+          "bytes": 21644,
+          "sha256": "54fe77ebebfb2bb213fbc55682676d60b6b1a964f281ccba0c0de64040e85b05",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/colby-season-diary/standard.webp?v=c3",
+          "bytes": 18892,
+          "sha256": "97f0e8b845316124706340989c8245ebda14d99f559e60684ca56b79066ac319",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/colby-season-diary/wide.webp?v=c3",
+          "bytes": 14892,
+          "sha256": "ea7176b0445ba4d378fd5ccb2ca3d0bf50f48453edef87bb5f656f031cec612f",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/exeter-atlas-headlines/square.webp?v=c3",
+          "bytes": 23032,
+          "sha256": "fc8317a30c3fe39c2305c66f0b952eb73f8efbeaf11da79e0ac290f653b0a196",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/exeter-atlas-headlines/standard.webp?v=c3",
+          "bytes": 19904,
+          "sha256": "2ae80ecbd5133eb5b2766c6d2537e4bde22564b4b2d58a1e3e01f10472e3fa0f",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/exeter-atlas-headlines/wide.webp?v=c3",
+          "bytes": 15696,
+          "sha256": "7f66790e7985a1c98b1b39608b06bbfa44395facecc6aab3f8a440d0fac5da11",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/exeter-honours-reading/square.webp?v=c3",
+          "bytes": 25370,
+          "sha256": "d8bab3e979f5389c634f8c4a66b63d4d189fb11e263fe788fc94a149ee8c39e5",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/exeter-honours-reading/standard.webp?v=c3",
+          "bytes": 21564,
+          "sha256": "6957a6a3252bb9fb34ffdbdd9e1bfcc4ce875d5bb9e633c7028953d48933c3cb",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/exeter-honours-reading/wide.webp?v=c3",
+          "bytes": 16640,
+          "sha256": "7cf676be083c66f59ec72ac78fa7176e85310e3b134626ce17cc1b6f2f75c176",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/georgia-degree-path/square.webp?v=c3",
+          "bytes": 21384,
+          "sha256": "6a30a0101419f1ad82026d20da21bcfb27a29db2b05dabe514c522ed8fd4e366",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/georgia-degree-path/standard.webp?v=c3",
+          "bytes": 19198,
+          "sha256": "3e8a3f70092aeb98fa2d216e08b652bb3d07cbcbb7d250a7265b0edd4f3fb5a7",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/georgia-degree-path/wide.webp?v=c3",
+          "bytes": 15216,
+          "sha256": "aa18bbdd7e1e22edcd22574293aa45af9aada3ee4b27dc6de6a42f943ef5ab3b",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/milwaukee-lake-evidence/square.webp?v=c3",
+          "bytes": 22902,
+          "sha256": "d178b890bfda96ecbd61e284166040102354a0fc4113f16ba899fde7eb777c8c",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/milwaukee-lake-evidence/standard.webp?v=c3",
+          "bytes": 21062,
+          "sha256": "5a1d037d40303e6a4de562e1b6ad983623a4cbac64d71c859e2c73730448eb9a",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/milwaukee-lake-evidence/wide.webp?v=c3",
+          "bytes": 18116,
+          "sha256": "def4a574d698dfd84fe55d2838e39bfee53754629773a51fd1b0b82e888eb9e2",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/milwaukee-music-ai/square.webp?v=c3",
+          "bytes": 21198,
+          "sha256": "96efa29f3566bcb103fbe628e46694110624eb8d1aa2f4ae918ba24b777ecf2f",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/milwaukee-music-ai/standard.webp?v=c3",
+          "bytes": 18742,
+          "sha256": "be79367316bea38acd0bc463094a309d4aae63f1f5de4e7dba03413a35ec9140",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/milwaukee-music-ai/wide.webp?v=c3",
+          "bytes": 14792,
+          "sha256": "a3b65ce71289541c98ae31886daf176bf30487b592bb28e0314e83ebdd5a0ac1",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/utah-attention-diary/square.webp?v=c3",
+          "bytes": 19706,
+          "sha256": "7b1816bc3b32ec53d6437b6a81833a2f534c22341c7158f5fdd073b76c078301",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/utah-attention-diary/standard.webp?v=c3",
+          "bytes": 17372,
+          "sha256": "d4a3f757074bd4f3f1feb239d9bbce4eb73ad3b68211cb4f7d9325f7ed10a1c9",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/utah-attention-diary/wide.webp?v=c3",
+          "bytes": 13758,
+          "sha256": "c1faabb567b7c5ade7d2997c486a9642869b4c5159782899437407a765d65652",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/utah-evidence-stages/square.webp?v=c3",
+          "bytes": 18920,
+          "sha256": "1747e45d17a1e53bc256a815735b39cf9e9597ae7a2d587f2440899ece7f790c",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/utah-evidence-stages/standard.webp?v=c3",
+          "bytes": 17490,
+          "sha256": "1440d624ad6556030c1de0fa3d1cc7fa883e7c73848c31801a7d106fa577e89b",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/utah-evidence-stages/wide.webp?v=c3",
+          "bytes": 13920,
+          "sha256": "1af9af80704ee5782b23dd6b3735290eeff842f58a01473900d13019e768ad0f",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/utah-scholarship-questions/square.webp?v=c3",
+          "bytes": 27242,
+          "sha256": "17ee3b1b3fcc07a9d49114f74216312283c3cfd8e6e09cc72d0d0d430490d93c",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/utah-scholarship-questions/standard.webp?v=c3",
+          "bytes": 23456,
+          "sha256": "50c4bdd2e35d2ef32a0209fc474bfb5ad193014ac7dce281fd5200f94f560af4",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/utah-scholarship-questions/wide.webp?v=c3",
+          "bytes": 18082,
+          "sha256": "f3b7f6886c0eed1ec12379b846c8532567d39d963bafc28f2904b8292ea36fc7",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/washu-award-timeline/square.webp?v=c3",
+          "bytes": 29568,
+          "sha256": "2e954c1bbd33df62b2f7a1a94ebf3be57ef3a33a4b11fab59dbdf5fe040a15ca",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/washu-award-timeline/standard.webp?v=c3",
+          "bytes": 25156,
+          "sha256": "0a84ca354bbf005558904faf08547ae75b073cef9b72408bbf9d407ef54ecd3e",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/washu-award-timeline/wide.webp?v=c3",
+          "bytes": 19282,
+          "sha256": "c454f2d94bb66cda98503736a8f2e66af5b552b3c69d02c227193b9a5b89f145",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/colby-season-diary/card.webp?v=c3",
+          "bytes": 7888,
+          "sha256": "dbd952c52a596c77cf6667e51eedbd8608790c977de96cbb282d698587a4f8f5",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/exeter-atlas-headlines/card.webp?v=c3",
+          "bytes": 8198,
+          "sha256": "305cf108e6b39d03b174b335da1ddf83ba900245dc0d31bc51ee764972b6b367",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/exeter-honours-reading/card.webp?v=c3",
+          "bytes": 8528,
+          "sha256": "ed54c99c8a8f52d95831e746d939234f03576dbf58909af4284de5f069076d12",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/georgia-degree-path/card.webp?v=c3",
+          "bytes": 8028,
+          "sha256": "1b5278e862dae3fbe8636887aaa68d4c47967c47ee9120233483496b3f98a0b5",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/milwaukee-lake-evidence/card.webp?v=c3",
+          "bytes": 9432,
+          "sha256": "124cc76db682ba4222121473ccfa1ba737275d279cd2550a37af4b419c00df51",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/milwaukee-music-ai/card.webp?v=c3",
+          "bytes": 7986,
+          "sha256": "77029496bfca109c970a25cd5fe03363e619ec15f52abbfee0c83322e0e0a543",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/utah-attention-diary/card.webp?v=c3",
+          "bytes": 7382,
+          "sha256": "0e1e2b669963a94f2d12bb6065cdda8a1302a0627479d4b5c5975d69aa2bb2d2",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/utah-evidence-stages/card.webp?v=c3",
+          "bytes": 7324,
+          "sha256": "959690b41c4ec72c19ff3148095a666ecbc1e43e72fe167b4d90e05b395ec1ba",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/washu-award-timeline/card.webp?v=c3",
+          "bytes": 9748,
+          "sha256": "62b6af9e9d90d30c77c15b139eded797b5eb55a5b1a94001b6c8ea36c477db64",
+          "matchedReference": true
+        },
+        {
+          "path": "/media/editorial/utah-scholarship-questions/card.webp?v=c3",
+          "bytes": 9368,
+          "sha256": "05e7a6f6a40276615a083e37f93509a166614ebdd31a4cdf7588dd16be335862",
+          "matchedReference": true
+        }
+      ],
+      "holdPathsAbsent": [
+        "/ar/news/baqa-arabic-letter-landscape",
+        "/ar/news/baqa-language-interviews",
+        "/ar/news/berkeley-twisted-light-ion-pair",
+        "/ar/news/boise-treasure-valley-water-models",
+        "/ar/news/cordoba-ai-historical-spelling",
+        "/ar/news/qasemi-arabic-mural",
+        "/ar/news/shenkar-respectful-critique",
+        "/ar/news/wifi-materials-classroom-test",
+        "/ar/news/winnipeg-return-lecture-calendar",
+        "/en/news/baqa-arabic-letter-landscape",
+        "/en/news/baqa-language-interviews",
+        "/en/news/berkeley-twisted-light-ion-pair",
+        "/en/news/boise-treasure-valley-water-models",
+        "/en/news/cordoba-ai-historical-spelling",
+        "/en/news/qasemi-arabic-mural",
+        "/en/news/shenkar-respectful-critique",
+        "/en/news/wifi-materials-classroom-test",
+        "/en/news/winnipeg-return-lecture-calendar",
+        "/news/baqa-arabic-letter-landscape",
+        "/news/baqa-language-interviews",
+        "/news/berkeley-twisted-light-ion-pair",
+        "/news/boise-treasure-valley-water-models",
+        "/news/cordoba-ai-historical-spelling",
+        "/news/qasemi-arabic-mural",
+        "/news/shenkar-respectful-critique",
+        "/news/wifi-materials-classroom-test",
+        "/news/winnipeg-return-lecture-calendar",
+        "/ru/news/baqa-arabic-letter-landscape",
+        "/ru/news/baqa-language-interviews",
+        "/ru/news/berkeley-twisted-light-ion-pair",
+        "/ru/news/boise-treasure-valley-water-models",
+        "/ru/news/cordoba-ai-historical-spelling",
+        "/ru/news/qasemi-arabic-mural",
+        "/ru/news/shenkar-respectful-critique",
+        "/ru/news/wifi-materials-classroom-test",
+        "/ru/news/winnipeg-return-lecture-calendar"
+      ],
+      "unpublished": [
+        "winnipeg-halftime-score"
+      ],
+      "end": {},
+      "time": "2027-01-01T01:49:50.484970+00:00"
+    },
+    "print": [
+      {
+        "key": "news-utah-scholarship-questions",
+        "qr": "https://kitaalef.com/news/utah-scholarship-questions",
+        "pages": 1,
+        "letters": 763,
+        "matched": true,
+        "hash": "b5be368a45069963d21029b21456950e19e0dfcdf12471dd6071665f8cdde1a5"
+      }
+    ],
+    "discovery": [
+      "Public inventory {",
+      "  '/learn': 1845,",
+      "  '/worksheets': 6627,",
+      "  '/magazine': 1,",
+      "  '/coloring': 400,",
+      "  '/games': 60",
+      "} Homepage [",
+      "  '1,845שיעורים מוסברים',",
+      "  '6,627דפי עבודה עם תשובות',",
+      "  '1מדריכים במגזין',",
+      "  '400דפי צביעה',",
+      "  '60משחקי למידה'",
+      "]",
+      "Checked 15 sitemaps and 8 requested pages. Indexing unverified."
+    ],
+    "simulatedHistoricalCSV": "\"2026-12-31\",\"10\",\"5\",\"4\",\"1\"",
+    "historicalWidths": [
+      [
+        320,
+        true
+      ],
+      [
+        390,
+        true
+      ],
+      [
+        430,
+        true
+      ],
+      [
+        768,
+        true
+      ],
+      [
+        1440,
+        true
+      ]
+    ],
+    "tests": 2432,
+    "files": 248
+  },
+  "publicDenials": [
+    {
+      "path": "/admin/growth",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/export",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/export?report=news-sources&day=2027-01-01",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/accounts",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/navigation",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/previews",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/operations",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/joiners",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/downloads",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/tutors",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/export?report=navigation",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/export?report=previews",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/export?report=news-editions&day=2027-01-01",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/export?report=news-week&day=2027-01-01",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/export?report=news-week&day=2026-12-31",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/export?report=news-activity-gaps&day=2027-01-01",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/export?report=news-activity-gaps&day=2026-12-31",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    }
+  ],
+  "latestFeed": {
+    "day": "2027-01-01",
+    "checked": "2027-01-01T02:24:18.077509+00:00",
+    "zone": "Asia/Jerusalem",
+    "rssAndSitemaps": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "missing": {
+      "he": [],
+      "en": [],
+      "ar": [],
+      "ru": []
+    },
+    "slugs": [
+      "colby-season-diary",
+      "exeter-atlas-headlines",
+      "exeter-honours-reading",
+      "georgia-degree-path",
+      "milwaukee-lake-evidence",
+      "milwaukee-music-ai",
+      "utah-attention-diary",
+      "utah-evidence-stages",
+      "utah-scholarship-questions",
+      "washu-award-timeline"
+    ],
+    "matched": true
+  },
+  "discovery": [
+    "Public inventory {",
+    "  '/learn': 2135,",
+    "  '/worksheets': 7129,",
+    "  '/magazine': 2260,",
+    "  '/coloring': 400,",
+    "  '/games': 60",
+    "} Homepage [",
+    "  '2,135שיעורים מוסברים',",
+    "  '7,129דפי עבודה עם תשובות',",
+    "  '2,260מדריכים במגזין',",
+    "  '400דפי צביעה',",
+    "  '60משחקי למידה'",
+    "]",
+    "Checked 15 sitemaps and 147 requested pages. Indexing unverified."
+  ],
+  "sitemaps": {
+    "time": "2027-01-01T02:23:39.032717+00:00",
+    "maps": {
+      "/sitemaps/site.xml": 28,
+      "/sitemaps/learning.xml": 2136,
+      "/sitemaps/worksheets.xml": 7305,
+      "/sitemaps/kindergarten.xml": 402,
+      "/sitemaps/teachers.xml": 7,
+      "/sitemaps/parents.xml": 9,
+      "/sitemaps/students.xml": 1,
+      "/sitemaps/exams.xml": 2,
+      "/sitemaps/games.xml": 61,
+      "/sitemaps/tools.xml": 272,
+      "/sitemaps/calendar.xml": 301,
+      "/sitemaps/magazine.xml": 2260,
+      "/sitemaps/news.xml": 532,
+      "/sitemaps/languages.xml": 18
+    },
+    "recent": 80,
+    "distinct": 13334,
+    "retained": 139,
+    "checks": {
+      "/ar/news/baqa-arabic-letter-landscape": 404,
+      "/ar/news/baqa-language-interviews": 404,
+      "/ar/news/beit-berl-adult-learning": 404,
+      "/ar/news/beit-berl-primary-teacher-observation": 404,
+      "/ar/news/beit-berl-tech-teaching-practicum": 404,
+      "/ar/news/berkeley-twisted-light-ion-pair": 404,
+      "/ar/news/boise-treasure-valley-water-models": 404,
+      "/ar/news/cordoba-ai-historical-spelling": 404,
+      "/ar/news/qasemi-arabic-mural": 404,
+      "/ar/news/qasemi-family-conversation": 404,
+      "/ar/news/qasemi-parent-dialogue": 404,
+      "/ar/news/qasemi-pharmacy-theory": 404,
+      "/ar/news/shenkar-curators-exhibition-choices": 404,
+      "/ar/news/shenkar-respectful-critique": 404,
+      "/ar/news/stockholm-student-research-choices": 404,
+      "/ar/news/wifi-materials-classroom-test": 404,
+      "/ar/news/winnipeg-return-lecture-calendar": 404,
+      "/en/news/baqa-arabic-letter-landscape": 404,
+      "/en/news/baqa-language-interviews": 404,
+      "/en/news/beit-berl-adult-learning": 404,
+      "/en/news/beit-berl-primary-teacher-observation": 404,
+      "/en/news/beit-berl-tech-teaching-practicum": 404,
+      "/en/news/berkeley-twisted-light-ion-pair": 404,
+      "/en/news/boise-treasure-valley-water-models": 404,
+      "/en/news/cordoba-ai-historical-spelling": 404,
+      "/en/news/qasemi-arabic-mural": 404,
+      "/en/news/qasemi-family-conversation": 404,
+      "/en/news/qasemi-parent-dialogue": 404,
+      "/en/news/qasemi-pharmacy-theory": 404,
+      "/en/news/shenkar-curators-exhibition-choices": 404,
+      "/en/news/shenkar-respectful-critique": 404,
+      "/en/news/stockholm-student-research-choices": 404,
+      "/en/news/wifi-materials-classroom-test": 404,
+      "/en/news/winnipeg-return-lecture-calendar": 404,
+      "/news/baqa-arabic-letter-landscape": 404,
+      "/news/baqa-language-interviews": 404,
+      "/news/beit-berl-adult-learning": 404,
+      "/news/beit-berl-primary-teacher-observation": 404,
+      "/news/beit-berl-tech-teaching-practicum": 404,
+      "/news/berkeley-twisted-light-ion-pair": 404,
+      "/news/boise-treasure-valley-water-models": 404,
+      "/news/cordoba-ai-historical-spelling": 404,
+      "/news/qasemi-arabic-mural": 404,
+      "/news/qasemi-family-conversation": 404,
+      "/news/qasemi-parent-dialogue": 404,
+      "/news/qasemi-pharmacy-theory": 404,
+      "/news/shenkar-curators-exhibition-choices": 404,
+      "/news/shenkar-respectful-critique": 404,
+      "/news/stockholm-student-research-choices": 404,
+      "/news/wifi-materials-classroom-test": 404,
+      "/news/winnipeg-return-lecture-calendar": 404,
+      "/ru/news/baqa-arabic-letter-landscape": 404,
+      "/ru/news/baqa-language-interviews": 404,
+      "/ru/news/beit-berl-adult-learning": 404,
+      "/ru/news/beit-berl-primary-teacher-observation": 404,
+      "/ru/news/beit-berl-tech-teaching-practicum": 404,
+      "/ru/news/berkeley-twisted-light-ion-pair": 404,
+      "/ru/news/boise-treasure-valley-water-models": 404,
+      "/ru/news/cordoba-ai-historical-spelling": 404,
+      "/ru/news/qasemi-arabic-mural": 404,
+      "/ru/news/qasemi-family-conversation": 404,
+      "/ru/news/qasemi-parent-dialogue": 404,
+      "/ru/news/qasemi-pharmacy-theory": 404,
+      "/ru/news/shenkar-curators-exhibition-choices": 404,
+      "/ru/news/shenkar-respectful-critique": 404,
+      "/ru/news/stockholm-student-research-choices": 404,
+      "/ru/news/wifi-materials-classroom-test": 404,
+      "/ru/news/winnipeg-return-lecture-calendar": 404,
+      "/news/winnipeg-halftime-score": 404,
+      "/en/news/winnipeg-halftime-score": 404,
+      "/ar/news/winnipeg-halftime-score": 404,
+      "/ru/news/winnipeg-halftime-score": 404,
+      "/news/utah-scholarship-questions": 200,
+      "/en/news/utah-scholarship-questions": 200,
+      "/ar/news/utah-scholarship-questions": 200,
+      "/ru/news/utah-scholarship-questions": 200
+    },
+    "progress": {
+      "release": "6d7158b1764460a2400347e5fc023476d66f2936",
+      "counts": {
+        "guides": 2246,
+        "lessons": 2135,
+        "worksheets": 7129,
+        "workedExercises": 53539,
+        "detailedExplanations": 1058,
+        "calendarAndInstitutionPages": 300,
+        "games": 60,
+        "toolsAndGames": 330,
+        "calendarPages": 300,
+        "institutions": 56,
+        "healthyNewsSources": 111,
+        "publicPagesExcludingNews": 12159,
+        "reviewedIntents": 824,
+        "reviewedPhrases": 4739
+      },
+      "asOf": "2027-01-01T02:23:38.263Z"
+    },
+    "prior": "content/completion/worksheet-civics-dec31-pending.json#activeInspectionPaths",
+    "other": "content/completion/worksheet-civics-dec31-pending.json#additionalURLsWithoutInspectionEvidence",
+    "additional": [
+      "/ar/news/colby-season-diary",
+      "/ar/news/exeter-atlas-headlines",
+      "/ar/news/exeter-honours-reading",
+      "/ar/news/georgia-degree-path",
+      "/ar/news/milwaukee-lake-evidence",
+      "/ar/news/milwaukee-music-ai",
+      "/ar/news/utah-attention-diary",
+      "/ar/news/utah-evidence-stages",
+      "/ar/news/utah-scholarship-questions",
+      "/ar/news/washu-award-timeline",
+      "/ar/news/winnipeg-halftime-score",
+      "/en/news/colby-season-diary",
+      "/en/news/exeter-atlas-headlines",
+      "/en/news/exeter-honours-reading",
+      "/en/news/georgia-degree-path",
+      "/en/news/milwaukee-lake-evidence",
+      "/en/news/milwaukee-music-ai",
+      "/en/news/utah-attention-diary",
+      "/en/news/utah-evidence-stages",
+      "/en/news/utah-scholarship-questions",
+      "/en/news/washu-award-timeline",
+      "/en/news/winnipeg-halftime-score",
+      "/learn/arabic-rights-close-reading",
+      "/learn/en-adjective-order",
+      "/learn/en-at-in-on-places-addresses",
+      "/learn/en-can-for-ability",
+      "/learn/en-can-i-can-you-requests",
+      "/learn/en-email-sign-off",
+      "/learn/en-frequency-words",
+      "/learn/en-ing-form-spelling",
+      "/learn/en-its-or-it-is",
+      "/learn/en-object-pronouns",
+      "/learn/en-scanning-details",
+      "/learn/en-some-or-any",
+      "/learn/en-verb-es-spelling",
+      "/learn/en-will-or-going-to",
+      "/learn/english-past-continuous-interrupted",
+      "/learn/english-phrasal-verb-particle",
+      "/learn/english-subject-object-questions",
+      "/learn/hebrew-cycle-windows",
+      "/learn/students-have-a-say",
+      "/news/colby-season-diary",
+      "/news/exeter-atlas-headlines",
+      "/news/exeter-honours-reading",
+      "/news/georgia-degree-path",
+      "/news/milwaukee-lake-evidence",
+      "/news/milwaukee-music-ai",
+      "/news/utah-attention-diary",
+      "/news/utah-evidence-stages",
+      "/news/utah-scholarship-questions",
+      "/news/washu-award-timeline",
+      "/news/winnipeg-halftime-score",
+      "/ru/news/colby-season-diary",
+      "/ru/news/exeter-atlas-headlines",
+      "/ru/news/exeter-honours-reading",
+      "/ru/news/georgia-degree-path",
+      "/ru/news/milwaukee-lake-evidence",
+      "/ru/news/milwaukee-music-ai",
+      "/ru/news/utah-attention-diary",
+      "/ru/news/utah-evidence-stages",
+      "/ru/news/utah-scholarship-questions",
+      "/ru/news/washu-award-timeline",
+      "/ru/news/winnipeg-halftime-score",
+      "/worksheets/arabic-joining-g1012",
+      "/worksheets/arabic-news-verbs-g1012",
+      "/worksheets/arabic-school-scope-g1012",
+      "/worksheets/arabic-science-reference-g1012",
+      "/worksheets/archive-month-tabs-g789",
+      "/worksheets/calendar-sequence-g789",
+      "/worksheets/grades/10/arabic",
+      "/worksheets/grades/11/arabic",
+      "/worksheets/grades/12/arabic",
+      "/worksheets/grades/5/civics",
+      "/worksheets/grades/6/civics",
+      "/worksheets/grades/7/hebrew-calendar",
+      "/worksheets/grades/8/hebrew-calendar",
+      "/worksheets/grades/9/hebrew-calendar",
+      "/worksheets/private-notes-g56",
+      "/worksheets/yard-committee-g56"
+    ]
+  },
+  "layout": {
+    "accessibility": [
+      [
+        "/news",
+        320,
+        []
+      ],
+      [
+        "/news",
+        1440,
+        []
+      ],
+      [
+        "/en/news",
+        320,
+        []
+      ],
+      [
+        "/en/news",
+        1440,
+        []
+      ],
+      [
+        "/ar/news",
+        320,
+        []
+      ],
+      [
+        "/ar/news",
+        1440,
+        []
+      ],
+      [
+        "/ru/news",
+        320,
+        []
+      ],
+      [
+        "/ru/news",
+        1440,
+        []
+      ],
+      [
+        "/news/utah-scholarship-questions",
+        320,
+        []
+      ],
+      [
+        "/news/utah-scholarship-questions",
+        1440,
+        []
+      ],
+      [
+        "/en/news/utah-scholarship-questions",
+        320,
+        []
+      ],
+      [
+        "/en/news/utah-scholarship-questions",
+        1440,
+        []
+      ],
+      [
+        "/ar/news/utah-scholarship-questions",
+        320,
+        []
+      ],
+      [
+        "/ar/news/utah-scholarship-questions",
+        1440,
+        []
+      ],
+      [
+        "/ru/news/utah-scholarship-questions",
+        320,
+        []
+      ],
+      [
+        "/ru/news/utah-scholarship-questions",
+        1440,
+        []
+      ]
+    ],
+    "sizes": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "issues": [],
+    "printed": [
+      [
+        "/news/utah-scholarship-questions",
+        4,
+        2010
+      ],
+      [
+        "/en/news/utah-scholarship-questions",
+        2,
+        1936
+      ],
+      [
+        "/ar/news/utah-scholarship-questions",
+        2,
+        1767
+      ],
+      [
+        "/ru/news/utah-scholarship-questions",
+        3,
+        2115
+      ]
+    ],
+    "assets": 0
+  },
+  "receipts": [
+    [
+      "2027-01-01T02:16:36.389684018Z",
+      "Prepared protected originals and first-page previews for 7027 printables."
+    ],
+    [
+      "2027-01-01T02:19:06.188584793Z",
+      "Worker lock held by another instance; waiting"
+    ],
+    [
+      "2027-01-01T02:19:28.769300196Z",
+      "SEO coverage done 150 inspected 0 IndexNow 7320/13330 indexed"
+    ],
+    [
+      "2027-01-01T02:20:01.24194794Z",
+      "KitaRadar check completed growth-alerts"
+    ],
+    [
+      "2027-01-01T02:20:01.249428731Z",
+      "KitaRadar check completed growth-reports"
+    ],
+    [
+      "2027-01-01T02:20:22.494193174Z",
+      "Education publisher check deferred beit-berl-tech-teaching-practicum fetch failed"
+    ],
+    [
+      "2027-01-01T02:20:32.989044675Z",
+      "Education publisher check deferred beit-berl-primary-teacher-observation fetch failed"
+    ],
+    [
+      "2027-01-01T02:20:33.038492328Z",
+      "Education notice held qasemi-family-conversation Primary publisher unavailable (robots, HTTP 403)"
+    ],
+    [
+      "2027-01-01T02:20:43.481478155Z",
+      "Education publisher check deferred beit-berl-adult-learning fetch failed"
+    ],
+    [
+      "2027-01-01T02:20:43.51991383Z",
+      "Education notice held qasemi-pharmacy-theory Primary publisher unavailable (robots, HTTP 403)"
+    ],
+    [
+      "2027-01-01T02:20:43.841282894Z",
+      "Education notice held winnipeg-halftime-score Primary publisher unavailable (robots, HTTP 403)"
+    ],
+    [
+      "2027-01-01T02:20:43.859227539Z",
+      "KitaRadar job failed israeli-education AggregateError"
+    ],
+    [
+      "2027-01-01T02:21:21.448588592Z",
+      "Worker lock acquired after the previous instance stopped"
+    ],
+    [
+      "2027-01-01T02:21:25.871016925Z",
+      "GA4 property report status api-disabled"
+    ],
+    [
+      "2027-01-01T02:21:25.974145421Z",
+      "KitaRadar check completed growth-alerts"
+    ],
+    [
+      "2027-01-01T02:21:25.982040712Z",
+      "KitaRadar check completed growth-reports"
+    ],
+    [
+      "2027-01-01T02:21:40.649051137Z",
+      "Education publisher check deferred beit-berl-tech-teaching-practicum fetch failed"
+    ],
+    [
+      "2027-01-01T02:21:51.231450585Z",
+      "Education publisher check deferred beit-berl-primary-teacher-observation fetch failed"
+    ],
+    [
+      "2027-01-01T02:21:51.326222349Z",
+      "Education notice held qasemi-family-conversation Primary publisher unavailable (robots, HTTP 403)"
+    ],
+    [
+      "2027-01-01T02:22:01.767237058Z",
+      "Education publisher check deferred beit-berl-adult-learning fetch failed"
+    ],
+    [
+      "2027-01-01T02:22:01.809165048Z",
+      "Education notice held qasemi-pharmacy-theory Primary publisher unavailable (robots, HTTP 403)"
+    ],
+    [
+      "2027-01-01T02:22:02.197880807Z",
+      "Education notice held winnipeg-halftime-score Primary publisher unavailable (robots, HTTP 403)"
+    ],
+    [
+      "2027-01-01T02:22:03.175984484Z",
+      "IndexNow publish ping /news/utah-scholarship-questions /ar/news/utah-scholarship-questions /en/news/utah-scholarship-questions /ru/news/utah-scholarship-questions HTTP 200"
+    ],
+    [
+      "2027-01-01T02:22:03.176058577Z",
+      "KitaRadar job failed israeli-education AggregateError"
+    ]
+  ],
+  "searchStatus": "The last recorded Search Console submission covered nine sitemaps on December 31 at 13:15 UTC. The runner observes a 24-hour minimum and checks at most once an hour. The 02:19 UTC coverage receipt reported 150 inspections and 7,320 of 13,330 indexed before this article appeared. The full release crawl, bulk IndexNow receipt and individual Google verdicts for this release were still pending at 02:24 UTC. GA4 reported api-disabled. The report and alert checks ran at 02:21 UTC. Delivery was not observable.",
+  "sourceChecks": [
+    {
+      "slug": "utah-scholarship-questions",
+      "checkedAt": "2027-01-01T01:45:06.412Z",
+      "rss": true,
+      "version": "8132328a107e46785d7e1dea4df152a8f001f170eb819f6f16ec99d0acc16119"
+    },
+    {
+      "slug": "utah-evidence-stages",
+      "checkedAt": "2027-01-01T01:45:06.995Z",
+      "rss": true,
+      "version": "faec41ea2eeb71e39acdf7de82a6a42851eed31530780bbe4b0e2dc38de7f797"
+    },
+    {
+      "slug": "exeter-atlas-headlines",
+      "checkedAt": "2027-01-01T01:45:07.414Z",
+      "rss": true,
+      "version": "aeb03a0a967186dd3bf6a873aeb2d0fc9cc214fcfb4e95cd5dc2b7675ab742a5"
+    },
+    {
+      "slug": "washu-award-timeline",
+      "checkedAt": "2027-01-01T01:45:13.030Z",
+      "rss": true,
+      "version": "7753ddee0ff0f3543754a411f2fbecf8f00fa7b4994c6da8c7abf22a8a6c0070"
+    },
+    {
+      "slug": "milwaukee-lake-evidence",
+      "checkedAt": "2027-01-01T01:45:13.672Z",
+      "rss": true,
+      "version": "47514200c5c7af19bfcd6f209f9521f62e7c2d5f2fc48e7d0b5c186493b5623f"
+    },
+    {
+      "slug": "utah-attention-diary",
+      "checkedAt": "2027-01-01T01:45:16.189Z",
+      "rss": true,
+      "version": "e24a368ce48d11394d027e91708e4cd6a9e2e1d49da799ab3593f02c4a5c309f"
+    },
+    {
+      "slug": "georgia-degree-path",
+      "checkedAt": "2027-01-01T01:45:17.042Z",
+      "rss": true,
+      "version": "775b989a11cbf76fc213b38520d23d27e951ac546287c46bb15d10286d36d7bf"
+    },
+    {
+      "slug": "exeter-honours-reading",
+      "checkedAt": "2027-01-01T01:45:21.585Z",
+      "rss": true,
+      "version": "01ba32a55d642d4d529abda28b9dd381256d5e92b571f79131161a7647cc9c71"
+    },
+    {
+      "slug": "colby-season-diary",
+      "checkedAt": "2027-01-01T01:45:24.767Z",
+      "rss": true,
+      "version": "8819065ad8eb2c71f3f5e5f460d96a305980b6fe86c7cfcdc9d5a90c6936e423"
+    },
+    {
+      "slug": "winnipeg-halftime-score",
+      "checkedAt": "2027-01-01T01:45:26.441Z",
+      "rss": true,
+      "version": "659b290631fb32988ed24a6ac24ef3a4995fcbeec75c7556b80972f96f74d627"
+    },
+    {
+      "slug": "milwaukee-music-ai",
+      "checkedAt": "2027-01-01T01:45:28.322Z",
+      "rss": true,
+      "version": "9b3b504279ace8b97b1333a113ab893bbaa2fdf98ff0c23a9c1e6aa22f4ddd70"
+    },
+    {
+      "slug": "washu-light-patterns",
+      "checkedAt": "2027-01-01T01:45:30.946Z",
+      "rss": true,
+      "version": "ba7b06621d6f404912e455901316809cb477cb861eb1b54abc7619c004fe9e08"
+    },
+    {
+      "slug": "hawaii-research-list",
+      "checkedAt": "2027-01-01T01:45:31.715Z",
+      "issue": "Primary publisher unavailable (robots, HTTP 503)"
+    },
+    {
+      "slug": "meiji-cultural-return",
+      "checkedAt": "2027-01-01T01:45:37.586Z",
+      "issue": "Primary publisher unavailable (robots, HTTP 503)"
+    },
+    {
+      "slug": "utah-sardinia-recipes",
+      "checkedAt": "2027-01-01T01:45:43.515Z",
+      "rss": true,
+      "version": "0952416e14824d1f66a7f5da68c3944c9e640b8b2fe91f57a86a379cf91d0ff7"
+    },
+    {
+      "slug": "utah-two-guitars",
+      "checkedAt": "2027-01-01T01:45:44.074Z",
+      "rss": true,
+      "version": "0508a3d9ec27f182bacd72989d447269030e306ffdfcc666a74dc01fd1e80d77"
+    },
+    {
+      "slug": "hilo-geography-boards",
+      "checkedAt": "2027-01-01T01:45:44.643Z",
+      "issue": "Primary publisher unavailable (robots, HTTP 503)"
+    },
+    {
+      "slug": "utah-ski-steering",
+      "checkedAt": "2027-01-01T01:45:50.813Z",
+      "rss": true,
+      "version": "319104027cef2af003ed2459512ac89a969f6d950649a07dcfcf6b5e78be7b87"
+    },
+    {
+      "slug": "gardner-degree-share",
+      "checkedAt": "2027-01-01T01:45:51.215Z",
+      "rss": true,
+      "version": "5b1e40f48da05af811a97d0cfce9f4fe3f274e0686f08104d6bb5bb33d7fe20f"
+    },
+    {
+      "slug": "utah-stream-cities",
+      "checkedAt": "2027-01-01T01:45:51.633Z",
+      "rss": true,
+      "version": "b798e6aa4975ce79ebfb026e6431c446395fc30222d8f943b8b377226061232e"
+    },
+    {
+      "slug": "maui-preschool-books",
+      "checkedAt": "2027-01-01T01:45:52.081Z",
+      "issue": "Primary publisher unavailable (robots, HTTP 503)"
+    }
+  ],
+  "feeds": [
+    {
+      "source": "press-news-colby-edu",
+      "url": "https://news.colby.edu/feed/",
+      "when": "2027-01-01T01:43:36.871Z",
+      "sha256": "fbb8ee69d02bbd5545b6baa7de6a940b2fa56feef60e2ff471214be279447470",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-news-uga-edu",
+      "url": "https://news.uga.edu/feed/",
+      "when": "2027-01-01T01:43:37.773Z",
+      "sha256": "368622908d7a0c151a37adf1de24ea249db6abb90660b70d4e93a77c72932781",
+      "items": 20,
+      "new": 0
+    },
+    {
+      "source": "press-news-exeter-ac-uk",
+      "url": "https://news.exeter.ac.uk/feed/",
+      "when": "2027-01-01T01:43:36.872Z",
+      "sha256": "68df08b15e623fa38b453271a49313a9ba3a6cc3cf1f4c4c47c07a6d72c5e7fe",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-ucf-edu",
+      "url": "https://www.ucf.edu/news/feed/",
+      "when": "2027-01-01T01:43:39.131Z",
+      "sha256": "6612699c3613528e459388f9087ea0b86b7533fe4b6dbca09b6f3109343a26eb",
+      "items": 10,
+      "new": 2
+    },
+    {
+      "source": "press-rochester-edu",
+      "url": "https://www.rochester.edu/newscenter/feed/",
+      "when": "2027-01-01T01:43:38.628Z",
+      "sha256": "78abc8238bdb335d5664538a8c47a9092cdd59136c7a4672b417d0a05ccb39de",
+      "items": 10,
+      "new": 1
+    },
+    {
+      "source": "press-hawaii-edu",
+      "url": "https://www.hawaii.edu/news/feed/",
+      "when": "2027-01-01T01:43:36.869Z",
+      "issue": "Primary publisher unavailable (robots, HTTP 503)"
+    },
+    {
+      "source": "press-beitberl-ac-il",
+      "url": "https://www.beitberl.ac.il/feed/",
+      "when": "2027-01-01T01:43:40.335Z",
+      "sha256": "82e260ca27a8b162a311a178e06fef421905d660f7c00e5f26f1a40971518f9a",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-bterezin-org-il",
+      "url": "https://bterezin.org.il/feed/",
+      "when": "2027-01-01T01:43:42.834Z",
+      "sha256": "1d392404979db4e1aee00fc3c98d800b8c7834274a146ae6816741f7afa472ef",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-isoc-org-il",
+      "url": "https://www.isoc.org.il/feed",
+      "when": "2027-01-01T01:43:44.170Z",
+      "sha256": "6fbee39163117cc6f0d54ab34c705b7016126a528cdb8b8b1da56318ecef68f3",
+      "items": 10,
+      "new": 2
+    },
+    {
+      "source": "press-l-w-ac-il",
+      "url": "https://www.l-w.ac.il/feed/",
+      "when": "2027-01-01T01:43:46.273Z",
+      "sha256": "94c7645b2a1ae6ce13071408933375f708e6ee755d2982f4f811311fdb5dd40c",
+      "items": 10,
+      "new": 1
+    },
+    {
+      "source": "press-achva-ac-il",
+      "url": "https://www.achva.ac.il/news/feed/",
+      "when": "2027-01-01T01:43:39.843Z",
+      "sha256": "6ab064b0bdba59efad7ba4693f3835b411a4f60d5702616fd9dff82aa2d40da9",
+      "items": 6,
+      "new": 4
+    },
+    {
+      "source": "press-netanya-ac-il",
+      "url": "https://www.netanya.ac.il/feed/",
+      "when": "2027-01-01T01:43:50.498Z",
+      "sha256": "cebc97109d6709045ec2de8fcd7a6d7b8ca27adc8503517a38ddcd4976c02f6d",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-mta-ac-il",
+      "url": "https://www.mta.ac.il/feed",
+      "when": "2027-01-01T01:43:50.058Z",
+      "sha256": "042ffd2ab163c2f0f49db93d2456d9cf3de91cd0129bb95500bb673b3f104807",
+      "items": 10,
+      "new": 1
+    },
+    {
+      "source": "press-noal-org-il",
+      "url": "https://noal.org.il/feed/",
+      "when": "2027-01-01T01:43:53.449Z",
+      "sha256": "9fd2aabd5cbfd2e44e9a88878e17eb092af2bb6466010daa21f7bd0115a0837e",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-heb-hartman-org-il",
+      "url": "https://heb.hartman.org.il/feed/",
+      "when": "2027-01-01T01:43:43.321Z",
+      "sha256": "dadfdc70cc09075cba73442fa54e4e6dfa5e012e835a76399ba670e494f154db",
+      "items": 10,
+      "new": 8
+    },
+    {
+      "source": "press-polisjerusalem-org",
+      "url": "https://www.polisjerusalem.org/feed/",
+      "when": "2027-01-01T01:43:53.881Z",
+      "sha256": "dfa678d05ad918f79dcce18299920c07d4c0c181afab15b9b1161876c8529416",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-nevzlincenter-huji-ac-il",
+      "url": "https://nevzlincenter.huji.ac.il/feed/",
+      "when": "2027-01-01T01:43:52.264Z",
+      "sha256": "35f40719328df48c5ffffc537520512c00de1274391fddab2741d2135b9550ae",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-rashi-org-il",
+      "url": "https://rashi.org.il/feed/",
+      "when": "2027-01-01T01:43:55.927Z",
+      "sha256": "eec844ab08fe27d82b94cc92e30bdcea02a54b3be652f987551ed86761edea8d",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-qsm-ac-il",
+      "url": "https://www.qsm.ac.il/feed/",
+      "when": "2027-01-01T01:43:55.585Z",
+      "sha256": "997563ed4d88f29102d8bc788b873b9a27789968df283642daf633ef16eeb11a",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-shenkar-ac-il",
+      "url": "https://www.shenkar.ac.il/feed/",
+      "when": "2027-01-01T01:43:57.385Z",
+      "sha256": "53509cf42781fffc00a3840f3a3aa8f96c931b500b7c70cf820c72f9ba7b8037",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-schechter-edu",
+      "url": "https://schechter.edu/feed/",
+      "when": "2027-01-01T01:43:57.207Z",
+      "sha256": "7e15e49d53a7e1c63c559b892a33426dd5c6c21fa138e494361a342e379c2659",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-talpiot-ac-il",
+      "url": "https://www.talpiot.ac.il/feed/",
+      "when": "2027-01-01T01:43:58.193Z",
+      "sha256": "63a544eeaedbadd8e01faf3936db97080db849b9852641622cb3e14b04e564ac",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-taubcenter-org-il",
+      "url": "https://www.taubcenter.org.il/feed/",
+      "when": "2027-01-01T01:43:59.134Z",
+      "sha256": "b8253bc9425f8784db7d2bf3341f541cf619805de77b15ecadeaa9e919cbecd4",
+      "items": 4,
+      "new": 0
+    },
+    {
+      "source": "press-vanleer-org-il",
+      "url": "https://www.vanleer.org.il/feed/",
+      "when": "2027-01-01T01:43:59.444Z",
+      "sha256": "b35513f5ece7628b8c762cbf06eaac50dbb4d9db21cc79936a084ee822e3981f",
+      "items": 10,
+      "new": 1
+    },
+    {
+      "source": "press-boisestate-edu",
+      "url": "https://www.boisestate.edu/news/feed/",
+      "when": "2027-01-01T01:44:03.768Z",
+      "sha256": "a83c231c7c10ca17f50e29785693d5797f1c15ad911c59142cb4d423dbef4972",
+      "items": 12,
+      "new": 0
+    },
+    {
+      "source": "press-w3-braude-ac-il",
+      "url": "https://w3.braude.ac.il/news/feed/",
+      "when": "2027-01-01T01:44:01.677Z",
+      "sha256": "76068cee6240b04daa22ebdb68d20d1faf04c1f215b5976f59b655e08861b83d",
+      "items": 10,
+      "new": 1
+    },
+    {
+      "source": "press-attheu-utah-edu",
+      "url": "https://attheu.utah.edu/feed/",
+      "when": "2027-01-01T01:44:03.719Z",
+      "sha256": "92f3646623fbf8c0ab5e0024c28543171f347691387886d5c38651c29385d289",
+      "items": 10,
+      "new": 2
+    },
+    {
+      "source": "press-news-berkeley-edu",
+      "url": "https://news.berkeley.edu/feed/",
+      "when": "2027-01-01T01:44:04.189Z",
+      "sha256": "841ae9d0e61d46c0a8fe2b259064d1653b212900ebcac0653274736ee5f62e36",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-news-ecu-edu",
+      "url": "https://news.ecu.edu/feed/",
+      "when": "2027-01-01T01:44:04.471Z",
+      "sha256": "195d34fa8c12347c71199f3cf312e373914431da40a2c4a1b95c803cd2f4b788",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-news-uwf-edu",
+      "url": "https://news.uwf.edu/feed/",
+      "when": "2027-01-01T01:44:05.232Z",
+      "sha256": "cdd7cca2fc37918f2fdcd21b2d58faa94d4161b6f7a4af021bba6893bff03791",
+      "items": 24,
+      "new": 0
+    },
+    {
+      "source": "press-news-clemson-edu",
+      "url": "https://news.clemson.edu/feed/",
+      "when": "2027-01-01T01:44:04.443Z",
+      "sha256": "c3604794ea7cfdd4e5a1fe40a3af5a96f99121b2d0842f52ab069b2269085cdf",
+      "items": 10,
+      "new": 1
+    },
+    {
+      "source": "press-news-fullerton-edu",
+      "url": "https://news.fullerton.edu/feed/",
+      "when": "2027-01-01T01:44:04.921Z",
+      "sha256": "39e9c0e2a6061d2396e049482433753f135f208c91444c05cd7d572a60f7a0cf",
+      "items": 50,
+      "new": 0
+    },
+    {
+      "source": "press-news-uwinnipeg-ca",
+      "url": "https://news.uwinnipeg.ca/feed/",
+      "when": "2027-01-01T01:44:06.147Z",
+      "sha256": "77fbeb082a547562147c764257535f6c9db47095eef3aa7e36dc3ea92f82b899",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-snexplores-org",
+      "url": "https://www.snexplores.org/feed",
+      "when": "2027-01-01T01:44:06.897Z",
+      "sha256": "633ff38ce7a52064d121f731e579f129a42e0c15c07552ab26de4a0ff4fc97c5",
+      "items": 20,
+      "new": 0
+    },
+    {
+      "source": "press-showme-missouri-edu",
+      "url": "https://showme.missouri.edu/feed/",
+      "when": "2027-01-01T01:44:06.454Z",
+      "sha256": "f94eb01427239ac826fdc290a11bae3912139aceaf8b5283afecb8d5e7b68c2e",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-societyforscience-org",
+      "url": "https://www.societyforscience.org/feed/",
+      "when": "2027-01-01T01:44:07.234Z",
+      "sha256": "7feccb69aba3d37c263c966cfd6e095ddff54c0f420dbe8c64b3f36a4567fd51",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-source-washu-edu",
+      "url": "https://source.washu.edu/feed/",
+      "when": "2027-01-01T01:44:07.477Z",
+      "sha256": "53ccd5d319dff0350b2a49a0e882d406cdfeb5fd2565cab3c35fdb56c999f61c",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-today-marquette-edu",
+      "url": "https://today.marquette.edu/feed/",
+      "when": "2027-01-01T01:44:07.492Z",
+      "sha256": "9261b32da08ca2a99a9b71f6526bc079c9569f9c15e5080f61ea18f09b5fe4bf",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-uncg-edu",
+      "url": "https://www.uncg.edu/feed/",
+      "when": "2027-01-01T01:44:08.077Z",
+      "sha256": "eacda1b9327380cf6cc02e38c3ac84ffdf63f75270390f5d71810b4b88a2c81a",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-unc-edu",
+      "url": "https://www.unc.edu/feed/",
+      "when": "2027-01-01T01:44:08.012Z",
+      "sha256": "db68c04a93fce1d319350a0671fb51b13d07bc8de6cad533e96f31c4d0ab7a0d",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-today-usc-edu",
+      "url": "https://today.usc.edu/feed/",
+      "when": "2027-01-01T01:44:07.709Z",
+      "sha256": "98a196d630597ef1e3313d2a0ab8d0cc1d40e9d744c4142edc95732e0dd76b48",
+      "items": 20,
+      "new": 4
+    },
+    {
+      "source": "press-chagim-org-il",
+      "url": "https://www.chagim.org.il/blog-feed.xml",
+      "when": "2027-01-01T01:44:09.173Z",
+      "sha256": "a87c52a0434438ffa34fc8eda10dc6e313d72d8d337d306c58c564d04eb9a3df",
+      "items": 20,
+      "new": 0
+    },
+    {
+      "source": "press-yorku-ca",
+      "url": "https://www.yorku.ca/yfile/feed/",
+      "when": "2027-01-01T01:44:08.840Z",
+      "sha256": "81a56aec5e65eebc5d8f58975af27bcdfa4171bf511bd46598c9ba028b8b7e3b",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-hechingerreport-org",
+      "url": "https://hechingerreport.org/feed/",
+      "when": "2027-01-01T01:44:10.006Z",
+      "sha256": "4c841e9f006c3208b1a006961e2b477a48c0c2720cdb2b284df2fc4495c28bf8",
+      "items": 10,
+      "new": 1
+    },
+    {
+      "source": "press-blogs-loc-gov",
+      "url": "https://blogs.loc.gov/teachers/feed/",
+      "when": "2027-01-01T01:44:10.555Z",
+      "sha256": "baff2c6898104d958b4b846bcdd8804373064927e010cdbd34cbf4dc5033b74f",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-adssc-org",
+      "url": "https://www.adssc.org/feed/",
+      "when": "2027-01-01T01:44:11.061Z",
+      "sha256": "f5a98aa4207d14f5fe56bd83ee9fbb5be72451beaa8a9939d86978cd59526c8d",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-uwm-edu",
+      "url": "https://uwm.edu/news/feed/",
+      "when": "2027-01-01T01:44:08.617Z",
+      "sha256": "0f193045971003d405130ac4439b6d2e3d1e317a754b3db6d99e2b45428fa245",
+      "items": 10,
+      "new": 7
+    },
+    {
+      "source": "press-pisgatlv-co-il",
+      "url": "https://www.pisgatlv.co.il/feed/",
+      "when": "2027-01-01T01:44:13.268Z",
+      "sha256": "fd831417e3b064660da16f2ca998d9e7a7838f41e490f844455c4af822af5c20",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-cee-technion-ac-il",
+      "url": "https://cee.technion.ac.il/feed/",
+      "when": "2027-01-01T01:44:13.962Z",
+      "sha256": "9801ed149a76ed65e40f598090ac1269f85102ef91dcf51a358e35bdf0e8d99d",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-americanfolkloresociety-org",
+      "url": "https://americanfolkloresociety.org/feed/",
+      "when": "2027-01-01T01:44:16.094Z",
+      "sha256": "770aef429d7b5c7703a57d31ffabac54bb04fc4b0dbe0c15bf70bde648dba771",
+      "items": 15,
+      "new": 0
+    },
+    {
+      "source": "press-leedsunilibrary-wordpress-com",
+      "url": "https://leedsunilibrary.wordpress.com/feed/",
+      "when": "2027-01-01T01:44:16.517Z",
+      "sha256": "53f65627d272b5855a91809a02926e4cd203fc4a42965cab36d5287ee17fd586",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-update-lib-berkeley-edu",
+      "url": "https://update.lib.berkeley.edu/feed/",
+      "when": "2027-01-01T01:44:16.368Z",
+      "sha256": "8d2716048348235d0e8b16379fcddc7a410f54f17574ac03a8adbfc2e27f1faa",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-khanacademy-blog",
+      "url": "https://blog.khanacademy.org/feed/",
+      "when": "2027-01-01T01:44:17.286Z",
+      "sha256": "40e6ac8f5d9a1b40d918a64e651099d25092787ff9fab904a82ebe39e5413fc2",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-ort-org-il",
+      "url": "https://www.ort.org.il/feed/",
+      "when": "2027-01-01T01:44:18.031Z",
+      "issue": "Primary publisher unavailable (robots, HTTP 473)"
+    },
+    {
+      "source": "press-blogs-library-duke-edu",
+      "url": "https://blogs.library.duke.edu/rubenstein/feed/",
+      "when": "2027-01-01T01:44:16.783Z",
+      "sha256": "8d23d88957b2397983f64dd99ebdd7dcaf9d311f5a7a0c459d0b4dcd0021056d",
+      "items": 10,
+      "new": 0
+    },
+    {
+      "source": "press-teva-org-il",
+      "url": "https://www.teva.org.il/feed",
+      "when": "2027-01-01T01:44:19.325Z",
+      "sha256": "5f1aef9fa1d370bbb83f1bf133467af5e44239a0f8174a1765d9a2c9fb61c79d",
+      "items": 10,
+      "new": 2
+    },
+    {
+      "source": "press-edu-haifa-ac-il",
+      "url": "https://edu.haifa.ac.il/feed/",
+      "when": "2027-01-01T01:44:10.689Z",
+      "sha256": "be4fa212783c57927a42a88197294f8176e4c684107387d34bdcc52106a8886b",
+      "items": 10,
+      "new": 1
+    }
+  ],
+  "leads": [
+    {
+      "key": "ces",
+      "url": "https://www.ces.tech/",
+      "at": "2027-01-01T01:48:26.401Z",
+      "sha256": "70368ab9e1c5897f2b3a24f0d8bfdf34575d72d246c5155c9ac37019968925e2",
+      "title": "CES - The Most Powerful Tech Event in the World"
+    },
+    {
+      "key": "clemson",
+      "url": "https://www.clemson.edu/emerituscollege/about/history.html",
+      "at": "2027-01-01T01:48:27.239Z",
+      "sha256": "a451bf81ade6192793a744abc0ecfac760012ad441eba225cd01a8c445cc004c",
+      "title": "History"
+    },
+    {
+      "key": "observatory",
+      "url": "https://www.nsf.gov/news/arecibo-observatorys-305-meter-telescope-collapses",
+      "at": "2027-01-01T01:48:28.344Z",
+      "issue": "No article"
+    },
+    {
+      "key": "nsf",
+      "url": "https://www.nsf.gov/geo/arecibo",
+      "at": "2027-01-01T01:48:29.792Z",
+      "issue": "No article"
+    },
+    {
+      "key": "usc",
+      "url": "https://today.usc.edu/new-usc-doctorate-prepares-geospatial-professionals-for-executive-leadership/",
+      "at": "2027-01-01T01:48:31.108Z",
+      "issue": "fetch failed"
+    }
+  ],
+  "usableIsraelTrends": 9,
+  "candidates": [
+    {
+      "source": "press-ucf-edu",
+      "url": "https://www.ucf.edu/news/tomorrows-world-today-ucf-showcases-the-future-of-ai-healthy-aging-at-ces-2027/",
+      "announcedAt": "2026-12-30T14:49:18.000Z",
+      "when": "2027-01-01T01:43:39.497Z",
+      "trend": 0,
+      "verified": true,
+      "sha256": "447d0e8beefd682c84b04b71eac03c1034e2a494898129e21ae31bc82b69d3db"
+    },
+    {
+      "source": "press-ucf-edu",
+      "url": "https://www.ucf.edu/news/ucf-football-scores-big-bowl-win-over-minnesota/",
+      "announcedAt": "2026-12-27T16:13:00.000Z",
+      "when": "2027-01-01T01:43:39.705Z",
+      "trend": 0,
+      "verified": true,
+      "sha256": "1d036e696e6cb03406f516b286b95c04a9c12a3d316f0f9d8ccc5465db166c00"
+    },
+    {
+      "source": "press-rochester-edu",
+      "url": "https://www.rochester.edu/newscenter/advancing-our-mission-through-academic-excellence/",
+      "announcedAt": "2026-12-30T22:53:28.000Z",
+      "when": "2027-01-01T01:43:39.802Z",
+      "trend": 0,
+      "verified": true,
+      "sha256": "a6bb95fd9c869835b2a55dd9a6fbbfcd6d9afc7cf05b39d1f22bf79fcfea4905"
+    },
+    {
+      "source": "press-achva-ac-il",
+      "url": "https://www.achva.ac.il/article/%d7%9b%d7%a9%d7%94%d7%9e%d7%93%d7%a2-%d7%94%d7%95%d7%a4%d7%9a-%d7%a8%d7%a2%d7%9c%d7%9f-%d7%9e%d7%94%d7%98%d7%91%d7%a2-%d7%9c%d7%a4%d7%99%d7%aa%d7%a8%d7%95%d7%9f-%d7%9c%d7%9e%d7%99%d7%92%d7%a8%d7%a0/",
+      "announcedAt": "2026-12-31T07:39:40.000Z",
+      "when": "2027-01-01T01:43:42.513Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "published timestamp mismatch",
+      "sha256": "be9d557b8c67fee5b2f5afeebde93367ac616603baad2bc5c286c8a92219d37b"
+    },
+    {
+      "source": "press-achva-ac-il",
+      "url": "https://www.achva.ac.il/article/%d7%90%d7%9d-%d7%90%d7%9b%d7%a4%d7%aa-%d7%9c%d7%a0%d7%95-%d7%9e%d7%94%d7%a1%d7%91%d7%99%d7%91%d7%94-%d7%90%d7%96-%d7%9c%d7%9e%d7%94-%d7%90%d7%a0%d7%97%d7%a0%d7%95-%d7%9c%d7%90-%d7%a9%d7%95%d7%9e/",
+      "announcedAt": "2026-12-30T10:52:07.000Z",
+      "when": "2027-01-01T01:43:43.969Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "published timestamp mismatch",
+      "sha256": "6b2f4d8d91b38be0aff477dbd06c25817f61c265723881d2ef996bdc40ff3ad4"
+    },
+    {
+      "source": "press-heb-hartman-org-il",
+      "url": "https://heb.hartman.org.il/weekly-portion-shmot-2/",
+      "announcedAt": "2026-12-31T12:38:11.000Z",
+      "when": "2027-01-01T01:43:44.788Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "primary page lacks article markup",
+      "sha256": "ac4d6ae73d33c5bb4f0e3941ccc5568b7234f2ad246630536e58ffb939d0c031"
+    },
+    {
+      "source": "press-isoc-org-il",
+      "url": "https://www.isoc.org.il/research/isoc-positions/digital-identity-strategy-response",
+      "announcedAt": "2026-12-30T15:58:47.000Z",
+      "when": "2027-01-01T01:43:44.796Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "published timestamp mismatch",
+      "sha256": "d54f120684e5cf55aee75d0722c4be7dfcc69b718d6100d23ed3055f28243bd2"
+    },
+    {
+      "source": "press-isoc-org-il",
+      "url": "https://www.isoc.org.il/regulation-digital-services/israel/meta-whatsapp-ai-agents",
+      "announcedAt": "2026-12-30T15:32:15.000Z",
+      "when": "2027-01-01T01:43:45.767Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "published timestamp mismatch",
+      "sha256": "3cf428ac9695eca4e3b53a5dfe127142b9cbd3c8a5935b381536a822bb0d3e7f"
+    },
+    {
+      "source": "press-achva-ac-il",
+      "url": "https://www.achva.ac.il/article/%d7%90%d7%97%d7%a8%d7%99-%d7%94-7-%d7%91%d7%90%d7%95%d7%a7%d7%98%d7%95%d7%91%d7%a8-%d7%9e%d7%99-%d7%9e%d7%98%d7%a4%d7%9c-%d7%91%d7%9e%d7%98%d7%a4%d7%9c%d7%99%d7%9d/",
+      "announcedAt": "2026-12-30T10:20:27.000Z",
+      "when": "2027-01-01T01:43:46.095Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "published timestamp mismatch",
+      "sha256": "a79fbdff80694357c3916da99b79415ac4f9c5d2d3785f922b9f07aa57a54f86"
+    },
+    {
+      "source": "press-heb-hartman-org-il",
+      "url": "https://heb.hartman.org.il/holiness-and-law-96/",
+      "announcedAt": "2026-12-31T07:00:05.000Z",
+      "when": "2027-01-01T01:43:46.540Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "primary page lacks article markup",
+      "sha256": "def6fe3b04f6e1bb4824310949a31d90ea34e106f389aef14adb69c732cdceb3"
+    },
+    {
+      "source": "press-heb-hartman-org-il",
+      "url": "https://heb.hartman.org.il/lemaan-151/",
+      "announcedAt": "2026-12-30T10:27:07.000Z",
+      "when": "2027-01-01T01:43:47.894Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "primary page lacks article markup",
+      "sha256": "273307a8ab7a02b0d6afc259c0ba903382b324038cebf9c585768ef89cee416e"
+    },
+    {
+      "source": "press-l-w-ac-il",
+      "url": "https://www.l-w.ac.il/center/articles-security/%d7%94%d7%a9%d7%91%d7%aa-%d7%a9%d7%91%d7%94-%d7%94%d7%90%d7%99%d7%95%d7%9d-%d7%9c%d7%90-%d7%94%d7%aa%d7%9e%d7%9e%d7%a9-%d7%90%d7%91%d7%9c-%d7%94%d7%90%d7%96%d7%94%d7%a8%d7%94-%d7%a0%d7%a9%d7%90%d7%a8/",
+      "announcedAt": "2026-12-30T08:24:47.000Z",
+      "when": "2027-01-01T01:43:48.142Z",
+      "trend": 0,
+      "verified": true,
+      "sha256": "da4d2f7c97cf4342ee12859b93338f9770d8abe6a65b41aff61c28aade6103be"
+    },
+    {
+      "source": "press-achva-ac-il",
+      "url": "https://www.achva.ac.il/article/%d7%90%d7%a8%d7%91%d7%a2-%d7%93%d7%a8%d7%9b%d7%99%d7%9d-%d7%9c%d7%94%d7%97%d7%96%d7%99%d7%a7-%d7%91%d7%aa%d7%97%d7%95%d7%a9%d7%aa-%d7%9e%d7%a9%d7%9e%d7%a2%d7%95%d7%aa-%d7%90%d7%99%d7%96%d7%95-%d7%9e/",
+      "announcedAt": "2026-12-29T13:54:11.000Z",
+      "when": "2027-01-01T01:43:48.161Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "published timestamp mismatch",
+      "sha256": "a8a9891d81d471b1ae60abaa51c30c7afcd0d97d49e72a7447874d97e83ace15"
+    },
+    {
+      "source": "press-heb-hartman-org-il",
+      "url": "https://heb.hartman.org.il/poison-streets/",
+      "announcedAt": "2026-12-29T13:36:58.000Z",
+      "when": "2027-01-01T01:43:49.235Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "primary page lacks article markup",
+      "sha256": "9b6448376a3a86d4ede0681ffa2336e282b96d9170e6363c182cd1a1af0c6dce"
+    },
+    {
+      "source": "press-heb-hartman-org-il",
+      "url": "https://heb.hartman.org.il/constructive-disagreement/",
+      "announcedAt": "2026-12-28T14:10:24.000Z",
+      "when": "2027-01-01T01:43:50.457Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "primary page lacks article markup",
+      "sha256": "c7212fe02e5849a47d874c64539cc74aec40d1189be9054ca1ced1e17fceab0a"
+    },
+    {
+      "source": "press-heb-hartman-org-il",
+      "url": "https://heb.hartman.org.il/danger-halachah/",
+      "announcedAt": "2026-12-27T15:18:13.000Z",
+      "when": "2027-01-01T01:43:51.729Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "primary page lacks article markup",
+      "sha256": "cc5c9e640bf7ffb5ee92bb5b5bce68d20e00fd6ade991c1d40d1868ad8a7ba64"
+    },
+    {
+      "source": "press-mta-ac-il",
+      "url": "https://www.mta.ac.il/psychological_tests",
+      "announcedAt": "2026-12-28T12:18:17.000Z",
+      "when": "2027-01-01T01:43:52.355Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "canonical mismatch",
+      "sha256": "aa560da5eb8e97302ffc15593f122f8034c99a492bfb314a7218f8d4d3068611"
+    },
+    {
+      "source": "press-heb-hartman-org-il",
+      "url": "https://heb.hartman.org.il/emun-maasim/",
+      "announcedAt": "2026-12-27T08:05:08.000Z",
+      "when": "2027-01-01T01:43:53.103Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "primary page lacks article markup",
+      "sha256": "3a04b178bf395fab953c233b040c8b19397b52bcffec2f7f4a89b0af8da37c73"
+    },
+    {
+      "source": "press-heb-hartman-org-il",
+      "url": "https://heb.hartman.org.il/molad-zehut/",
+      "announcedAt": "2026-12-27T08:04:03.000Z",
+      "when": "2027-01-01T01:43:54.334Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "primary page lacks article markup",
+      "sha256": "9e76da6e27a0852dd8fde76b2eb4416dc12f6aa2847b9a18fa305fac6a180262"
+    },
+    {
+      "source": "press-vanleer-org-il",
+      "url": "https://www.vanleer.org.il/%d7%9e%d7%90%d7%9e%d7%a8/%d7%98%d7%95%d7%a4-10-%d7%a9%d7%9c-%d7%9e%d7%9b%d7%95%d7%9f-%d7%95%d7%9f-%d7%9c%d7%99%d7%a8-%d7%9c%d7%a9%d7%a0%d7%aa-2026/",
+      "announcedAt": "2026-12-28T09:39:44.000Z",
+      "when": "2027-01-01T01:44:02.890Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "primary page lacks article markup",
+      "sha256": "1905778361c8909803c41bc8db802276d597fb9f001abba90efdd4a4505503ab"
+    },
+    {
+      "source": "press-w3-braude-ac-il",
+      "url": "https://w3.braude.ac.il/news/porshim-2026/",
+      "announcedAt": "2026-12-30T13:00:55.000Z",
+      "when": "2027-01-01T01:44:03.594Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "primary page lacks article markup",
+      "sha256": "7da402c68b810cff35677c9c1c5416601525f4956967502f928ab1b212c8cdd4"
+    },
+    {
+      "source": "press-attheu-utah-edu",
+      "url": "https://attheu.utah.edu/science-technology/could-methane-eating-microbes-launch-a-new-biotech-industry/",
+      "announcedAt": "2026-12-28T23:07:41.000Z",
+      "when": "2027-01-01T01:44:04.084Z",
+      "trend": 0,
+      "verified": true,
+      "sha256": "19c29237fa7c7cac05b020e57dc42ae1cb80e77e5be6f881c9d18a8db24627fc"
+    },
+    {
+      "source": "press-attheu-utah-edu",
+      "url": "https://attheu.utah.edu/facultystaff/humans-of-the-u-moises-santiago-gonzalez/",
+      "announcedAt": "2026-12-28T21:00:39.000Z",
+      "when": "2027-01-01T01:44:04.282Z",
+      "trend": 0,
+      "verified": true,
+      "sha256": "2375ed84ebdad0699be52571ab60820cc37b245a13c396d120d4ba09c7198833"
+    },
+    {
+      "source": "press-news-clemson-edu",
+      "url": "https://news.clemson.edu/a-giant-both-in-and-of-clemson-history-dr-jerome-vincent-jerry-reel/",
+      "announcedAt": "2026-12-28T00:30:36.000Z",
+      "when": "2027-01-01T01:44:05.666Z",
+      "trend": 0,
+      "verified": true,
+      "sha256": "e1d78d76b88f63bf65888d99ae3418bf66de0690f97d114fb5f98f7c525924e4"
+    },
+    {
+      "source": "press-today-usc-edu",
+      "url": "https://today.usc.edu/new-years-eve-celebrates-st-silvester-4th-century-pope-whose-legend-shaped-ideas-of-church-and-state-2/",
+      "announcedAt": "2026-12-31T08:05:00.000Z",
+      "when": "2027-01-01T01:44:07.989Z",
+      "trend": 0,
+      "issue": "fetch failed"
+    },
+    {
+      "source": "press-today-usc-edu",
+      "url": "https://today.usc.edu/new-usc-doctorate-prepares-geospatial-professionals-for-executive-leadership/",
+      "announcedAt": "2026-12-30T08:05:00.000Z",
+      "when": "2027-01-01T01:44:08.130Z",
+      "trend": 0,
+      "issue": "fetch failed"
+    },
+    {
+      "source": "press-today-usc-edu",
+      "url": "https://today.usc.edu/aim-high-the-two-word-lesson-that-sparked-a-usc-executive-mba-students-next-venture/",
+      "announcedAt": "2026-12-29T08:05:00.000Z",
+      "when": "2027-01-01T01:44:08.669Z",
+      "trend": 0,
+      "issue": "fetch failed"
+    },
+    {
+      "source": "press-today-usc-edu",
+      "url": "https://today.usc.edu/the-route-66-centennial-from-road-trips-to-economic-shifts/",
+      "announcedAt": "2026-12-28T08:05:00.000Z",
+      "when": "2027-01-01T01:44:09.061Z",
+      "trend": 0,
+      "issue": "fetch failed"
+    },
+    {
+      "source": "press-uwm-edu",
+      "url": "https://uwm.edu/news/uwm-professor-speaks-on-the-collapse-of-one-of-the-worlds-greatest-telescopes/",
+      "announcedAt": "2026-12-30T15:17:10.000Z",
+      "when": "2027-01-01T01:44:09.662Z",
+      "trend": 0,
+      "verified": true,
+      "sha256": "d87fb66a2879fa904a35784472698afdb71602cb0f57b8dadd9b3415de2f4935"
+    },
+    {
+      "source": "press-hechingerreport-org",
+      "url": "https://hechingerreport.org/head-start-faces-trump-administration-overhaul/",
+      "announcedAt": "2026-12-30T06:00:00.000Z",
+      "when": "2027-01-01T01:44:10.381Z",
+      "trend": 0,
+      "verified": true,
+      "sha256": "e941567ac6594f2976e6730cc12cbc6575e1cec00e6dccd86c85170e3795fc56"
+    },
+    {
+      "source": "press-uwm-edu",
+      "url": "https://uwm.edu/news/director-of-uwms-psychological-and-brain-sciences-clinic-talks-about-raising-youth-in-body-positivity/",
+      "announcedAt": "2026-12-30T15:16:35.000Z",
+      "when": "2027-01-01T01:44:10.459Z",
+      "trend": 0,
+      "verified": true,
+      "sha256": "887cda3dc83a688ac1f736afc4ea03fc8d2572f4d95ed70151ac534e132157f3"
+    },
+    {
+      "source": "press-uwm-edu",
+      "url": "https://uwm.edu/news/uwm-mens-basketball-coach-talks-about-freshman-player-who-has-received-multiple-national-recognitions/",
+      "announcedAt": "2026-12-30T15:15:28.000Z",
+      "when": "2027-01-01T01:44:11.057Z",
+      "trend": 0,
+      "verified": true,
+      "sha256": "30f5dc954b97265d74cff5aeafa63d434f45934316cf6b940c9df354dfc0c671"
+    },
+    {
+      "source": "press-uwm-edu",
+      "url": "https://uwm.edu/news/office-of-research-search-and-screen-committee-12-30-2026/",
+      "announcedAt": "2026-12-30T00:00:00.000Z",
+      "when": "2027-01-01T01:44:11.758Z",
+      "trend": 0,
+      "verified": true,
+      "sha256": "f362ae36cf30b615ea3e326d9be297fe9b6f335e376962e5dfcc09e828b6ff1c"
+    },
+    {
+      "source": "press-uwm-edu",
+      "url": "https://uwm.edu/news/doctor-of-physical-therapy-program-12-30-2026/",
+      "announcedAt": "2026-12-30T00:00:00.000Z",
+      "when": "2027-01-01T01:44:12.285Z",
+      "trend": 0,
+      "verified": true,
+      "sha256": "7a986b7c93126b09ae55f5cf30f46e6f26a176b9df973a5e888e62cce1fa60da"
+    },
+    {
+      "source": "press-uwm-edu",
+      "url": "https://uwm.edu/news/associate-lecturer-at-uwm-talks-about-new-documentary-about-the-underground-railroad-in-wisconsin/",
+      "announcedAt": "2026-12-29T13:11:45.000Z",
+      "when": "2027-01-01T01:44:12.879Z",
+      "trend": 0,
+      "verified": true,
+      "sha256": "aefa115921427740cee2f277cae96cfedd49475a6e31a2f3d2082df3bc7e7ad1"
+    },
+    {
+      "source": "press-uwm-edu",
+      "url": "https://uwm.edu/news/uwm-alum-announces-she-will-run-for-a-beloit-city-council-seat/",
+      "announcedAt": "2026-12-29T13:11:13.000Z",
+      "when": "2027-01-01T01:44:13.392Z",
+      "trend": 0,
+      "verified": true,
+      "sha256": "3da59dc4757fc0d2c1fa59aa3ee9a2e48905f552e7c0b6002c4ebd654242f8c3"
+    },
+    {
+      "source": "press-edu-haifa-ac-il",
+      "url": "https://edu.haifa.ac.il/%d7%9e%d7%a9%d7%a8%d7%95%d7%aa-%d7%91%d7%91%d7%99%d7%aa-%d7%94%d7%97%d7%99%d7%a0%d7%95%d7%9a-%d7%a7%d7%a9%d7%aa-%d7%9b%d7%a4%d7%a8-%d7%95%d7%a8%d7%93%d7%99%d7%9d/",
+      "announcedAt": "2026-12-30T05:31:17.000Z",
+      "when": "2027-01-01T01:44:15.729Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "primary page lacks article markup",
+      "sha256": "21dfaac24acaa26fb004e30b5e39203e13232964f5aef19baa74d2d021da47b5"
+    },
+    {
+      "source": "press-teva-org-il",
+      "url": "https://www.teva.org.il/news/open-land/877210",
+      "announcedAt": "2026-12-31T08:22:37.000Z",
+      "when": "2027-01-01T01:44:20.966Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "headline mismatch",
+      "sha256": "9cb3d08b44b11e946527de87548c752146eeb30f5863c96999784f516f33ae98"
+    },
+    {
+      "source": "press-teva-org-il",
+      "url": "https://www.teva.org.il/news/opinion/876857",
+      "announcedAt": "2026-12-28T04:50:47.000Z",
+      "when": "2027-01-01T01:44:21.943Z",
+      "trend": 0,
+      "verified": false,
+      "issue": "headline mismatch",
+      "sha256": "cc601ee50a696230e2cd1cb483690c254f39fc22070d10496fc3b031bc2d2819"
+    }
+  ]
+}
