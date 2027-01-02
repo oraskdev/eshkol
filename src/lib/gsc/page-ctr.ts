@@ -2,7 +2,7 @@ import type { Row } from "./opportunities";
 
 // Each 28-day page request groups by page only. A duplicate key would
 // make the paired rate ambiguous. Keep neither observation in that case.
-function uniquePages(rows: Row[]) {
+export function uniquePages(rows: Row[]) {
   const pages = new Map<string, Row | null>();
   for (const row of rows) {
     if (!row.page) continue;

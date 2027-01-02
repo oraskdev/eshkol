@@ -39,6 +39,7 @@ import { FractionLines } from "@/components/learning/FractionLines";
 import { TimeIntervals } from "@/components/learning/TimeIntervals";
 import { MeasureLab } from "@/components/learning/MeasureLab";
 import { LengthExplorer } from "@/components/learning/LengthExplorer";
+import { ArabicClock } from "@/components/learning/ArabicClock";
 import { ClockReading } from "@/components/learning/ClockReading";
 import { scaledGraph } from "@/lib/learning/scaled-graphs";
 import { ScaledGraph } from "@/components/learning/ScaledGraph";
@@ -186,6 +187,12 @@ export default async function ResourcePage({ params }: Props) {
         </p>
         <h1>{isolateMath(r.title)}</h1>
         <p>{isolateMath(r.intro)}</p>
+        {r.slug === "ar-24-hour-clock-afternoon" && (
+          <>
+            {relatedSheets.length > 0 && <p><a href="#lesson-sheets">انتقل إلى أوراق العمل للطباعة</a></p>}
+            <ArabicClock />
+          </>
+        )}
         {(Object.hasOwn(primaryMath, r.slug) || Object.hasOwn(upperMath, r.slug) || Object.hasOwn(computational, r.slug) || Object.hasOwn(applied, r.slug)) && <p><a href="#worked-explanation">לדוגמה פתורה בשלושה שלבים</a></p>}
         {englishExample && <p><a href="#worked-explanation">{practiceLabels[englishExample.lang ?? "he"].jump}</a></p>}
         {rounds && <RussianPlay rounds={rounds} />}
@@ -412,7 +419,7 @@ export default async function ResourcePage({ params }: Props) {
         {relatedCalculator && <p><Link href={"/tools/"+relatedCalculator.slug}>{relatedCalculator.title} ←</Link></p>}
         {r.slug === "volume-displacement" && <p><Link href="/learn/floating-solid-with-sinker">איך מודדים חפץ שנשאר על פני המים?</Link></p>}
         {r.slug === "floating-solid-with-sinker" && <p><Link href="/learn/floating-boat-payload">לניסוי המשך: כמה מטען תישא סירת דגם?</Link></p>}
-        {!earlyMathSource && <DataCitation slug={r.slug} />}
+        {!earlyMathSource && <DataCitation slug={r.slug} lang={r.lang} />}
         {r.slug === "memory-board-evidence" && (
           <p>
             <Link href="/games/garden-memory-pairs">
@@ -443,7 +450,7 @@ export default async function ResourcePage({ params }: Props) {
           </section>
         )}
         {relatedSheets.length > 0 && (
-          <section>
+          <section id="lesson-sheets">
             <h2>{t("תרגול על דף")}</h2>
             <ul>
               {relatedSheets.map((w) => (

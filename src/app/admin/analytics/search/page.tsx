@@ -1,5 +1,6 @@
 import { SearchTrend } from "./SearchTrend";
 import { PageCtr } from "./PageCtr";
+import { Visibility } from "./Visibility";
 import Link from "next/link";
 import { requireZone } from "@/lib/auth/session";
 import { prisma } from "@/lib/db";
@@ -123,6 +124,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ i
         <SearchTrend window={data.windows.current} daily={view.daily} />
       </Panel>
 
+      <Visibility weeks={view.weeks} visibility={view.visibility} />
       <PageCtr report={view.pageCtr} />
 
       <Panel title="הזדמנויות לשיפור בתוצאות החיפוש">
