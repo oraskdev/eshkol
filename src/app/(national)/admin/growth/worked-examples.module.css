@@ -1,0 +1,23 @@
+.report { margin-block: 1.5rem; overflow-wrap: anywhere; }
+.report summary, .report button { cursor: pointer; font-weight: 700; padding-block: .8rem; }
+.report :focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+.filters, .results { display: grid; gap: .8rem; margin-block: 1rem; padding: 0; }
+.filters label, .results li { display: grid; gap: .4rem; min-width: 0; }
+.filters input, .filters select, .report button {
+  font: inherit;
+  min-height: 44px;
+  min-width: 0;
+  max-width: 100%;
+  border: 1px solid currentColor;
+  border-radius: .55rem;
+  padding: .45rem;
+  background: transparent;
+  color: inherit;
+}
+.filters option { background: Canvas; color: CanvasText; }
+.results li { border-inline-start: 3px solid currentColor; padding-inline-start: .8rem; }
+.results a { width: fit-content; padding-block: .5rem; text-decoration: underline; }
+@media (min-width: 850px) {
+  .filters { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .results { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
