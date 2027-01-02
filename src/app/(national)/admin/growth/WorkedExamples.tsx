@@ -1,0 +1,57 @@
+"use client";
+
+import { useState } from "react";
+import type { ExampleSummary } from "@/lib/growth/worked-examples";
+import styles from "./worked-examples.module.css";
+
+const languages = { he: "עברית", ar: "ערבית", ru: "רוסית" };
+const size = 8;
+
+export function WorkedExamples({ summary }: { summary: ExampleSummary }) {
+  const [term, setTerm] = useState("");
+  const [language, setLanguage] = useState("");
+  const [band, setBand] = useState("");
+  const [onlyGaps, setOnlyGaps] = useState(true);
+  const [limit, setLimit] = useState(size);
+  const rows = summary?.rows ?? [];
+  const bands = [...new Set(rows.map(r => r.band))].sort((a,b) => a.localeCompare(b,"he"));
+  const matches = rows.filter(r => (!onlyGaps || r.missing > 0) &&
+    (!band || r.band === band) && (!language || r.lang === language) &&
+    r.subject.toLowerCase().includes(term.trim().toLowerCase()));
+  const missing = matches.reduce((n, row) => n + row.missing, 0);
+  return <section id="worked-examples" className={styles.report} aria-labelledby="examples-heading">
+    <h3 id="examples-heading">דוגמאות פתורות בספריית השיעורים</h3>
+    {!summary ? <p>נתוני הדוגמאות הפתורות אינם זמינים כעת.</p> : <>
+      <p>ב־{summary.worked} מתוך {summary.total} שיעורים יש דוגמה עם שלבי פתרון ובדיקה עצמית. ב־{summary.missing} שיעורים חסר החלק הזה.</p>
+      <p className="growth-muted">כל כתובת בקטלוג הנוכחי נספרת פעם אחת לפי קבוצת הגיל שפורסמה ושפת ההסבר. המספרים מתארים את התוכן ואינם מעידים על ביקוש או על הישגים.</p>
+      <details>
+        <summary>איתור שיעורים לבדיקה וייצוא נתונים</summary>
+        <div className={styles.filters}>
+          <label>חיפוש מקצוע<input type="search" value={term} onChange={e => {setTerm(e.target.value); setLimit(size);}}/></label>
+          <label>קבוצת גיל<select value={band} onChange={e => {setBand(e.target.value); setLimit(size);}}>
+            <option value="">כל הגילים</option>
+            {bands.map(b => <option key={b}>{b}</option>)}
+          </select></label>
+          <label>שפת ההסבר<select value={language} onChange={e => {setLanguage(e.target.value); setLimit(size);}}>
+            <option value="">כל השפות</option>
+            {Object.entries(languages).map(([k,v]) => <option key={k} value={k}>{v}</option>)}
+          </select></label>
+        </div>
+        <label><input type="checkbox" checked={onlyGaps} onChange={e => {setOnlyGaps(e.target.checked); setLimit(size);}}/> רק קבוצות שחסרות בהן דוגמאות</label>
+        <p role="status">{matches.length ? `נמצאו ${matches.length} קבוצות ובהן ${missing} שיעורים ללא דוגמה פתורה.` : "לא נמצאו קבוצות בסינון הזה. אפשר לשנות את הסינון."}</p>
+        <ul className={styles.results}>
+          {matches.slice(0,limit).map(r => <li key={r.sample}>
+            <strong>{r.subject} · {r.band} · {languages[r.lang]}</strong>
+            <span>עם דוגמה {r.worked} מתוך {r.total} · ללא דוגמה {r.missing}</span>
+            <a href={"/learn/" + r.sample + (r.missing ? "" : "#worked-explanation")}
+              aria-label={`${r.missing ? "שיעור ללא דוגמה" : "דוגמה פתורה"} · ${r.subject} · ${r.band} · ${languages[r.lang]}`}>
+              {r.missing ? "שיעור ללא דוגמה" : "דוגמה פתורה"}
+            </a>
+          </li>)}
+        </ul>
+        {limit < matches.length && <button type="button" onClick={() => setLimit(limit + size)}>הצגת קבוצות נוספות</button>}
+        <p><a href="/admin/growth/export?report=worked-examples">הורדת CSV של כל הקבוצות ללא סינון</a></p>
+      </details>
+    </>}
+  </section>;
+}

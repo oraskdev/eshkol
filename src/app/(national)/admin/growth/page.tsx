@@ -20,6 +20,8 @@ import { hebrewCoverage } from "@/lib/growth/hebrew-coverage";
 import { GradeSubmissions } from "./GradeSubmissions";
 import { HebrewCoverage } from "./HebrewCoverage";
 import { EnglishPractice } from "./EnglishPractice";
+import { WorkedExamples } from "./WorkedExamples";
+import { workedExamples } from "@/lib/growth/worked-examples";
 import { englishPractice } from "@/lib/growth/english-practice";
 import { allWorksheets, worksheets } from "@/lib/learning/worksheet-catalog";
 import { worksheetEntries, worksheetSourcesForBand, matchWorksheet, worksheetOptions } from "@/lib/learning/worksheet-filters";
@@ -218,6 +220,7 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
       <div className="growth-table"><table><thead><tr><th>שכבה</th><th>הושלמו</th><th>חסרים</th><th>כיסוי</th></tr></thead><tbody>{cov.rows.map(r=><tr key={r.band}><td>{r.band}</td><td>{fmt(r.passed)} / {fmt(r.total)}</td><td>{fmt(r.total-r.passed)}</td><td>{rate(r.passed,r.total)}</td></tr>)}</tbody></table></div>
       {cov.missing.length > 0 && <><h3>הזדמנויות תוכן — עדיפות ראשונית למקצועות הליבה</h3><div className="growth-table"><table><thead><tr><th>גיל</th><th>מקצוע</th><th>רמה</th><th>דפים קיימים</th><th>השלמה</th></tr></thead><tbody>{cov.missing.map(c=><tr key={JSON.stringify([c.band,c.subject,c.level])}><td>{c.band}</td><td>{c.subject}</td><td>{c.level}</td><td>{c.count}</td><td><Link prefetch={false} href={"/worksheets?"+new URLSearchParams({band:c.band,subject:c.subject,level:c.level}).toString()}>חסרים {10-c.count} ←</Link></td></tr>)}</tbody></table></div></>}
       <HebrewCoverage summary={cov.hebrew}/>
+      <WorkedExamples summary={workedExamples(lessons)}/>
       <EnglishPractice summary={englishPractice(lessons)}/>
       <GradeSubmissions/>
     </Panel></div>
