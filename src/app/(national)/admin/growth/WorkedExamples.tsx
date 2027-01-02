@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { gapSearchKey, matchingGaps } from "@/lib/growth/gap-search";
 import type { ExampleSummary } from "@/lib/growth/worked-examples";
 import styles from "./worked-examples.module.css";
 
@@ -9,16 +10,19 @@ const size = 8;
 
 export function WorkedExamples({ summary }: { summary: ExampleSummary }) {
   const [term, setTerm] = useState("");
+  const [lesson, setLesson] = useState("");
   const [language, setLanguage] = useState("");
   const [band, setBand] = useState("");
   const [onlyGaps, setOnlyGaps] = useState(true);
   const [limit, setLimit] = useState(size);
   const rows = summary?.rows ?? [];
   const bands = [...new Set(rows.map(r => r.band))].sort((a,b) => a.localeCompare(b,"he"));
-  const matches = rows.filter(r => (!onlyGaps || r.missing > 0) &&
+  const query = gapSearchKey(lesson);
+  const filtered = rows.filter(r => (!onlyGaps || r.missing > 0) &&
     (!band || r.band === band) && (!language || r.lang === language) &&
     r.subject.toLowerCase().includes(term.trim().toLowerCase()));
-  const missing = matches.reduce((n, row) => n + row.missing, 0);
+  const matches = matchingGaps(filtered, query);
+  const missing = matches.reduce((n, row) => n + row.gaps.length, 0);
   return <section id="worked-examples" className={styles.report} aria-labelledby="examples-heading">
     <h3 id="examples-heading">דוגמאות פתורות בספריית השיעורים</h3>
     {!summary ? <p>נתוני הדוגמאות הפתורות אינם זמינים כעת.</p> : <>
@@ -28,6 +32,9 @@ export function WorkedExamples({ summary }: { summary: ExampleSummary }) {
         <summary>איתור שיעורים לבדיקה וייצוא נתונים</summary>
         <div className={styles.filters}>
           <label>חיפוש מקצוע<input type="search" value={term} onChange={e => {setTerm(e.target.value); setLimit(size);}}/></label>
+          <label>שם או כתובת של שיעור ללא דוגמה
+            <input type="search" dir="auto" value={lesson} onChange={e => {setLesson(e.target.value); setLimit(size);}}/>
+          </label>
           <label>קבוצת גיל<select value={band} onChange={e => {setBand(e.target.value); setLimit(size);}}>
             <option value="">כל הגילים</option>
             {bands.map(b => <option key={b}>{b}</option>)}
@@ -38,15 +45,19 @@ export function WorkedExamples({ summary }: { summary: ExampleSummary }) {
           </select></label>
         </div>
         <label><input type="checkbox" checked={onlyGaps} onChange={e => {setOnlyGaps(e.target.checked); setLimit(size);}}/> רק קבוצות שחסרות בהן דוגמאות</label>
-        <p role="status">{matches.length ? `נמצאו ${matches.length} קבוצות ובהן ${missing} שיעורים ללא דוגמה פתורה.` : "לא נמצאו קבוצות בסינון הזה. אפשר לשנות את הסינון."}</p>
+        <p role="status">{query
+          ? (matches.length
+            ? `שיעורים תואמים ללא דוגמה: ${missing}. מספרי הכיסוי מתייחסים לקבוצה המלאה.`
+            : "לא נמצאו שיעורים ללא דוגמה לפי החיפוש והמסננים.")
+          : matches.length ? `נמצאו ${matches.length} קבוצות ובהן ${missing} שיעורים ללא דוגמה פתורה.` : "לא נמצאו קבוצות בסינון הזה. אפשר לשנות את הסינון."}</p>
         <ul className={styles.results}>
           {matches.slice(0,limit).map(r => <li key={r.sample}>
             <strong>{r.subject} · {r.band} · {languages[r.lang]}</strong>
             <span>עם דוגמה {r.worked} מתוך {r.total} · ללא דוגמה {r.missing}</span>
             {r.missing ? (
-              <details className={styles.lessons}>
+              <details key={query} className={styles.lessons} open={!!query}>
                 <summary>
-                  {r.missing === 1 ? "שיעור לבדיקה" : `כל השיעורים לבדיקה (${r.missing})`}
+                  {query ? `התאמות לחיפוש (${r.gaps.length})` : r.missing === 1 ? "שיעור לבדיקה" : `כל השיעורים לבדיקה (${r.missing})`}
                   <span className={styles.context}> · {r.subject} · {r.band} · {languages[r.lang]}</span>
                 </summary>
                 <ol>
