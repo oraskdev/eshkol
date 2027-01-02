@@ -7488,5 +7488,51 @@
         }
       ]
     }
+  },
+  "elon-business-decisions": {
+    "digest": "008bb9b7af97c4babb5e6849f0269d31ac174e6cd50846da2ca43a196629cf57",
+    "revised": "2027-01-01",
+    "en": {
+      "title": "Elon’s new business center asks who feels the effects of a decision",
+      "intro": "Elon University in North Carolina announced a new Center for Humanity in Business on December 28. Entrepreneurship professor Elena Kennedy will lead its academic work, which looks at how business decisions affect employees, customers and communities.",
+      "sections": [
+        {
+          "heading": "What instructors will be able to use",
+          "text": "The university says instructors will be able to adapt case studies, assignments and short videos for their courses. Students will weigh values alongside data. One example of field learning is a trip centered on housing in Charlotte, where students can examine the relationship between business decisions and residents’ needs."
+        },
+        {
+          "heading": "Two bids for one delivery",
+          "text": "Imagine a shop can pay 90 shekels for a delivery during school drop-off or 110 for a later slot. What does waiting cost and who might benefit? The difference is 20 shekels. To investigate whether a later delivery would help pedestrians, start by counting people crossing the street at each time."
+        }
+      ]
+    },
+    "ar": {
+      "title": "من يتأثر بقرارات الشركات؟ مركز جديد في جامعة إيلون",
+      "intro": "أعلنت جامعة إيلون في ولاية كارولاينا الشمالية في 28 ديسمبر عن إنشاء مركز في كلية إدارة الأعمال لدراسة أثر قرارات الشركات على العاملين والزبائن والمجتمعات المحلية. وستتولى أستاذة ريادة الأعمال إيلينا كينيدي الإشراف على العمل الأكاديمي للمركز.",
+      "sections": [
+        {
+          "heading": "مواد يمكن تكييفها لكل مساق",
+          "text": "تقول الجامعة إن المدرّسين سيتمكنون من تكييف دراسات حالة ومهام ومقاطع فيديو قصيرة لتلائم مساقاتهم. وسيدرس الطلاب كيف يوازنون بين القيم والبيانات عند اتخاذ قرار. ومن أمثلة التعلّم الميداني جولة حول الإسكان في مدينة شارلوت تتيح دراسة العلاقة بين قرارات الشركات واحتياجات السكان."
+        },
+        {
+          "heading": "عرضان لتوصيل شحنة واحدة",
+          "text": "لنتخيل أن متجرًا يستطيع دفع 90 شيكلًا مقابل توصيل شحنة وقت وصول التلاميذ إلى المدرسة، أو 110 شواكل في وقت لاحق. كم يكلّف التأجيل ومن قد يستفيد منه؟ الفرق 20 شيكلًا. وللبحث في مدى فائدة التأجيل للمشاة يمكن البدء بعدّ الأشخاص الذين يعبرون الشارع في كل من الموعدين."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Как решения компаний влияют на соседей? Новый центр в Университете Элон",
+      "intro": "28 декабря Университет Элон в Северной Каролине объявил о создании центра при школе бизнеса. Там будут изучать, как решения компаний отражаются на сотрудниках, клиентах и местных жителях. Академическую работу возглавит преподаватель предпринимательства Елена Кеннеди.",
+      "sections": [
+        {
+          "heading": "Что смогут использовать преподаватели",
+          "text": "По сообщению университета, преподаватели смогут адаптировать для своих курсов разборы конкретных ситуаций, задания и короткие видеоролики. Студентам предстоит учитывать и данные, и ценностные ориентиры. Один из примеров выездного занятия — поездка в город Шарлотт для изучения жилищного вопроса и связи между решениями компаний и потребностями горожан."
+        },
+        {
+          "heading": "Два предложения по доставке",
+          "text": "Представьте, что магазин может заплатить 90 шекелей за доставку в то время, когда дети идут в школу, или 110 за доставку позже. Во сколько обойдётся перенос и кто может от него выиграть? Разница составляет 20 шекелей. Чтобы выяснить, станет ли пешеходам удобнее, для начала подсчитайте, сколько человек переходит улицу в каждый из этих периодов."
+        }
+      ]
+    }
   }
 }
