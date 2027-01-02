@@ -15,6 +15,7 @@ export const worksheetEdits: Readonly<Partial<Record<string, string>>> = {
 };
 
 const recorded: Record<string, string> = {
+  "/learn/ar-24-hour-clock-afternoon": "2027-01-02T19:52:29.728Z",
   "/learn/alignment-fill": "2027-01-02T15:51:57.320Z",
   "/learn/unicode-scope": "2027-01-02T15:51:57.320Z",
   "/learn/case-fold": "2027-01-02T15:51:57.320Z",

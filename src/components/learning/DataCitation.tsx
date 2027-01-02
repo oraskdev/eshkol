@@ -4,19 +4,28 @@ import { findTextSource } from "@/lib/learning/text-source";
 export function DataCitation({
   slug,
   topic,
+  lang,
 }: {
   slug: string;
   topic?: string;
+  lang?: string;
 }) {
   const teaching = findTeachingSource(slug, topic);
   if (teaching)
     return (
-      <aside aria-label="מקור להרחבה">
-        <h2>לקריאה נוספת</h2>
+      <aside aria-label={lang === "ar" ? "مصدر للتوسّع" : "מקור להרחבה"}>
+        <h2>{lang === "ar" ? "للقراءة الإضافية" : "לקריאה נוספת"}</h2>
         <p>{teaching.scope}</p>
         <a href={teaching.url}>
           {teaching.issuer} · {teaching.title}
         </a>
+        {slug === "ar-24-hour-clock-afternoon" && (
+          <p>
+            <a href="https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study" hrefLang="en">قراءة الوقت في منهج الرياضيات للصف الثالث في إنجلترا</a>
+            {" · "}
+            <a href="https://www.nist.gov/pml/time-and-frequency-division/times-day-faqs" hrefLang="en">شرح الظهر ومنتصف الليل من معهد NIST</a>
+          </p>
+        )}
       </aside>
     );
   const text = findTextSource(slug, topic);
