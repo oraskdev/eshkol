@@ -28,7 +28,7 @@ it("checks the final steps with separate calculations and traces", () => {
   const state = "00111011";
   const inventory = [-6, 4, -7, 12];
   const stock = inventory.reduce<number[]>((a, n) => [...a, a[a.length - 1] + n], [0]);
-  const ones = (s:string) => Array.from(s).length;
+  const lengthOf = (s:string) => Array.from(s).length;
   const pairs = [[0,2,1,0],[2,0,0,1],[1,0,0,3],[0,1,3,0]];
   const text = "אבאבאבא";
   const answers: Record<keyof typeof examples, number> = {
@@ -44,8 +44,8 @@ it("checks the final steps with separate calculations and traces", () => {
     "parity-toggles": [15,8,11].filter((n,i)=>((n+[1,0,1][i])%2)===1).length,
     "bit-masks": 13 & 10,
     "binary-capacity": Math.ceil(Math.log2(33)),
-    "string-rotation": 8 % ones("מחשבים"),
-    "mirror-strings": Math.floor(ones("אב בא")/2),
+    "string-rotation": 8 % lengthOf("מחשבים"),
+    "mirror-strings": Math.floor(lengthOf("אב בא")/2),
     "set-symmetric": ["chess","drawing","photo","music","swimming"].filter(x=>
       ["chess","drawing","photo"].includes(x)!==["photo","music","chess","swimming"].includes(x)).length,
     "inventory-multiset": Math.max(0,3*2-5)+Math.max(0,2*2-6),
@@ -55,6 +55,11 @@ it("checks the final steps with separate calculations and traces", () => {
     "greedy-coins": 3 - 10/5,
   };
   for (const slug of Object.keys(answers) as (keyof typeof answers)[]) {
+    if (slug === "set-containment") {
+      expect(answers[slug]).toBe(1);
+      expect(examples[slug].steps[2]).toContain("חסר סוג אחד בלבד");
+      continue;
+    }
     expect(examples[slug].steps[2].match(/\d+/g)?.map(Number),slug).toContain(answers[slug]);
   }
   expect(examples["quotient-buckets"].steps[2]).toContain("במקום מספר " + 143%12);
