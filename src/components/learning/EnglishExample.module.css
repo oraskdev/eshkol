@@ -71,5 +71,34 @@
 }
 
 @media print {
-  .practice { display: none; }
+  /* Keep both alternatives on paper, without revealing the on-screen selection. */
+  .practice [role="status"] { display: none; }
+  .practice [role="group"] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: .35rem;
+    break-inside: avoid;
+  }
+  .practice button,
+  .practice button[aria-pressed="true"],
+  .example .practice button:focus-visible {
+    display: flex;
+    align-items: baseline;
+    gap: .6rem;
+    padding: 0;
+    min-height: 0;
+    background: transparent;
+    color: black;
+    border: none;
+    outline: none !important;
+    text-align: start;
+    text-decoration: none;
+  }
+  .practice button::before {
+    content: "";
+    flex: none;
+    width: .75em;
+    height: .75em;
+    border: 1pt solid currentColor;
+  }
 }

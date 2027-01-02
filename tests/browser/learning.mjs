@@ -1,3 +1,4 @@
+import { verifyEnglishPrint } from "./english-print.mjs";
 import { verifyNoticeFocus } from "./notice-focus.mjs";
 import { verifyNewsHeadlines } from "./news-headlines.mjs";
 import { verifyOriginalPrice } from "./original-price.mjs";
@@ -230,6 +231,7 @@ try {
   await verifyDecimalGrids(browser, base);
   await verifyDivisionLab(browser, base);
   await verifyNoticeFocus(browser, base);
+  await verifyEnglishPrint(browser, base);
   await verifyRatioLab(browser, base);
   await verifyBinarySwitches(browser, base);
   await verifySortingPredictions(browser, base);
