@@ -1,6 +1,8 @@
 import { it, expect } from "vitest";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
+import { worksheetEntries } from "../src/lib/learning/worksheet-filters";
+import { worksheets } from "../src/lib/learning/worksheet-catalog";
 import { resources } from "../src/lib/learning/catalog";
 import { findTeachingSource } from "../src/lib/learning/teaching-source";
 import { measurementRevisions } from "../src/lib/learning/measurement-revisions";
@@ -34,8 +36,12 @@ it("traces variable-length rounds, a misplaced reset and the inverse scoring tas
   const slug = "nested-loop-trace";
   const sheet = sheets.find(s => s.slug === slug)!;
   expect(sheet).toMatchObject({
-    band: "ז׳–ט׳", level: "העמקה", topic: "loop-counter-and-value", subjects: ["יסודות המחשב"],
+    band: "ז׳–ט׳", level: "העמקה", topic: "loop-counter-and-value",
   });
+  // Inherit the middle-school discipline. A primary-school specialist label
+  // would incorrectly open a new set of grade 7–9 curriculum targets.
+  expect(worksheetEntries(worksheets, resources).find(s => s.slug === slug)?.subjects)
+    .toEqual(["מדעי המחשב"]);
   expect(findTeachingSource(slug, sheet.topic)?.url).toMatch(/gov.uk\/.+#key-stage-3$/);
   expect(measurementRevisions["/worksheets/" + slug]).toBeTruthy();
   const tasks = answers[slug];
