@@ -2055,6 +2055,20 @@
   },
   {
     "lesson": "map-scale-real-distance",
+    "sheets": [
+      "route-map-units"
+    ],
+    "issuer": "השירות הגאולוגי של ארצות הברית (USGS)",
+    "title": "Map Scales",
+    "scope": "המדריך מסביר איך יחידת אורך במפה מייצגת מרחק בשטח. הפארק, התחנות ומדידות השביל נוצרו לצורך התרגול.",
+    "printLabel": "USGS · Map Scales",
+    "url": "https://www.usgs.gov/publications/map-scales",
+    "checkedAt": "2027-01-02",
+    "sourceSha256": "5167bfa46fd7c185c6ce3912acfe920e37f534f9f1852d95a3eb220b50954063",
+    "worksheetsOnly": true
+  },
+  {
+    "lesson": "map-scale-real-distance",
     "sheets": [],
     "issuer": "ויקיפדיה",
     "title": "קנה מידה של מפה",
