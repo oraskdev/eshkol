@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[January 2 · All 69 upper-grade computing lessons and coverage filters](KitaAlef-APPLIED-COMPUTING-2027-01-02.md) · [Live evidence](../content/completion/applied-computing-jan02.json)
+
 [January 2 · Computational thinking examples and national gap search](KitaAlef-COMPUTATIONAL-EXAMPLES-2027-01-02.md) · [Live evidence](../content/completion/computational-examples-jan02.json)
 
 [January 2 · All 39 Hebrew mathematics lessons for grades 4–6 now have worked examples](KitaAlef-UPPER-MATH-2027-01-02.md) · [Live evidence](../content/completion/upper-math-jan02.json)
