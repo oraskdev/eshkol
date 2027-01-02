@@ -1,5 +1,7 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[January 2 UTC · Nested loops and full worksheet filter checks](KitaAlef-WORKSHEET-LOOPS-2027-01-02.md) · [Evidence](../content/completion/worksheet-loops-jan02-live.json) · [Coverage and curriculum review](../content/completion/worksheet-eligible-status.json)
+
 [January 1 UTC · Triangle heights and grades 4–6 collections](KitaAlef-WORKSHEET-ALTITUDES-2027-01-01.md) · [Live checks](../content/completion/worksheet-altitudes-jan01-live.json) · [Eligible counts and curriculum review](../content/completion/worksheet-eligible-status.json)
 
 [January 1 · Grade 4 algorithms and all 2,520 difficulty filters](KitaAlef-WORKSHEET-ALGORITHMS-FOUR-2027-01-01.md) · [Live receipts](../content/completion/worksheet-algorithms-four-jan01-live.json) · [Counts and curriculum assessment](../content/completion/worksheet-eligible-status.json)
