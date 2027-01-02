@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2027-01-02T04:38:48.460640+00:00",
-  "verifiedRelease": "e2207c2a2d297fe19238582be53905bd4a9e5407",
+  "verifiedAt": "2027-01-02T07:04:44.316242+00:00",
+  "verifiedRelease": "e17f587ec2a3b392af244bbaea6e89c8e37417f7",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -12,12 +12,12 @@
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
       "remaining": "Future independent authoring may create new pending changes",
-      "qualityVerification": "Verified the prior worksheet release, PRs #848 and #849, both branch heads and the new live release. No new worker or spending change.",
+      "qualityVerification": "Reconciled the worksheet receipt on both heads, checked the live release and open PRs including daily-news55, then merged #852 and #853 on both branches. Kept the independent queue and billing controls unchanged.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/news-jan02-live.json",
+      "productionEvidence": "content/completion/english-coverage-jan02.json",
       "nextAction": "Reconcile the receipts merge and latest live content before the next change.",
-      "lastCheckedAt": "2027-01-02T00:59:24.535129+00:00",
+      "lastCheckedAt": "2027-01-02T07:04:44.316242+00:00",
       "grantLabEvidence": "content/completion/grant-lab-dec27-live.json",
       "civicsPendingEvidence": "content/completion/worksheet-civics-dec31-pending.json",
       "degreeSharePendingEvidence": "content/completion/degree-share-dec31-pending.json",
@@ -37,7 +37,8 @@
       "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json",
       "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json",
       "jan01GrammarEvidence": "content/completion/grammar-jan01.json",
-      "jan01ScholarshipsEvidence": "content/completion/scholarships-jan01.json"
+      "jan01ScholarshipsEvidence": "content/completion/scholarships-jan01.json",
+      "jan02EnglishCoverageEvidence": "content/completion/english-coverage-jan02.json"
     },
     {
       "section": "2",
@@ -77,12 +78,12 @@
       "target": "20 useful actionable sections on desktop, tablet and mobile",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "The national news panel counts distinct reviewed stories by skill and shows the effect of the next expiry. Verified five periods and four roles locally. Signed-in live access remains unverified.",
+      "qualityVerification": "In an isolated production build, only the national super-admin opened the panel and exported its aggregate counts. Verified one public review link for each of 22 complete groups. Live guest checks passed. Privileged production verification is still open.",
       "dependencies": "Authenticated super-admin review",
       "status": "in_progress",
-      "productionEvidence": "content/completion/stream-means-dec31-live.json",
+      "productionEvidence": "content/completion/english-coverage-jan02.json",
       "nextAction": "Verify every section, date selector, drilldown, export, theme and access role.",
-      "lastCheckedAt": "2026-12-31T05:58:54+00:00",
+      "lastCheckedAt": "2027-01-02T07:04:44.316242+00:00",
       "calendarInventoryEvidence": "content/completion/calendar-outlook-live.json",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
@@ -121,7 +122,8 @@
       "jan01EnglishLanguagesEvidence": "content/completion/english-languages-jan01.json",
       "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json",
       "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json",
-      "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json"
+      "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json",
+      "jan02EnglishCoverageEvidence": "content/completion/english-coverage-jan02.json"
     },
     {
       "section": "4",
@@ -194,7 +196,8 @@
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
       "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
       "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json",
-      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json"
+      "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json",
+      "jan02EnglishCoverageEvidence": "content/completion/english-coverage-jan02.json"
     },
     {
       "section": "7",
@@ -227,13 +230,13 @@
       "requirement": "Educational library",
       "target": "See numerical targets",
       "verifiedProductionCount": null,
-      "remaining": "All numerical library targets met. Curriculum review, exercise variety and eligible worksheet coverage continue.",
-      "qualityVerification": "Grades 4–6 English has 42 worked examples and 42 interactive checks in 42 lessons. Across 109 English lessons, 87 have examples and 82 have feedback.",
+      "remaining": "Numeric targets met. Continue distinctness and curriculum checks, including age and language fit.",
+      "qualityVerification": "All 109 published English lessons have an example and interactive feedback. Verified 27 revised lessons across five widths with keyboard retries and all 109 English lessons with both choices on paper and separate keys. Verified the reviewed subject of the grade 1 colours lesson.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "verified_release",
-      "productionEvidence": "content/completion/english-feedback-jan01.json",
-      "nextAction": "Continue the 22 missing examples and five further checks in the remaining published bands. Coordinate separately on curriculum review.",
-      "lastCheckedAt": "2027-01-01T19:07:55.614305+00:00",
+      "productionEvidence": "content/completion/english-coverage-jan02.json",
+      "nextAction": "Review remaining subject and grade gaps. Check that new English lessons keep interactive feedback and maintain independent worksheet ownership.",
+      "lastCheckedAt": "2027-01-02T07:04:44.316242+00:00",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -266,7 +269,8 @@
       "jan01EnglishLanguagesEvidence": "content/completion/english-languages-jan01.json",
       "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json",
       "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json",
-      "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json"
+      "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json",
+      "jan02EnglishCoverageEvidence": "content/completion/english-coverage-jan02.json"
     },
     {
       "section": "10",
@@ -369,12 +373,12 @@
       "target": "Independent verified discovery, publishing, corrections and retractions",
       "verifiedProductionCount": null,
       "remaining": "Verify sustained news publication, correction and retraction runs, source review holds and provider receipts.",
-      "qualityVerification": "January 2 in Jerusalem reached ten reports and forty editions. Checked all four archives, RSS, canonical pages, source evidence, bylines, language links and image bytes. All 72 previously held URLs plus four UCF paths return 404.",
+      "qualityVerification": "The January 2 Jerusalem edition remains complete with ten independent reports in each of four languages. Checked sources, bylines, reciprocal language links, RSS, artwork and both news maps. The UCF record remains held.",
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
-      "productionEvidence": "content/completion/news-jan02-live.json",
+      "productionEvidence": "content/completion/english-coverage-jan02.json",
       "nextAction": "Recheck the January 3 leads and publication window. Review the UCF record and its publication time. Keep Beit Berl, Al-Qasemi, Winnipeg, Stockholm and prior holds under review. Verify scheduled corrections and retractions.",
-      "lastCheckedAt": "2027-01-02T00:59:24.535129+00:00",
+      "lastCheckedAt": "2027-01-02T07:04:44.316242+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
@@ -407,7 +411,8 @@
       "jan01EnglishLanguagesEvidence": "content/completion/english-languages-jan01.json",
       "jan01ElementaryEnglishEvidence": "content/completion/elementary-english-jan01.json",
       "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json",
-      "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json"
+      "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json",
+      "jan02EnglishCoverageEvidence": "content/completion/english-coverage-jan02.json"
     },
     {
       "section": "16",
@@ -429,12 +434,12 @@
       "target": "824 research groups, 4739 phrases and ongoing canonical discovery",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Verified worksheet and lesson discovery, metadata, public counts and crawler directives. Keep the January 2 news evidence and inspection queue. See dated receipts in the worksheet report.",
+      "qualityVerification": "Checked the live catalog, five homepage links and counts, noindex filters, revision dates and 27 English canonicals. Keep all 3,079 URLs pending individual evidence.",
       "dependencies": "Crawl, keyword review, authorized providers",
       "status": "in_progress",
-      "productionEvidence": "content/completion/worksheet-speed-jan02-live.json",
-      "nextAction": "Carry 3,063 public URLs through the existing quota-limited inspection workflow. Prioritize changed pages and high-impression queries with low click-through rates.",
-      "lastCheckedAt": "2027-01-02T04:38:48.460640+00:00",
+      "productionEvidence": "content/completion/english-coverage-jan02.json",
+      "nextAction": "Carry 3,079 URLs into the normal inspection workflow. Prioritize new and changed pages and high-impression pages with few clicks.",
+      "lastCheckedAt": "2027-01-02T07:04:44.316242+00:00",
       "lessonNavigationEvidence": "content/completion/sorting-links-live.json",
       "lessonNavigationCheck": "Matched by age, subject and language. Verified canonical links on ten live pages. Ranking and traffic outcomes remain unconfirmed.",
       "lastLessonCheck": "2026-12-12T14:28:51.605237+00:00",
@@ -468,7 +473,8 @@
       "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json",
       "jan01WorksheetCalendarTwoEvidence": "content/completion/worksheet-calendar-two-jan01-live.json",
       "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json",
-      "jan01WorksheetAlgorithmsFourEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json"
+      "jan01WorksheetAlgorithmsFourEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json",
+      "jan02EnglishCoverageEvidence": "content/completion/english-coverage-jan02.json"
     },
     {
       "section": "18",
@@ -476,12 +482,12 @@
       "target": 14,
       "verifiedProductionCount": 15,
       "remaining": "Search provider inspection receipts for individual URLs and review of remaining static revision dates.",
-      "qualityVerification": "Verified all 14 regular maps with 13,391 distinct URLs and 80 rolling news entries. Only the revised standalone worksheet changed date in its map.",
+      "qualityVerification": "All fourteen regular maps and the rolling news map checked. Confirmed lesson dates match structured data. Google inspection quota was used before the release.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "content/completion/worksheet-speed-jan02-live.json",
+      "productionEvidence": "content/completion/english-coverage-jan02.json",
       "nextAction": "Recheck all children and the rolling news window after each release.",
-      "lastCheckedAt": "2027-01-02T04:38:48.460640+00:00",
+      "lastCheckedAt": "2027-01-02T07:04:44.316242+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -520,7 +526,8 @@
       "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json",
       "jan01WorksheetCalendarTwoEvidence": "content/completion/worksheet-calendar-two-jan01-live.json",
       "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json",
-      "jan01WorksheetAlgorithmsFourEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json"
+      "jan01WorksheetAlgorithmsFourEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json",
+      "jan02EnglishCoverageEvidence": "content/completion/english-coverage-jan02.json"
     },
     {
       "section": "19",
@@ -600,7 +607,8 @@
       "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json",
       "jan01WorksheetCalendarTwoEvidence": "content/completion/worksheet-calendar-two-jan01-live.json",
       "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json",
-      "jan01WorksheetAlgorithmsFourEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json"
+      "jan01WorksheetAlgorithmsFourEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json",
+      "jan02EnglishCoverageEvidence": "content/completion/english-coverage-jan02.json"
     },
     {
       "section": "21",
@@ -725,7 +733,8 @@
       "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json",
       "jan01WorksheetCalendarTwoEvidence": "content/completion/worksheet-calendar-two-jan01-live.json",
       "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json",
-      "jan01WorksheetAlgorithmsFourEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json"
+      "jan01WorksheetAlgorithmsFourEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json",
+      "jan02EnglishCoverageEvidence": "content/completion/english-coverage-jan02.json"
     },
     {
       "section": "25",
@@ -777,7 +786,8 @@
       "jan01MiddleFeedbackEvidence": "content/completion/middle-feedback-jan01.json",
       "jan01WorksheetCalendarTwoEvidence": "content/completion/worksheet-calendar-two-jan01-live.json",
       "jan01EnglishFeedbackEvidence": "content/completion/english-feedback-jan01.json",
-      "jan01WorksheetAlgorithmsFourEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json"
+      "jan01WorksheetAlgorithmsFourEvidence": "content/completion/worksheet-algorithms-four-jan01-live.json",
+      "jan02EnglishCoverageEvidence": "content/completion/english-coverage-jan02.json"
     },
     {
       "section": "26",
@@ -810,7 +820,8 @@
       "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json",
       "jan01NewsPendingEvidence": "content/completion/news-jan01-pending.json",
       "jan01GrammarEvidence": "content/completion/grammar-jan01.json",
-      "jan01ScholarshipsEvidence": "content/completion/scholarships-jan01.json"
+      "jan01ScholarshipsEvidence": "content/completion/scholarships-jan01.json",
+      "jan02EnglishCoverageEvidence": "content/completion/english-coverage-jan02.json"
     },
     {
       "section": "27",
@@ -835,23 +846,23 @@
       "target": 2000,
       "verifiedProductionCount": 2246,
       "remaining": 0,
-      "qualityVerification": "Production acceptance counts for the verified release. Sitemap counts and unreviewed publications are excluded from acceptance.",
+      "qualityVerification": "Public editorial progress count of 2,246 on e17f587e. The English revisions are in-place updates. See the separate URL and print checks.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/scholarships-jan01.json",
+      "productionEvidence": "content/completion/english-coverage-jan02.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2027-01-01T02:23:38.263Z"
+      "lastCheckedAt": "2027-01-02T07:04:44.316242+00:00"
     },
     "lessons": {
       "target": 2000,
       "verifiedProductionCount": 2138,
       "remaining": 0,
-      "qualityVerification": "Live acceptance count of 2,138 on a35a9240 from the public editorial progress endpoint.",
+      "qualityVerification": "Public editorial progress count of 2,138 on e17f587e. The English revisions are in-place updates. See the separate URL and print checks.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/english-feedback-jan01.json",
+      "productionEvidence": "content/completion/english-coverage-jan02.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2027-01-01T19:07:55.614305+00:00"
+      "lastCheckedAt": "2027-01-02T07:04:44.316242+00:00"
     },
     "worksheets": {
       "target": 5000,
@@ -869,125 +880,125 @@
       "target": 300,
       "verifiedProductionCount": 330,
       "remaining": 0,
-      "qualityVerification": "Live editorial acceptance inventory. Individual play checks and source reliability over time are separate.",
+      "qualityVerification": "Public editorial progress count of 330 on e17f587e. The English revisions are in-place updates. See the separate URL and print checks.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/scholarships-jan01.json",
+      "productionEvidence": "content/completion/english-coverage-jan02.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2027-01-01T02:23:38.263Z"
+      "lastCheckedAt": "2027-01-02T07:04:44.316242+00:00"
     },
     "games": {
       "target": 30,
       "verifiedProductionCount": 60,
       "remaining": 0,
-      "qualityVerification": "Live editorial acceptance inventory. Individual play checks and source reliability over time are separate.",
+      "qualityVerification": "Public editorial progress count of 60 on e17f587e. The English revisions are in-place updates. See the separate URL and print checks.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/scholarships-jan01.json",
+      "productionEvidence": "content/completion/english-coverage-jan02.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2027-01-01T02:23:38.263Z"
+      "lastCheckedAt": "2027-01-02T07:04:44.316242+00:00"
     },
     "calendarPages": {
       "target": 100,
       "verifiedProductionCount": 300,
       "remaining": 0,
-      "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
+      "qualityVerification": "Public editorial progress count of 300 on e17f587e. The English revisions are in-place updates. See the separate URL and print checks.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/scholarships-jan01.json",
+      "productionEvidence": "content/completion/english-coverage-jan02.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2027-01-01T02:23:38.263Z"
+      "lastCheckedAt": "2027-01-02T07:04:44.316242+00:00"
     },
     "institutions": {
       "target": 40,
       "verifiedProductionCount": 56,
       "remaining": 0,
-      "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
+      "qualityVerification": "Public editorial progress count of 56 on e17f587e. The English revisions are in-place updates. See the separate URL and print checks.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/scholarships-jan01.json",
+      "productionEvidence": "content/completion/english-coverage-jan02.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2027-01-01T02:23:38.263Z"
+      "lastCheckedAt": "2027-01-02T07:04:44.316242+00:00"
     },
     "healthyNewsSources": {
       "target": 100,
-      "verifiedProductionCount": 114,
+      "verifiedProductionCount": 113,
       "remaining": 0,
-      "qualityVerification": "Live acceptance count of 114 on 34906d01 from the public editorial progress endpoint. See the release checks for scope.",
+      "qualityVerification": "Public editorial progress count of 113 on e17f587e. The English revisions are in-place updates. See the separate URL and print checks.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/english-practice-jan01.json",
+      "productionEvidence": "content/completion/english-coverage-jan02.json",
       "nextAction": "Recheck the 48-hour education feed count on the existing worker. Keep failed or stale feeds outside the total.",
-      "lastCheckedAt": "2027-01-01T08:25:07.219Z"
+      "lastCheckedAt": "2027-01-02T07:04:44.316242+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
       "verifiedProductionCount": 12176,
       "remaining": 0,
-      "qualityVerification": "Live acceptance count of 12,176 on a35a9240 from the public editorial progress endpoint.",
+      "qualityVerification": "Public editorial progress count of 12,176 on e17f587e. The English revisions are in-place updates. See the separate URL and print checks.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/english-feedback-jan01.json",
+      "productionEvidence": "content/completion/english-coverage-jan02.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2027-01-01T19:07:55.614305+00:00"
+      "lastCheckedAt": "2027-01-02T07:04:44.316242+00:00"
     },
     "reviewedIntents": {
       "target": 824,
       "verifiedProductionCount": 824,
       "remaining": 0,
-      "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
+      "qualityVerification": "Public editorial progress count of 824 on e17f587e. The English revisions are in-place updates. See the separate URL and print checks.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/scholarships-jan01.json",
+      "productionEvidence": "content/completion/english-coverage-jan02.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2027-01-01T02:23:38.263Z"
+      "lastCheckedAt": "2027-01-02T07:04:44.316242+00:00"
     },
     "reviewedPhrases": {
       "target": 4739,
       "verifiedProductionCount": 4739,
       "remaining": 0,
-      "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
+      "qualityVerification": "Public editorial progress count of 4,739 on e17f587e. The English revisions are in-place updates. See the separate URL and print checks.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/scholarships-jan01.json",
+      "productionEvidence": "content/completion/english-coverage-jan02.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2027-01-01T02:23:38.263Z"
+      "lastCheckedAt": "2027-01-02T07:04:44.316242+00:00"
     },
     "workedExercises": {
       "target": 50000,
       "verifiedProductionCount": 53539,
       "remaining": 0,
-      "qualityVerification": "Live acceptance count of 53,539 on a35a9240 from the public editorial progress endpoint.",
+      "qualityVerification": "Public editorial progress count of 53,539 on e17f587e. The English revisions are in-place updates. See the separate URL and print checks.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/english-feedback-jan01.json",
+      "productionEvidence": "content/completion/english-coverage-jan02.json",
       "nextAction": "Sample age fit, clarity and mathematical variety in each skill. Preserve the independent solver and repeat delivery checks on revision.",
-      "lastCheckedAt": "2027-01-01T19:07:55.614305+00:00"
+      "lastCheckedAt": "2027-01-02T07:04:44.316242+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
-      "verifiedProductionCount": 1100,
+      "verifiedProductionCount": 1122,
       "remaining": 0,
-      "qualityVerification": "Live acceptance count of 1,100 on a35a9240 from the public editorial progress endpoint.",
+      "qualityVerification": "Public editorial progress count of 1,122 on e17f587e. The English revisions are in-place updates. See the separate URL and print checks.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/english-feedback-jan01.json",
+      "productionEvidence": "content/completion/english-coverage-jan02.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2027-01-01T19:07:55.614305+00:00"
+      "lastCheckedAt": "2027-01-02T07:04:44.316242+00:00"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
       "verifiedProductionCount": 300,
       "remaining": 0,
-      "qualityVerification": "300 unique sets of dates and titles. Checked the canonical, caption, official links and all 2,885 rows against the live release. For the twelve additions, verified 168 rows against 13 source publications and checked all twelve A4 prints.",
+      "qualityVerification": "Public editorial progress count of 300 on e17f587e. The English revisions are in-place updates. See the separate URL and print checks.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/scholarships-jan01.json",
+      "productionEvidence": "content/completion/english-coverage-jan02.json",
       "nextAction": "Review changed schedules and source failures. Keep the current 300 distinct calendars useful and revisit expired entries.",
-      "lastCheckedAt": "2027-01-01T02:23:38.263Z"
+      "lastCheckedAt": "2027-01-02T07:04:44.316242+00:00"
     }
   },
-  "deployment": "dep-dcs76n5bedkc73duc3kg",
+  "deployment": "dep-dcs9c267bikc73fgn1vg",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -6665,5 +6676,70 @@
     "unionsAtMinimum": 112,
     "lessonReviewCount": 10,
     "hebrewSameGradeLessonBelowTen": 0
+  },
+  "jan02EnglishCoverage": {
+    "checkedAt": "2027-01-02T07:04:44.316242+00:00",
+    "report": "docs/KitaAlef-ENGLISH-COVERAGE-2027-01-02.md",
+    "evidence": "content/completion/english-coverage-jan02.json",
+    "release": "e17f587ec2a3b392af244bbaea6e89c8e37417f7",
+    "deployment": "dep-dcs9c267bikc73fgn1vg",
+    "pr": 852,
+    "printPR": 853,
+    "paths": [
+      "/learn/english-present-simple-vs-continuous",
+      "/learn/english-irregular-past-vowel-groups",
+      "/learn/english-as-as-equal-comparison",
+      "/learn/ru-eng-bagrut-sq3r-reading",
+      "/learn/ru-eng-reading-reference-questions",
+      "/learn/ru-eng-summary-own-words",
+      "/learn/english-listen-and-act",
+      "/learn/english-listen-for-clues",
+      "/learn/english-comparative-superlative",
+      "/learn/english-silent-e-long-vowel",
+      "/learn/ru-eng-plural-nouns-s-es",
+      "/learn/ru-eng-question-words-wh",
+      "/learn/preschool-english-actions",
+      "/learn/preschool-english-clues",
+      "/learn/english-reported-speech-backshift",
+      "/learn/english-notice-inference",
+      "/learn/ru-eng-bagrut-modules-a-to-g",
+      "/learn/ru-eng-oral-bagrut-project",
+      "/learn/grade-three-english-read-short-notices",
+      "/learn/english-there-is-first-mention",
+      "/learn/play-english-23",
+      "/learn/play-english-34",
+      "/learn/play-english-45",
+      "/learn/ar-en-capital-small-letters",
+      "/learn/grade-four-english-read-for-evidence",
+      "/learn/english-skimming-for-main-idea",
+      "/learn/colors-in-context-grade-1"
+    ],
+    "counts": {
+      "guides": 2246,
+      "lessons": 2138,
+      "worksheets": 7143,
+      "workedExercises": 53539,
+      "detailedExplanations": 1122,
+      "calendarAndInstitutionPages": 300,
+      "games": 60,
+      "toolsAndGames": 330,
+      "calendarPages": 300,
+      "institutions": 56,
+      "healthyNewsSources": 113,
+      "publicPagesExcludingNews": 12176,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "englishWorked": 109,
+    "englishInteractive": 109,
+    "englishReviewed": 109,
+    "newsByLanguage": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "pendingInspectionFile": "content/completion/english-coverage-jan02.json#inspectionFollowUp",
+    "pendingCount": 3079
   }
 }

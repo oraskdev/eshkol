@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[January 2 · Feedback across all 109 English lessons](KitaAlef-ENGLISH-COVERAGE-2027-01-02.md) · [Live evidence](../content/completion/english-coverage-jan02.json)
+
 [January 2 · Ten education reports in four languages](KitaAlef-NEWS-2027-01-02.md) · [Live checks](../content/completion/news-jan02-live.json)
 
 [January 1 · Feedback in all 42 grades 4–6 English lessons](KitaAlef-ENGLISH-FEEDBACK-2027-01-01.md) · [Live evidence](../content/completion/english-feedback-jan01.json)
