@@ -18,7 +18,7 @@
 .results > li { border-inline-start: 3px solid currentColor; padding-inline-start: .8rem; }
 .results a { display: inline-block; width: fit-content; max-width: 100%; padding-block: .5rem; text-decoration: underline; }
 @media (min-width: 850px) {
-  .filters { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .filters { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .results { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
 .results { align-items: start; }

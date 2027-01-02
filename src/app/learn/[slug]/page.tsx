@@ -49,6 +49,7 @@ import { measurementRevisions } from "@/lib/learning/measurement-revisions";
 import { englishExplanations } from "@/lib/learning/english-explanations";
 import { practiceLabels } from "@/components/learning/english-practice-labels";
 import { EnglishExample } from "@/components/learning/EnglishExample";
+import computational from "@/lib/learning/computational-examples.json";
 import upperMath from "@/lib/learning/upper-math-examples.json";
 import primaryMath from "@/lib/learning/primary-math-examples.json";
 import { explanations } from "@/lib/learning/explanations";
@@ -184,7 +185,7 @@ export default async function ResourcePage({ params }: Props) {
         </p>
         <h1>{isolateMath(r.title)}</h1>
         <p>{isolateMath(r.intro)}</p>
-        {(Object.hasOwn(primaryMath, r.slug) || Object.hasOwn(upperMath, r.slug)) && <p><a href="#worked-explanation">לדוגמה פתורה בשלושה שלבים</a></p>}
+        {(Object.hasOwn(primaryMath, r.slug) || Object.hasOwn(upperMath, r.slug) || Object.hasOwn(computational, r.slug)) && <p><a href="#worked-explanation">לדוגמה פתורה בשלושה שלבים</a></p>}
         {englishExample && <p><a href="#worked-explanation">{practiceLabels[englishExample.lang ?? "he"].jump}</a></p>}
         {rounds && <RussianPlay rounds={rounds} />}
         <PrintPreview item={r.slug} title={r.title} lang={r.lang} />
