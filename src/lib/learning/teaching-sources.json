@@ -8326,6 +8326,20 @@
   },
   {
     "lesson": "pocket-money-savings-goal",
+    "sheets": [
+      "hundreds-change"
+    ],
+    "issuer": "משרד החינוך של קולומביה הבריטית",
+    "title": "Mathematics 4 · Financial literacy",
+    "scope": "חישוב עודף ובחירות כספיות פשוטות. המחירים בשקלים והסיפור על החיסכון למשחק נכתבו לתרגול זה.",
+    "printLabel": "BC · Mathematics 4 · Financial literacy",
+    "url": "https://curriculum.gov.bc.ca/curriculum/mathematics/4/core",
+    "checkedAt": "2027-01-02",
+    "sourceSha256": "eca535694190a3149de21bb5afb07bd0ba4bb34a0cc3793790e0f26fa142c3a9",
+    "worksheetsOnly": true
+  },
+  {
+    "lesson": "pocket-money-savings-goal",
     "sheets": [],
     "issuer": "משרד החינוך של קולומביה הבריטית",
     "title": "Mathematics 6 · Financial literacy",
