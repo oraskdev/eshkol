@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[January 2 · All 39 Hebrew mathematics lessons for grades 4–6 now have worked examples](KitaAlef-UPPER-MATH-2027-01-02.md) · [Live evidence](../content/completion/upper-math-jan02.json)
+
 [January 2 · Worked examples in all 22 grades 1–3 Hebrew mathematics lessons](KitaAlef-MATH-EXAMPLES-2027-01-02.md) · [Live evidence](../content/completion/math-examples-jan02.json)
 
 [January 2 · Feedback across all 109 English lessons](KitaAlef-ENGLISH-COVERAGE-2027-01-02.md) · [Live evidence](../content/completion/english-coverage-jan02.json)
