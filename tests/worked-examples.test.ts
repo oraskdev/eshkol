@@ -31,7 +31,9 @@ it("groups exact catalog paths once and exports only content fields", () => {
   expect(exampleRows(summary).slice(1)).toContainEqual(["מתמטיקה","א׳–ג׳","ru",1,0,1,"/learn/other-ru"]);
   const html = renderToStaticMarkup(createElement(WorkedExamples, {summary}));
   expect(html).toContain("/admin/growth/export?report=worked-examples");
-  expect(html).not.toContain(lesson.title + "</a>");
+  expect(html).toContain('href="/learn/another"');
+  expect(html).not.toContain('href="/learn/complete-a-ten"');
+  expect(exampleRows(summary)[1]).not.toContain(lesson.title);
 });
 
 it("attaches complete, distinct solutions only to reviewed primary mathematics lessons", () => {
