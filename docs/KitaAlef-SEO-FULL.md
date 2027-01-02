@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[January 2 UTC · Checking change and saving for a goal in grades 4–6](KitaAlef-WORKSHEET-CHANGE-2027-01-02.md) · [Live evidence](../content/completion/worksheet-change-jan02-live.json) · [Eligible counts and curriculum review](../content/completion/worksheet-eligible-status.json)
+
 [January 2 UTC · Map scale and trail length in grades 4–6](KitaAlef-WORKSHEET-MAP-2027-01-02.md) · [Evidence](../content/completion/worksheet-map-jan02-live.json) · [Coverage and curriculum review](../content/completion/worksheet-eligible-status.json)
 
 [January 2 · Feedback across all 109 English lessons](KitaAlef-ENGLISH-COVERAGE-2027-01-02.md) · [Live evidence](../content/completion/english-coverage-jan02.json)
