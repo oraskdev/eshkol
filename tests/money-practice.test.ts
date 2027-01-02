@@ -2,7 +2,7 @@ import { expect, it } from "vitest";
 import { measurementPractice } from "../src/lib/learning/measurement-practice";
 import { workedTaskDigest } from "../src/lib/editorial/verified-worksheet-tasks";
 import checks from "../content/completion/money-practice-answers.json";
-import sources from "../src/lib/learning/teaching-sources.json";
+import { findTeachingSource } from "../src/lib/learning/teaching-source";
 
 function weeks(goal: number, deposit: number, start=0, skip=0) {
   let balance=start;
@@ -31,7 +31,7 @@ it("matches 24 distinct household decisions to the calculated answers, explanati
     const tasks=measurementPractice(slug);
     expect(tasks.map(t=>t.answer)).toEqual(answers[slug].map(String));
     expect(checks[slug]).toEqual(tasks.map(t=>({answer:t.answer,sha256:workedTaskDigest(t)})));
-    expect(sources.find(s=>s.lesson===slug)?.url).toMatch(/^https:\/\/curriculum\.gov\.bc\.ca\/curriculum\/mathematics\/[56]\/core$/);
+    expect(findTeachingSource(slug)?.url).toMatch(/^https:\/\/curriculum\.gov\.bc\.ca\/curriculum\/mathematics\/[56]\/core$/);
     for(const task of tasks) {
       prompts.add(task.prompt);
       expect(task.why.length).toBeGreaterThan(35);
