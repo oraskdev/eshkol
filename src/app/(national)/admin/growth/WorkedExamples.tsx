@@ -43,10 +43,26 @@ export function WorkedExamples({ summary }: { summary: ExampleSummary }) {
           {matches.slice(0,limit).map(r => <li key={r.sample}>
             <strong>{r.subject} · {r.band} · {languages[r.lang]}</strong>
             <span>עם דוגמה {r.worked} מתוך {r.total} · ללא דוגמה {r.missing}</span>
-            <a href={"/learn/" + r.sample + (r.missing ? "" : "#worked-explanation")}
-              aria-label={`${r.missing ? "שיעור ללא דוגמה" : "דוגמה פתורה"} · ${r.subject} · ${r.band} · ${languages[r.lang]}`}>
-              {r.missing ? "שיעור ללא דוגמה" : "דוגמה פתורה"}
-            </a>
+            {r.missing ? (
+              <details className={styles.lessons}>
+                <summary>
+                  {r.missing === 1 ? "שיעור לבדיקה" : `כל השיעורים לבדיקה (${r.missing})`}
+                  <span className={styles.context}> · {r.subject} · {r.band} · {languages[r.lang]}</span>
+                </summary>
+                <ol>
+                  {r.gaps.map(({slug, title}) => (
+                    <li key={slug}>
+                      <a href={"/learn/" + slug}><bdi lang={r.lang}>{title}</bdi></a>
+                    </li>
+                  ))}
+                </ol>
+              </details>
+            ) : (
+              <a href={"/learn/" + r.sample + "#worked-explanation"}
+                aria-label={`דוגמה פתורה · ${r.subject} · ${r.band} · ${languages[r.lang]}`}>
+                דוגמה פתורה
+              </a>
+            )}
           </li>)}
         </ul>
         {limit < matches.length && <button type="button" onClick={() => setLimit(limit + size)}>הצגת קבוצות נוספות</button>}

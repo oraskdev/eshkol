@@ -71,3 +71,20 @@ it("checks the numerical results independently of the text", () => {
     expect(primary[slug].steps[2].match(/\d+/g)?.map(Number),slug).toContain(results[slug]);
   }
 });
+
+it("shows every unique missing title in its own language group without adding fields to CSV", () => {
+  const first = { ...lesson, slug: "missing-x", title: "בדיקת אורך" };
+  const second = { ...lesson, slug: "missing-b", title: "בדיקת רוחב" };
+  const arabic = { ...lesson, lang: "ar" as const, slug: "missing-ar", title: "المسافة" };
+  const summary = workedExamples([first, first, lesson, second, arabic])!;
+  expect(summary.rows.map(r => r.gaps.map(g => g.slug))).toEqual([[first.slug, second.slug], [arabic.slug]]);
+  const html = renderToStaticMarkup(createElement(WorkedExamples, { summary }));
+  for (const item of [first, second, arabic]) {
+    expect(html.split('href="/learn/' + item.slug + '"')).toHaveLength(2);
+    expect(html).toContain(item.title);
+    expect(exampleRows(summary).flat()).not.toContain(item.title);
+  }
+  expect(html).toContain('<bdi lang="ar">المسافة</bdi>');
+  expect(html).not.toContain('href="/learn/complete-a-ten"');
+  expect(exampleRows(summary).every(row => row.length === 7)).toBe(true);
+});
