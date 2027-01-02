@@ -201,3 +201,56 @@ it.each(localizedChecks)("keeps the worked check in the lesson language for %s",
     expect(example.companion.slug).not.toBe(slug);
   }
 });
+
+const transferChecks = [
+  ["english-present-simple-vs-continuous", "ה׳–ז׳", "he", "is taking", "takes"],
+  ["english-irregular-past-vowel-groups", "ה׳–ז׳", "he", "swam", "swum"],
+  ["english-as-as-equal-comparison", "ה׳–ז׳", "he", "as heavy as", "heavier than"],
+  ["ru-eng-bagrut-sq3r-reading", "ט׳–י״ב", "ru", "How is rain collected?", "Who bought the barrel?"],
+  ["ru-eng-reading-reference-questions", "ט׳–י״ב", "ru", "the visitors", "the tickets"],
+  ["ru-eng-summary-own-words", "ט׳–י״ב", "ru", "A short tablet loan let pupils work on films at home.", "The lab gave every pupil a tablet to keep."],
+  ["english-listen-and-act", "א׳–ג׳", "he", "Touch your ears.", "Clap."],
+  ["english-listen-for-clues", "א׳–ג׳", "he", "The green kite.", "The blue kite."],
+  ["english-comparative-superlative", "ב׳–ו׳", "he", "shortest", "shorter"],
+  ["english-silent-e-long-vowel", "ב׳–ו׳", "he", "bike", "bit"],
+  ["ru-eng-plural-nouns-s-es", "ג׳–ה׳", "ru", "three buses", "three buss"],
+  ["ru-eng-question-words-wh", "ג׳–ה׳", "ru", "Who", "When"],
+  ["preschool-english-actions", "גן 5–6", "he", "Nod.", "Wave."],
+  ["preschool-english-clues", "גן 5–6", "he", "A white dog.", "A white cat."],
+  ["english-reported-speech-backshift", "י׳–י״ב", "he", "Dan said he needed a lift.", "Dan said I needed a lift."],
+  ["english-notice-inference", "י׳–י״ב", "he", "It applied before the deadline.", "It will get an interview."],
+  ["ru-eng-bagrut-modules-a-to-g", "י׳–י״ב", "ru", "Module E reading", "Five reading tasks"],
+  ["ru-eng-oral-bagrut-project", "י׳–י״ב", "ru", "I wanted to check the exact words later.", "I recorded them on Monday."],
+  ["grade-three-english-read-short-notices", "ג׳", "he", "In the bag.", "On the desk."],
+  ["english-there-is-first-mention", "ג׳–ה׳", "he", "There are", "There is"],
+  ["play-english-23", "גן 2–3", "he", "Close.", "Open."],
+  ["play-english-34", "גן 3–4", "he", "Down.", "Up."],
+  ["play-english-45", "גן 4–5", "he", "The red square.", "The red circle."],
+  ["ar-en-capital-small-letters", "גן 5–6", "ar", "m", "n"],
+  ["grade-four-english-read-for-evidence", "ד׳", "he", "She finds the key under a scarf.", "She opens a drawer."],
+  ["english-skimming-for-main-idea", "ו׳–ח׳", "he", "Welcoming new classmates", "Drawing a classroom map"],
+  ["colors-in-context-grade-1", "א׳–ג׳", "he", "The red bag.", "The green bag."],
+] as const;
+
+it.each(transferChecks)("checks %s against its reviewed subject, audience and answer", (slug, band, lang, answer, alternative) => {
+  const lesson = findResource(slug);
+  expect(lesson).toMatchObject({ band, subject: "אנגלית" });
+  expect(lesson?.lang ?? "he").toBe(lang);
+  const example = englishExplanations[slug];
+  expect(explanations[slug]).toBe(example);
+  expect(example.lang ?? "he").toBe(lang);
+  expect(example).toMatchObject({ answer, choice: { alternative } });
+  expect(example.choice?.hint).toBeTruthy();
+  expect(example.steps).toHaveLength(3);
+  expect(measurementRevisions["/learn/" + slug]).toBeTruthy();
+  const html = renderToStaticMarkup(createElement(EnglishExample, { example }));
+  expect(html).not.toContain("״");
+  expect(html).toContain('<bdi lang="en" dir="ltr">');
+  if (example.companion) {
+    const next = findResource(example.companion.slug);
+    expect(next).toMatchObject({ band, subject: "אנגלית" });
+    expect(next?.lang ?? "he").toBe(lang);
+    expect(example.companion.slug).not.toBe(slug);
+    expect(englishExplanations[example.companion.slug].choice).toBeDefined();
+  }
+});
