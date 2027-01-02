@@ -13,8 +13,10 @@ export function EnglishPractice({ summary }: { summary: ReturnType<typeof englis
     <h3 id="english-practice-heading">תרגול בשיעורי אנגלית לפי גיל ושפת ההסבר</h3>
     {!summary ? <p>נתוני שיעורי האנגלית אינם זמינים כעת.</p> : <>
       <p>בקטלוג {lessonCount(summary.total)}. ב־{summary.worked} יש דוגמה פתורה וב־{summary.interactive} יש גם בחירת תשובה עם משוב.</p>
-      <p>ללא דוגמה פתורה — {lessonCount(summary.total - summary.worked)}. עם דוגמה אך ללא בחירה עם משוב — {lessonCount(summary.worked - summary.interactive)}.</p>
-      <p className="growth-muted">מלאי הקטלוג הציבורי כעת. כל כתובת נספרת פעם אחת בקבוצת הגיל של השיעור. הרשימה מסודרת לפי מספר השיעורים שעדיין חסרה בהם בחירה עם משוב.</p>
+      {summary.total === summary.interactive ? (
+        <p>בכל שיעורי האנגלית שבקטלוג יש דוגמה פתורה ובחירה עם משוב. אפשר לפתוח שיעור מכל קבוצה לבדיקת התרגול.</p>
+      ) : <p>ללא דוגמה פתורה — {lessonCount(summary.total - summary.worked)}. עם דוגמה אך ללא בחירה עם משוב — {lessonCount(summary.worked - summary.interactive)}. הקבוצות עם הכי הרבה פערים מופיעות תחילה.</p>}
+      <p className="growth-muted">מלאי הקטלוג הציבורי כעת. כל כתובת נספרת פעם אחת בקבוצת הגיל של השיעור. הספירה מתארת את תוכן השיעורים ואינה מודדת הישגים של תלמידים.</p>
       <a href="/admin/growth/export?report=english-practice" download
         style={{ display: "inline-block", minHeight: 44, paddingBlock: 12 }}>
         הורדת ספירת שיעורים ופערים לפי גיל ושפה (CSV)
@@ -41,8 +43,15 @@ export function EnglishPractice({ summary }: { summary: ReturnType<typeof englis
         <summary style={{ minHeight: 44, paddingBlock: 12, cursor: "pointer" }}>
           קבוצות שבהן יש משוב בכל השיעורים ({complete.length})
         </summary>
-        {complete.map(({ band, lang, total }) => <p key={band + lang}>
+        {complete.map(({ band, lang, total, sample }) => <p key={band + lang}>
           <strong>{band} · {languages[lang]}</strong> — {lessonCount(total)}
+          {sample && <>
+            <br />
+            <Link prefetch={false} href={"/learn/" + sample.slug + "#worked-explanation"}
+              style={{ display: "inline-block", minHeight: 44, paddingBlock: 12, overflowWrap: "anywhere" }}>
+              <bdi lang={lang} dir={lang === "ru" ? "ltr" : "rtl"}>{sample.title}</bdi>
+            </Link>
+          </>}
         </p>)}
       </details>}
     </>}

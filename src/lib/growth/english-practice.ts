@@ -9,6 +9,7 @@ type Group = {
   total: number;
   worked: number;
   interactive: number;
+  sample?: { slug: string; title: string };
   gaps: { slug: string; title: string; worked: boolean }[];
 };
 
@@ -32,6 +33,7 @@ export function englishPractice(lessons: readonly Lesson[]) {
       worked++;
     }
     if (example?.choice) {
+      row.sample ??= { slug, title };
       row.interactive++;
       interactive++;
     } else {

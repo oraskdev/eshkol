@@ -11,7 +11,7 @@ it("distinguishes unavailable inventory from measured gaps", () => {
 });
 
 it("counts distinct English pages by exact band and language and links to the needed work", () => {
-  const paper = { slug: "english-comparative-superlative", band: "ב׳–ו׳", title: "דוגמה", subject: "אנגלית" };
+  const paper = { slug: "fair-share", band: "ב׳–ו׳", title: "דוגמה", subject: "אנגלית" };
   const summary = englishPractice([
     paper, paper,
     { ...paper, band: "ז׳–ט׳", slug: "ru-eng-past-simple-ed-did", lang: "ru" },
@@ -33,13 +33,13 @@ it("counts distinct English pages by exact band and language and links to the ne
   expect(html).toContain("ז׳–ט׳ · ערבית");
   expect(html).not.toContain(" 1 שיעורים");
   expect(html).not.toContain('href="/learn/another"');
-  expect(html).not.toContain('href="/learn/ru-eng-past-simple-ed-did"');
+  expect(html).toContain('href="/learn/ru-eng-past-simple-ed-did#worked-explanation"');
 });
 
 it("separates missing examples from feedback-only gaps within one band", () => {
   const paper = { band: "ב׳–ו׳", subject: "אנגלית", title: "תרגול" };
   const summary = englishPractice([
-    { ...paper, slug: "english-comparative-superlative" },
+    { ...paper, slug: "fair-share" },
     { ...paper, slug: "missing-one" },
     { ...paper, slug: "missing-two" },
     { ...paper, slug: "english-a-an" },
@@ -56,6 +56,19 @@ it("separates missing examples from feedback-only gaps within one band", () => {
   ]);
   expect(html.match(/<h4>/g)).toHaveLength(2);
   expect(html.match(/href="\/learn\//g)).toHaveLength(3);
-  expect(html).toContain('href="/learn/english-comparative-superlative#worked-explanation"');
+  expect(html).toContain('href="/learn/fair-share#worked-explanation"');
   expect(html).not.toContain('href="/learn/english-a-an');
+});
+
+it("shows one review link per complete group and keeps the export aggregate only", () => {
+  const paper = { band: "ה׳–ז׳", subject: "אנגלית", title: "בדיקת תרגול" };
+  const summary = englishPractice([
+    { ...paper, slug: "english-present-simple-vs-continuous" },
+    { ...paper, slug: "english-irregular-past-vowel-groups" },
+  ]);
+  const html = renderToStaticMarkup(createElement(EnglishPractice, { summary }));
+  expect(html).toContain("בכל שיעורי האנגלית");
+  expect(html).not.toContain("ללא דוגמה");
+  expect(html.match(/#worked-explanation/g)).toHaveLength(1);
+  expect(englishPracticeRows(summary!).slice(1)).toEqual([["ה׳–ז׳", "he", 2, 0, 0, 2]]);
 });
