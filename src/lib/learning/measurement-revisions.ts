@@ -5,6 +5,7 @@ import textReview from "./text-review-paths.json";
 // Revised standalone printables reuse their canonical URL. Keep initial publication dates separate.
 export const worksheetEdits: Readonly<Partial<Record<string, string>>> = {
   "/worksheets/speed-with-stops": "2027-01-02T03:19:26.293Z",
+  "/worksheets/hundreds-change": "2027-01-02T17:17:25.726Z",
   "/worksheets/route-map-units": "2027-01-02T07:18:20.195Z",
   "/worksheets/nested-loop-trace": "2027-01-02T01:12:22.323Z",
   "/worksheets/triangle-altitudes": "2027-01-01T20:14:01.485Z",
@@ -1217,7 +1218,7 @@ const recorded: Record<string, string> = {
   "/learn/picture-frame-area-subtract": "2026-12-17",
   "/learn/unit-price-best-buy": "2026-12-17",
   "/learn/reverse-percentage-original-price": "2026-12-17",
-  "/learn/pocket-money-savings-goal": "2026-12-13",
+  "/learn/pocket-money-savings-goal": "2027-01-02T17:17:25.726Z",
   "/learn/needs-versus-wants": "2026-12-13",
   "/learn/pixel-density-print-size": "2026-12-13",
   "/learn/lossy-vs-lossless-files": "2026-12-13",

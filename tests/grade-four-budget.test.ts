@@ -27,7 +27,7 @@ function check(i:number,expected:number[][]) {
 it("matches four different Hebrew tasks per budget, a price table and a Grade 4 source",()=>{
   expect(findTeachingSource("class-fair-budget")?.sheets).toEqual(names);
   expect(resources.find(r=>r.slug==="class-fair-budget")).toMatchObject({band:"ד",subject:"אוריינות פיננסית"});
-  expect(sheets.find(s=>s.slug==="hundreds-change")).toMatchObject({topic:"weekly-budget",band:"ד׳–ו׳"});
+  expect(sheets.find(s=>s.slug==="hundreds-change")).toMatchObject({topic:"pocket-money-savings-goal",band:"ד׳–ו׳",subjects:["אוריינות פיננסית"]});
   const prompts = new Set<string>();
   for(const slug of names) {
     expect(findTeachingSource(slug)?.lesson).toBe("class-fair-budget");
