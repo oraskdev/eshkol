@@ -24,22 +24,21 @@ it("recomputes the trail, shortcut difference, rescaling and out-and-back detour
   const read = (file:string) => JSON.parse(readFileSync("src/lib/learning/worksheet-" + file + ".json","utf8"));
   const sheet = read("index").find((w:{slug:string}) => w.slug === slug);
   const tasks: {prompt:string, answer:string, why:string}[] = read("answers")[slug];
-  expect(tasks).toHaveLength(4);
+  expect(tasks).toHaveLength(3);
   expect(sheet.preview).toBe(tasks[0].prompt);
   const numbers = (s:string) => s.replaceAll(",", "").match(/\d+/g)?.map(Number) ?? [];
-  const [[scale, first, second], [direct], [otherScale], [limit, branch]] =
+  const [[scale, first, second, direct], [otherScale], [limit, branch]] =
     tasks.map(t => numbers(t.prompt));
   const oneWay = (first + second) * scale;
   const fullTrip = 2 * (oneWay + branch);
   expect(tasks.map(t => numbers(t.answer))).toEqual([
-    [first * scale, second * scale],
-    [oneWay - direct * scale],
+    [first * scale, second * scale, oneWay - direct * scale],
     [oneWay / otherScale],
     [fullTrip, fullTrip - limit],
   ]);
-  expect(tasks[2].answer).toContain("ס״מ");
+  expect(tasks[1].answer).toContain("ס״מ");
   expect(oneWay * 2).toBeLessThan(limit);
   expect(fullTrip).toBeGreaterThan(limit);
-  expect(tasks[3].answer).toMatch(/^לא/);
+  expect(tasks[2].answer).toMatch(/^לא/);
   expect(tasks.every(t => t.why.trim().length > 0)).toBe(true);
 });
