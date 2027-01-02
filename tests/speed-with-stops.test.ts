@@ -26,7 +26,7 @@ it("checks the stops, both clocks, equal riding times and the last possible minu
   const read = (file:string) => JSON.parse(readFileSync("src/lib/learning/worksheet-" + file + ".json","utf8"));
   const sheet = read("index").find((w:{slug:string}) => w.slug === slug);
   const tasks = read("answers")[slug];
-  expect(tasks).toHaveLength(4);
+  expect(tasks).toHaveLength(3);
   expect(sheet.preview).toBe(tasks[0].prompt);
   const times = [...sheet.method.matchAll(/(\d+):(\d+)/g)].map(([,h,m]) => Number(h)*60 + Number(m));
   const lengths = [...sheet.method.matchAll(/(\d+) ק״מ/g)].map(([,km]) => Number(km));
@@ -38,11 +38,10 @@ it("checks the stops, both clocks, equal riding times and the last possible minu
   const average = (minutes:number) => distance*60/minutes;
   const numbers = (i:number) => tasks[i].answer.match(/\d+(?:\.\d+)?/g).map(Number);
   expect(numbers(0)).toEqual([rides[0], lengths[0], restart-stop, rides[1], lengths[1], distance, (finish-start)/60]);
-  expect(numbers(1)).toEqual([average(finish-start), average(moving)]);
   expect(rides[0]).toBe(rides[1]);
-  expect(numbers(2)).toEqual([...speeds, (speeds[0]+speeds[1])/2]);
-  const minimum = Number(tasks[3].prompt.match(/\d+\.\d+/)[0]);
-  const [rest] = numbers(3);
+  expect(numbers(1)).toEqual([average(finish-start), average(moving), ...speeds, (speeds[0]+speeds[1])/2]);
+  const minimum = Number(tasks[2].prompt.match(/\d+\.\d+/)[0]);
+  const [rest] = numbers(2);
   expect(average(moving+rest)).toBeGreaterThanOrEqual(minimum);
   expect(average(moving+rest+1)).toBeLessThan(minimum);
 });
