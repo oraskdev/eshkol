@@ -81,7 +81,7 @@
   }
   .practice button,
   .practice button[aria-pressed="true"],
-  .practice button:focus-visible {
+  .example .practice button:focus-visible {
     display: flex;
     align-items: baseline;
     gap: .6rem;
@@ -90,7 +90,7 @@
     background: transparent;
     color: black;
     border: none;
-    outline: none;
+    outline: none !important;
     text-align: start;
     text-decoration: none;
   }
