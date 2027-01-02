@@ -1,5 +1,7 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[January 2 UTC · Checking change and saving for a goal in grades 4–6](KitaAlef-WORKSHEET-CHANGE-2027-01-02.md) · [Live evidence](../content/completion/worksheet-change-jan02-live.json) · [Eligible counts and curriculum review](../content/completion/worksheet-eligible-status.json)
+
 [January 2 UTC · Map scale and trail length in grades 4–6](KitaAlef-WORKSHEET-MAP-2027-01-02.md) · [Evidence](../content/completion/worksheet-map-jan02-live.json) · [Coverage and curriculum review](../content/completion/worksheet-eligible-status.json)
 
 [January 2 UTC · Average speed with stops in grades 7–9](KitaAlef-WORKSHEET-SPEED-2027-01-02.md) · [Evidence](../content/completion/worksheet-speed-jan02-live.json) · [Coverage and curriculum review](../content/completion/worksheet-eligible-status.json)
