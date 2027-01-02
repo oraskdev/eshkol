@@ -10,26 +10,28 @@ type Row = {
   worked: number;
   missing: number;
   sample: string;
+  gaps: Pick<Lesson, "slug" | "title">[];
 };
 
 export function workedExamples(lessons: readonly Lesson[]) {
   const seen = new Map<string, string>();
   const groups = new Map<string, Row>();
   let worked = 0;
-  for (const {slug, subject, band, lang = "he"} of lessons) {
+  for (const {slug, title, subject, band, lang = "he"} of lessons) {
     const key = JSON.stringify([subject, band, lang]);
     if (seen.has(slug)) {
       if (seen.get(slug) !== key) return null;
       continue;
     }
     seen.set(slug, key);
-    const row = groups.get(key) ?? { band, subject, lang, total: 0, worked: 0, missing: 0, sample: slug };
+    const row: Row = groups.get(key) ?? { band, subject, lang, total: 0, worked: 0, missing: 0, sample: slug, gaps: [] };
     row.total++;
     if (Object.hasOwn(explanations, slug)) {
       row.worked++;
       worked++;
     } else {
       if (!row.missing || slug < row.sample) row.sample = slug;
+      row.gaps.push({ slug, title });
       row.missing++;
     }
     groups.set(key, row);
