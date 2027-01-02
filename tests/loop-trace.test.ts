@@ -20,10 +20,44 @@ it("publishes a middle-school trace with a verified curriculum source and a sepa
   const slug = "loop-counter-and-value";
   expect(resources.filter(r=>r.slug===slug)).toMatchObject([{band:"ז׳–ט׳",subject:"מדעי המחשב"}]);
   expect(findTeachingSource(slug)?.url).toMatch(/gov.uk\/.+#key-stage-3$/);
-  expect(measurementRevisions["/learn/"+slug]).toBe("2026-12-29");
+  expect(measurementRevisions["/learn/"+slug]).toBe(measurementRevisions["/worksheets/nested-loop-trace"]);
   expect(questions[slug][1]).toBe((17 - 2*4) + " נקודות");
   const markup = renderToStaticMarkup(createElement(LoopTrace));
   expect(markup).toContain("for i in range(3)");
   expect(markup).toContain('role="status"');
   expect(markup).toContain("/learn/off-by-one-loop-trace");
+});
+
+it("traces variable-length rounds, a misplaced reset and the inverse scoring task", async () => {
+  const { default: sheets } = await import("../src/lib/learning/worksheet-index.json");
+  const { default: answers } = await import("../src/lib/learning/worksheet-answers.json");
+  const slug = "nested-loop-trace";
+  const sheet = sheets.find(s => s.slug === slug)!;
+  expect(sheet).toMatchObject({
+    band: "ז׳–ט׳", level: "העמקה", topic: "loop-counter-and-value", subjects: ["יסודות המחשב"],
+  });
+  expect(findTeachingSource(slug, sheet.topic)?.url).toMatch(/gov.uk\/.+#key-stage-3$/);
+  expect(measurementRevisions["/worksheets/" + slug]).toBeTruthy();
+  const tasks = answers[slug];
+  expect(sheet.preview).toBe(tasks[0].prompt);
+  const [initial, ...rounds] = sheet.method.match(/\d+/g)!.map(Number);
+  const increment = rounds.pop()!;
+  expect([initial, ...rounds, increment]).toEqual([4, 1, 2, 3, 2]);
+  const trace = (steps: number[], amount: number, reset: boolean) => {
+    let score = initial;
+    return steps.map(count => {
+      if (reset) score = initial;
+      for (let step = 0; step < count; step++) score += amount;
+      return score;
+    });
+  };
+  const standard = trace(rounds, increment, false);
+  const restarted = trace(rounds, increment, true);
+  expect(tasks[0].answer).toContain(standard.join(", "));
+  expect(tasks[1].answer).toContain(restarted.join(", "));
+  expect(standard.findIndex((v, i) => v !== restarted[i])).toBe(1);
+  const target = Number(tasks[2].prompt.match(/\d+/)![0]);
+  const extended = [...rounds, 4];
+  const amount = (target - initial) / extended.reduce((a, b) => a + b);
+  expect(tasks[2].answer.match(/\d+/g)?.map(Number)).toEqual([amount, ...trace(extended, amount, false)]);
 });

@@ -4,6 +4,7 @@ import textReview from "./text-review-paths.json";
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 // Revised standalone printables reuse their canonical URL. Keep initial publication dates separate.
 export const worksheetEdits: Readonly<Partial<Record<string, string>>> = {
+  "/worksheets/nested-loop-trace": "2027-01-02T01:12:22.323Z",
   "/worksheets/triangle-altitudes": "2027-01-01T20:14:01.485Z",
   "/worksheets/ruler-nearest-cm-practice-n6": "2027-01-01T06:16:29.297Z",
   "/worksheets/estimate-then-measure-cm-n6": "2027-01-01T06:16:29.297Z",
@@ -250,7 +251,7 @@ const recorded: Record<string, string> = {
   "/learn/tree-season-clues": "2026-12-29",
   "/learn/plant-roots-hold-and-drink": "2026-12-29",
   "/learn/replace-or-add-median": "2026-12-29",
-  "/learn/loop-counter-and-value": "2026-12-29",
+  "/learn/loop-counter-and-value": "2027-01-02T01:12:22.323Z",
   "/learn/class-fair-budget": "2026-12-29",
   "/learn/english-notice-inference": "2026-12-29",
   "/worksheets/en-entrance-exhibit": "2026-12-29",
