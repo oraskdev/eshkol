@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[January 2 UTC · Average speed with stops in grades 7–9](KitaAlef-WORKSHEET-SPEED-2027-01-02.md) · [Evidence](../content/completion/worksheet-speed-jan02-live.json) · [Coverage and curriculum review](../content/completion/worksheet-eligible-status.json)
+
 [January 2 UTC · Nested loops and full worksheet filter checks](KitaAlef-WORKSHEET-LOOPS-2027-01-02.md) · [Evidence](../content/completion/worksheet-loops-jan02-live.json) · [Coverage and curriculum review](../content/completion/worksheet-eligible-status.json)
 
 [January 2 · Ten education reports in four languages](KitaAlef-NEWS-2027-01-02.md) · [Live checks](../content/completion/news-jan02-live.json)
