@@ -19,3 +19,14 @@ export function matchingGaps(rows: Groups, query: string): Groups {
     return gaps.length ? [{ ...row, gaps }] : [];
   });
 }
+
+// Count complete groups before narrowing the list to matching lesson titles.
+export function coverageGroups(rows: Groups) {
+  return [
+    { key: "missing", label: "כל הקבוצות עם חוסרים", rows: rows.filter(r => r.missing > 0) },
+    { key: "none", label: "ללא דוגמאות", rows: rows.filter(r => r.worked === 0) },
+    { key: "partial", label: "כיסוי חלקי", rows: rows.filter(r => r.worked > 0 && r.missing > 0) },
+    { key: "complete", label: "כיסוי מלא", rows: rows.filter(r => r.missing === 0) },
+    { key: "all", label: "כל הקבוצות", rows },
+  ];
+}

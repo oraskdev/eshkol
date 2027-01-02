@@ -130,9 +130,16 @@ export async function submitIndexNow(db: PrismaClient, fetcher: typeof fetch = f
     for (const [prefix, label] of [["/learn/", "IndexNow lesson revisions"], ["/worksheets/", "IndexNow worksheet revisions"]] as const) {
       const paths = edits.map(u => new URL(u).pathname).filter(p =>
         p.startsWith(prefix) && (prefix === "/learn/" || worksheetEdits[p]));
-      if (paths.length) console.info(label, JSON.stringify({
-        commit, status: res.status, count: paths.length, paths: paths.slice(0, 20),
-      }));
+      // Keep each receipt short without losing paths from a larger lesson revision.
+      // Only the log is split. The provider still receives one request.
+      const end = prefix === "/learn/" ? paths.length : Math.min(paths.length, 20);
+      for (let offset = 0; offset < end; offset += 20) {
+        console.info(label, JSON.stringify({
+          commit, status: res.status, count: paths.length,
+          ...(end > 20 ? { offset } : {}),
+          paths: paths.slice(offset, offset + 20),
+        }));
+      }
     }
   }
   const data = { cluster: "indexnow", query: commit, state: "SUBMITTED", source: ENDPOINT, reason: JSON.stringify([...sent]), assessedAt: new Date() };

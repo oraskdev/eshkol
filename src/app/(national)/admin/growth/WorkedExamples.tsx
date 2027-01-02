@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { gapSearchKey, matchingGaps } from "@/lib/growth/gap-search";
+import { gapSearchKey, matchingGaps, coverageGroups } from "@/lib/growth/gap-search";
 import type { ExampleSummary } from "@/lib/growth/worked-examples";
 import styles from "./worked-examples.module.css";
 
@@ -13,15 +13,16 @@ export function WorkedExamples({ summary }: { summary: ExampleSummary }) {
   const [lesson, setLesson] = useState("");
   const [language, setLanguage] = useState("");
   const [band, setBand] = useState("");
-  const [onlyGaps, setOnlyGaps] = useState(true);
+  const [coverage, setCoverage] = useState("missing");
   const [limit, setLimit] = useState(size);
   const rows = summary?.rows ?? [];
   const bands = [...new Set(rows.map(r => r.band))].sort((a,b) => a.localeCompare(b,"he"));
   const query = gapSearchKey(lesson);
-  const filtered = rows.filter(r => (!onlyGaps || r.missing > 0) &&
+  const filtered = rows.filter(r =>
     (!band || r.band === band) && (!language || r.lang === language) &&
     r.subject.toLowerCase().includes(term.trim().toLowerCase()));
-  const matches = matchingGaps(filtered, query);
+  const groups = coverageGroups(filtered);
+  const matches = matchingGaps(groups.find(g => g.key === coverage)!.rows, query);
   const missing = matches.reduce((n, row) => n + row.gaps.length, 0);
   return <section id="worked-examples" className={styles.report} aria-labelledby="examples-heading">
     <h3 id="examples-heading">דוגמאות פתורות בספריית השיעורים</h3>
@@ -43,9 +44,16 @@ export function WorkedExamples({ summary }: { summary: ExampleSummary }) {
             <option value="">כל השפות</option>
             {Object.entries(languages).map(([k,v]) => <option key={k} value={k}>{v}</option>)}
           </select></label>
+          <label>מצב הדוגמאות בקבוצה
+            <select value={coverage} onChange={e => {setCoverage(e.target.value); setLimit(size);}}>
+              {groups.map(g => <option key={g.key} value={g.key}>{g.label} ({g.rows.length})</option>)}
+            </select>
+          </label>
         </div>
-        <label><input type="checkbox" checked={onlyGaps} onChange={e => {setOnlyGaps(e.target.checked); setLimit(size);}}/> רק קבוצות שחסרות בהן דוגמאות</label>
-        <p role="status">{query
+        <p className="growth-muted">המספרים בבחירת המצב מציגים קבוצות לפי מקצוע, גיל ושפה, לפני חיפוש שיעור. החיפוש לפי שם או כתובת מוצא רק שיעורים שחסרה בהם דוגמה.</p>
+        <p role="status">{query && coverage === "complete"
+          ? "בקבוצות עם כיסוי מלא אין שיעורים ללא דוגמה. כדי לראות את הקבוצות יש לנקות את חיפוש השיעור."
+          : query
           ? (matches.length
             ? `שיעורים תואמים ללא דוגמה: ${missing}. מספרי הכיסוי מתייחסים לקבוצה המלאה.`
             : "לא נמצאו שיעורים ללא דוגמה לפי החיפוש והמסננים.")

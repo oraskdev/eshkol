@@ -1,4 +1,4 @@
-import { afterAll, expect, it } from "vitest";
+import { afterAll, expect, it, vi } from "vitest";
 import { PrismaClient } from "@prisma/client";
 import { submitIndexNow, indexNowKey } from "../scripts/editorial/indexnow";
 
@@ -300,4 +300,42 @@ it("submits a worksheet edit once, only when the public sitemap matches the revi
   await expect(submit("c", date, 503)).rejects.toThrow("IndexNow HTTP 503");
   expect(await submit("c", date, 200)).toEqual([[urls[0]]]);
   expect(await submit("d", date, 200)).toEqual([]);
+});
+
+it("names every revised lesson in bounded receipts for a single successful request", async () => {
+  const { default: examples } = await import("../src/lib/learning/applied-computing.json");
+  const { measurementRevisions } = await import("../src/lib/learning/measurement-revisions");
+  const paths = Object.keys(examples).map(slug => "/learn/" + slug);
+  const urls = paths.map(p => "https://kitaalef.com" + p);
+  const release = "b".repeat(40);
+  const mock = site(urls, release);
+  const log = vi.spyOn(console, "info").mockImplementation(() => {});
+  const receipts = () => log.mock.calls
+    .filter(([label]) => label === "IndexNow lesson revisions")
+    .map(([,json]) => JSON.parse(json));
+  let available = false;
+  const fetcher = (async (url: string, init?: RequestInit) => {
+    if (url.endsWith("/sitemaps/pages.xml")) {
+      return new Response("<urlset>" + urls.map((u,i) =>
+        `<url><loc>${u}</loc><lastmod>${measurementRevisions[paths[i]]}</lastmod></url>`).join("") + "</urlset>");
+    }
+    if (!available && url === "https://www.bing.com/indexnow") return new Response("", {status:503});
+    return mock.fetcher(url, init);
+  }) as typeof fetch;
+  try {
+    await db.editorialOpportunity.deleteMany({ where: { key: "indexnow-sent" } });
+    await submitIndexNow(db, site(urls).fetcher, commit);
+    await expect(submitIndexNow(db, fetcher, release)).rejects.toThrow("IndexNow HTTP 503");
+    expect(receipts()).toEqual([]);
+    available = true;
+    await submitIndexNow(db, fetcher, release);
+    await submitIndexNow(db, fetcher, release);
+    expect(mock.posts.map(p => p.urlList)).toEqual([urls]);
+    expect(receipts()).toEqual([0,20].map(offset => ({
+      commit: release, status:200, count:paths.length, offset, paths:paths.slice(offset,offset+20),
+    })));
+  } finally {
+    log.mockRestore();
+    await db.editorialOpportunity.deleteMany({ where: { key: "indexnow-sent" } });
+  }
 });
